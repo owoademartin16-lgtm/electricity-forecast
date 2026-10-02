@@ -1,0 +1,2840 @@
+﻿MeasureItem	Month	Year	Category	Area	MeasureItemID	Representativity	ProvidedValue	ProvidedValueCode
+Monthly Domestic Values	1	2026	Export	AL	67	100	495.1714220	
+Monthly Domestic Values	2	2026	Export	AL	67	100	538.1029090	
+Monthly Domestic Values	3	2026	Export	AL	67	100	439.3320880	
+Monthly Domestic Values	4	2026	Export	AL	67	100	232.2906820	
+Monthly Domestic Values	5	2026	Export	AL	67	100	424.2054100	
+Monthly Domestic Values	6	2026	Export	AL	67	100	292.2233480	
+Monthly Domestic Values	5	2026	Fossil Oil	AL	B06	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Oil	AL	B06	100	0.5777831	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	AL	B11	100	5.3559569	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	AL	B11	100	28.4091295	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	AL	B12	100	72.7789855	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	AL	B12	100	408.2713911	
+Monthly Domestic Values	1	2026	Import	AL	99	100	20.3836110	
+Monthly Domestic Values	2	2026	Import	AL	99	100	14.8881730	
+Monthly Domestic Values	3	2026	Import	AL	99	100	70.9947280	
+Monthly Domestic Values	4	2026	Import	AL	99	100	35.8888250	
+Monthly Domestic Values	5	2026	Import	AL	99	100	12.7840880	
+Monthly Domestic Values	6	2026	Import	AL	99	100	82.8913110	
+Monthly Domestic Values	5	2026	Solar	AL	B16	100	8.9966224	
+Monthly Domestic Values	6	2026	Solar	AL	B16	100	74.2557019	
+Monthly Domestic Values	1	2026	Export	AM	67	100	62.9880270	
+Monthly Domestic Values	2	2026	Import	AM	99	100	0.0000000	
+Monthly Domestic Values	3	2026	Import	AM	99	100	0.0000000	
+Monthly Domestic Values	4	2026	Import	AM	99	100	0.0000000	
+Monthly Domestic Values	5	2026	Import	AM	99	100	0.0000000	
+Monthly Domestic Values	6	2026	Import	AM	99	100	0.0000000	
+Monthly Domestic Values	1	2026	Biomass	AT	B01	100	186.4270000	
+Monthly Domestic Values	2	2026	Biomass	AT	B01	100	166.7100000	
+Monthly Domestic Values	3	2026	Biomass	AT	B01	100	180.6220000	
+Monthly Domestic Values	4	2026	Biomass	AT	B01	100	155.5460000	
+Monthly Domestic Values	5	2026	Biomass	AT	B01	100	139.7060000	
+Monthly Domestic Values	6	2026	Biomass	AT	B01	100	133.0610000	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	AT	(B10)	100	283.5129000	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	AT	(B10)	100	206.9577000	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	AT	(B10)	100	196.4468000	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	AT	(B10)	100	297.5427000	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	AT	(B10)	100	345.8427000	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	AT	(B10)	100	339.6687000	
+Monthly Domestic Values	1	2026	Export	AT	67	100	1082.2070340	
+Monthly Domestic Values	2	2026	Export	AT	67	100	824.4502220	
+Monthly Domestic Values	3	2026	Export	AT	67	100	1149.1886080	
+Monthly Domestic Values	4	2026	Export	AT	67	100	1358.2799880	
+Monthly Domestic Values	5	2026	Export	AT	67	100	1376.9906850	
+Monthly Domestic Values	6	2026	Export	AT	67	100	1567.3813660	
+Monthly Domestic Values	1	2026	Fossil Gas	AT	B04	100	1631.3539000	
+Monthly Domestic Values	2	2026	Fossil Gas	AT	B04	100	1294.9071000	
+Monthly Domestic Values	3	2026	Fossil Gas	AT	B04	100	604.2524000	
+Monthly Domestic Values	4	2026	Fossil Gas	AT	B04	100	450.2672000	
+Monthly Domestic Values	5	2026	Fossil Gas	AT	B04	100	49.2883000	
+Monthly Domestic Values	6	2026	Fossil Gas	AT	B04	100	49.1055000	
+Monthly Domestic Values	1	2026	Fossil Hard coal	AT	B05	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	AT	B05	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Hard coal	AT	B05	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Hard coal	AT	B05	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Hard coal	AT	B05	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Hard coal	AT	B05	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Oil	AT	B06	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Oil	AT	B06	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Oil	AT	B06	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Oil	AT	B06	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Oil	AT	B06	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Oil	AT	B06	100	0.0000000	
+Monthly Domestic Values	1	2026	Geothermal	AT	B09	100	0.0535680	
+Monthly Domestic Values	2	2026	Geothermal	AT	B09	100	0.0483840	
+Monthly Domestic Values	3	2026	Geothermal	AT	B09	100	0.0535680	
+Monthly Domestic Values	4	2026	Geothermal	AT	B09	100	0.0518400	
+Monthly Domestic Values	5	2026	Geothermal	AT	B09	100	0.0535680	
+Monthly Domestic Values	6	2026	Geothermal	AT	B09	100	0.0518400	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	AT	B10	100	548.9612000	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	AT	B10	100	325.3593000	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	AT	B10	100	401.4573000	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	AT	B10	100	270.6578000	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	AT	B10	100	323.9771000	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	AT	B10	100	377.6698000	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	AT	B11	100	1238.6262000	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	AT	B11	100	1581.9493000	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	AT	B11	100	1672.5058000	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	AT	B11	100	1875.3505000	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	AT	B11	100	1932.8392000	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	AT	B11	100	2509.3402000	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	AT	B12	100	238.3289000	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	AT	B12	100	151.6418000	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	AT	B12	100	253.2244000	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	AT	B12	100	253.2275000	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	AT	B12	100	307.8628000	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	AT	B12	100	360.3549000	
+Monthly Domestic Values	1	2026	Import	AT	99	100	2822.9799860	
+Monthly Domestic Values	2	2026	Import	AT	99	100	1811.9227740	
+Monthly Domestic Values	3	2026	Import	AT	99	100	1896.9205600	
+Monthly Domestic Values	4	2026	Import	AT	99	100	1525.4923260	
+Monthly Domestic Values	5	2026	Import	AT	99	100	1449.2292050	
+Monthly Domestic Values	6	2026	Import	AT	99	100	1304.6945380	
+Monthly Domestic Values	1	2026	Other	AT	B20	100	16.3680000	
+Monthly Domestic Values	2	2026	Other	AT	B20	100	14.7840000	
+Monthly Domestic Values	3	2026	Other	AT	B20	100	16.3680000	
+Monthly Domestic Values	4	2026	Other	AT	B20	100	15.8400000	
+Monthly Domestic Values	5	2026	Other	AT	B20	100	16.3680000	
+Monthly Domestic Values	6	2026	Other	AT	B20	100	15.8400000	
+Monthly Domestic Values	1	2026	Other renewable	AT	B15	100	0.0000000	
+Monthly Domestic Values	2	2026	Other renewable	AT	B15	100	0.0000000	
+Monthly Domestic Values	3	2026	Other renewable	AT	B15	100	0.0000000	
+Monthly Domestic Values	4	2026	Other renewable	AT	B15	100	0.0000000	
+Monthly Domestic Values	5	2026	Other renewable	AT	B15	100	0.0000000	
+Monthly Domestic Values	6	2026	Other renewable	AT	B15	100	0.0000000	
+Monthly Domestic Values	1	2026	Solar	AT	B16	100	78.8950000	
+Monthly Domestic Values	2	2026	Solar	AT	B16	100	161.7820000	
+Monthly Domestic Values	3	2026	Solar	AT	B16	100	491.6500000	
+Monthly Domestic Values	4	2026	Solar	AT	B16	100	735.4410000	
+Monthly Domestic Values	5	2026	Solar	AT	B16	100	1007.0830000	
+Monthly Domestic Values	6	2026	Solar	AT	B16	100	1007.6200000	
+Monthly Domestic Values	1	2026	Waste	AT	B17	100	74.4000000	
+Monthly Domestic Values	2	2026	Waste	AT	B17	100	67.2000000	
+Monthly Domestic Values	3	2026	Waste	AT	B17	100	74.4000000	
+Monthly Domestic Values	4	2026	Waste	AT	B17	100	72.0000000	
+Monthly Domestic Values	5	2026	Waste	AT	B17	100	74.4000000	
+Monthly Domestic Values	6	2026	Waste	AT	B17	100	72.0000000	
+Monthly Domestic Values	1	2026	Wind Onshore	AT	B19	100	750.6050000	
+Monthly Domestic Values	2	2026	Wind Onshore	AT	B19	100	739.1430000	
+Monthly Domestic Values	3	2026	Wind Onshore	AT	B19	100	938.0950000	
+Monthly Domestic Values	4	2026	Wind Onshore	AT	B19	100	829.3160000	
+Monthly Domestic Values	5	2026	Wind Onshore	AT	B19	100	732.9040000	
+Monthly Domestic Values	6	2026	Wind Onshore	AT	B19	100	492.8080000	
+Monthly Domestic Values	1	2026	Export	AZ	67	100	4.8006700	
+Monthly Domestic Values	2	2026	Export	AZ	67	100	81.4472290	
+Monthly Domestic Values	3	2026	Export	AZ	67	100	15.4536210	
+Monthly Domestic Values	4	2026	Export	AZ	67	100	10.7332640	
+Monthly Domestic Values	5	2026	Export	AZ	67	100	11.3246020	
+Monthly Domestic Values	6	2026	Export	AZ	67	100	12.3547670	
+Monthly Domestic Values	1	2026	Import	AZ	99	100	0.0411830	
+Monthly Domestic Values	2	2026	Import	AZ	99	100	6.5450140	
+Monthly Domestic Values	3	2026	Import	AZ	99	100	4.8697800	
+Monthly Domestic Values	4	2026	Import	AZ	99	100	10.9538520	
+Monthly Domestic Values	5	2026	Import	AZ	99	100	11.5213350	
+Monthly Domestic Values	6	2026	Import	AZ	99	100	12.3000840	
+Monthly Domestic Values	1	2026	Export	BA	67	100	356.9515490	
+Monthly Domestic Values	2	2026	Export	BA	67	100	363.4714360	
+Monthly Domestic Values	3	2026	Export	BA	67	100	518.1904230	
+Monthly Domestic Values	4	2026	Export	BA	67	100	366.6525440	
+Monthly Domestic Values	5	2026	Export	BA	67	100	505.1415790	
+Monthly Domestic Values	6	2026	Export	BA	67	100	468.4863300	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	BA	B02	100	582.5414500	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	BA	B02	100	459.5259900	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	BA	B02	100	577.4763900	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	BA	B02	100	343.7441900	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	BA	B02	100	519.9993900	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	BA	B02	100	453.7277400	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	BA	B10	100	69.1627800	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	BA	B10	100	49.1508900	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	BA	B10	100	37.7233400	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	BA	B10	100	20.4997700	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	BA	B10	100	12.1057000	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	BA	B10	100	13.1641800	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	BA	B11	100	91.6998500	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	BA	B11	100	100.6782100	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	BA	B11	100	74.7611800	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	BA	B11	100	73.0362300	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	BA	B11	100	52.4501800	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	BA	B11	100	31.9950900	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	BA	B12	100	519.4195500	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	BA	B12	100	529.3169900	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	BA	B12	100	459.7974800	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	BA	B12	100	340.5953100	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	BA	B12	100	210.5971300	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	BA	B12	100	240.6683000	
+Monthly Domestic Values	1	2026	Import	BA	99	100	177.1130130	
+Monthly Domestic Values	2	2026	Import	BA	99	100	73.7325580	
+Monthly Domestic Values	3	2026	Import	BA	99	100	227.8260490	
+Monthly Domestic Values	4	2026	Import	BA	99	100	251.3790620	
+Monthly Domestic Values	5	2026	Import	BA	99	100	219.9587470	
+Monthly Domestic Values	6	2026	Import	BA	99	100	221.0248860	
+Monthly Domestic Values	1	2026	Other renewable	BA	B15	100	0.0000000	
+Monthly Domestic Values	2	2026	Other renewable	BA	B15	100	0.0000000	
+Monthly Domestic Values	3	2026	Other renewable	BA	B15	100	0.0000000	
+Monthly Domestic Values	4	2026	Other renewable	BA	B15	100	0.0000000	
+Monthly Domestic Values	5	2026	Other renewable	BA	B15	100	0.0000000	
+Monthly Domestic Values	6	2026	Other renewable	BA	B15	100	0.0000000	
+Monthly Domestic Values	1	2026	Solar	BA	B16	100	4.8666100	
+Monthly Domestic Values	2	2026	Solar	BA	B16	100	6.5949100	
+Monthly Domestic Values	3	2026	Solar	BA	B16	100	12.9223400	
+Monthly Domestic Values	4	2026	Solar	BA	B16	100	6.7193700	
+Monthly Domestic Values	5	2026	Solar	BA	B16	100	0.0000000	
+Monthly Domestic Values	6	2026	Solar	BA	B16	100	0.0000000	
+Monthly Domestic Values	1	2026	Wind Onshore	BA	B19	100	15.8721800	
+Monthly Domestic Values	2	2026	Wind Onshore	BA	B19	100	17.9574500	
+Monthly Domestic Values	3	2026	Wind Onshore	BA	B19	100	14.9912000	
+Monthly Domestic Values	4	2026	Wind Onshore	BA	B19	100	15.5404700	
+Monthly Domestic Values	5	2026	Wind Onshore	BA	B19	100	8.4756000	
+Monthly Domestic Values	6	2026	Wind Onshore	BA	B19	100	3.8094000	
+Monthly Domestic Values	1	2026	Biomass	BE	B01	100	201.5079306	
+Monthly Domestic Values	2	2026	Biomass	BE	B01	100	170.5735963	
+Monthly Domestic Values	3	2026	Biomass	BE	B01	100	173.9374981	
+Monthly Domestic Values	4	2026	Biomass	BE	B01	100	161.5415747	
+Monthly Domestic Values	5	2026	Biomass	BE	B01	100	159.6872069	
+Monthly Domestic Values	6	2026	Biomass	BE	B01	100	147.3458242	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	BE	(B10)	100	87.5693500	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	BE	(B10)	100	83.6538575	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	BE	(B10)	100	148.8653675	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	BE	(B10)	100	121.1810725	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	BE	(B10)	100	106.8007225	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	BE	(B10)	100	128.5419550	
+Monthly Domestic Values	1	2026	Consumption of Wind Offshore	BE	(B18)	100	0.5857400	
+Monthly Domestic Values	2	2026	Consumption of Wind Offshore	BE	(B18)	100	0.3880175	
+Monthly Domestic Values	3	2026	Consumption of Wind Offshore	BE	(B18)	100	2.0407225	
+Monthly Domestic Values	4	2026	Consumption of Wind Offshore	BE	(B18)	100	2.2075125	
+Monthly Domestic Values	5	2026	Consumption of Wind Offshore	BE	(B18)	100	1.5818275	
+Monthly Domestic Values	6	2026	Consumption of Wind Offshore	BE	(B18)	100	2.1796475	
+Monthly Domestic Values	1	2026	Energy storage	BE	B25	100	59.3381225	
+Monthly Domestic Values	2	2026	Energy storage	BE	B25	100	52.0615050	
+Monthly Domestic Values	3	2026	Energy storage	BE	B25	100	68.0677200	
+Monthly Domestic Values	4	2026	Energy storage	BE	B25	100	75.9676398	
+Monthly Domestic Values	5	2026	Energy storage	BE	B25	100	74.6425425	
+Monthly Domestic Values	6	2026	Energy storage	BE	B25	100	84.2746750	
+Monthly Domestic Values	1	2026	Export	BE	67	100	920.2555900	
+Monthly Domestic Values	2	2026	Export	BE	67	100	936.2974640	
+Monthly Domestic Values	3	2026	Export	BE	67	100	1018.3722320	
+Monthly Domestic Values	4	2026	Export	BE	67	100	713.6851350	
+Monthly Domestic Values	5	2026	Export	BE	67	100	915.9112990	
+Monthly Domestic Values	6	2026	Export	BE	67	100	631.4788330	
+Monthly Domestic Values	1	2026	Fossil Gas	BE	B04	100	2736.5034386	
+Monthly Domestic Values	2	2026	Fossil Gas	BE	B04	100	1389.6370961	
+Monthly Domestic Values	3	2026	Fossil Gas	BE	B04	100	936.7679758	
+Monthly Domestic Values	4	2026	Fossil Gas	BE	B04	100	1083.8991465	
+Monthly Domestic Values	5	2026	Fossil Gas	BE	B04	100	1307.3146167	
+Monthly Domestic Values	6	2026	Fossil Gas	BE	B04	100	1409.6176735	
+Monthly Domestic Values	1	2026	Fossil Oil	BE	B06	100	64.5063369	
+Monthly Domestic Values	2	2026	Fossil Oil	BE	B06	100	59.4192607	
+Monthly Domestic Values	3	2026	Fossil Oil	BE	B06	100	54.8199368	
+Monthly Domestic Values	4	2026	Fossil Oil	BE	B06	100	49.5008329	
+Monthly Domestic Values	5	2026	Fossil Oil	BE	B06	100	49.9867369	
+Monthly Domestic Values	6	2026	Fossil Oil	BE	B06	100	42.8148720	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	BE	B10	100	63.6825700	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	BE	B10	100	63.3627475	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	BE	B10	100	107.9108225	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	BE	B10	100	89.3626550	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	BE	B10	100	77.1797100	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	BE	B10	100	91.8546375	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	BE	B11	100	19.3640717	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	BE	B11	100	10.1011790	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	BE	B11	100	32.2589320	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	BE	B11	100	15.1549350	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	BE	B11	100	18.8646901	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	BE	B11	100	9.9708411	
+Monthly Domestic Values	1	2026	Import	BE	99	100	2366.7882610	
+Monthly Domestic Values	2	2026	Import	BE	99	100	2705.2725520	
+Monthly Domestic Values	3	2026	Import	BE	99	100	2864.9033540	
+Monthly Domestic Values	4	2026	Import	BE	99	100	3275.7784740	
+Monthly Domestic Values	5	2026	Import	BE	99	100	3571.1674450	
+Monthly Domestic Values	6	2026	Import	BE	99	100	2972.0716960	
+Monthly Domestic Values	1	2026	Nuclear	BE	B14	100	1539.1131800	
+Monthly Domestic Values	2	2026	Nuclear	BE	B14	100	1391.7562075	
+Monthly Domestic Values	3	2026	Nuclear	BE	B14	100	1539.5515425	
+Monthly Domestic Values	4	2026	Nuclear	BE	B14	100	87.9838375	
+Monthly Domestic Values	5	2026	Nuclear	BE	B14	100	0.0000000	
+Monthly Domestic Values	6	2026	Nuclear	BE	B14	100	0.0000000	
+Monthly Domestic Values	1	2026	Other	BE	B20	100	207.1356713	
+Monthly Domestic Values	2	2026	Other	BE	B20	100	213.3933124	
+Monthly Domestic Values	3	2026	Other	BE	B20	100	222.9804797	
+Monthly Domestic Values	4	2026	Other	BE	B20	100	203.3653765	
+Monthly Domestic Values	5	2026	Other	BE	B20	100	215.1385432	
+Monthly Domestic Values	6	2026	Other	BE	B20	100	181.0015914	
+Monthly Domestic Values	1	2026	Solar	BE	B16	100	251.8231285	
+Monthly Domestic Values	2	2026	Solar	BE	B16	100	397.7433808	
+Monthly Domestic Values	3	2026	Solar	BE	B16	100	1088.0541105	
+Monthly Domestic Values	4	2026	Solar	BE	B16	100	1441.5724822	
+Monthly Domestic Values	5	2026	Solar	BE	B16	100	1445.2801630	
+Monthly Domestic Values	6	2026	Solar	BE	B16	100	1495.9249827	
+Monthly Domestic Values	1	2026	Waste	BE	B17	100	174.2838075	
+Monthly Domestic Values	2	2026	Waste	BE	B17	100	162.6721200	
+Monthly Domestic Values	3	2026	Waste	BE	B17	100	179.0209350	
+Monthly Domestic Values	4	2026	Waste	BE	B17	100	170.4790600	
+Monthly Domestic Values	5	2026	Waste	BE	B17	100	159.2274375	
+Monthly Domestic Values	6	2026	Waste	BE	B17	100	151.1359825	
+Monthly Domestic Values	1	2026	Wind Offshore	BE	B18	100	718.1443425	
+Monthly Domestic Values	2	2026	Wind Offshore	BE	B18	100	758.8941650	
+Monthly Domestic Values	3	2026	Wind Offshore	BE	B18	100	572.0849050	
+Monthly Domestic Values	4	2026	Wind Offshore	BE	B18	100	486.8943575	
+Monthly Domestic Values	5	2026	Wind Offshore	BE	B18	100	378.0470125	
+Monthly Domestic Values	6	2026	Wind Offshore	BE	B18	100	516.6895650	
+Monthly Domestic Values	1	2026	Wind Onshore	BE	B19	100	624.9445273	
+Monthly Domestic Values	2	2026	Wind Onshore	BE	B19	100	700.3857355	
+Monthly Domestic Values	3	2026	Wind Onshore	BE	B19	100	583.9923387	
+Monthly Domestic Values	4	2026	Wind Onshore	BE	B19	100	461.0115265	
+Monthly Domestic Values	5	2026	Wind Onshore	BE	B19	100	350.7339989	
+Monthly Domestic Values	6	2026	Wind Onshore	BE	B19	100	435.7426197	
+Monthly Domestic Values	1	2026	Biomass	BG	B01	100	9.2362786	
+Monthly Domestic Values	2	2026	Biomass	BG	B01	100	8.6516445	
+Monthly Domestic Values	3	2026	Biomass	BG	B01	100	10.5666384	
+Monthly Domestic Values	4	2026	Biomass	BG	B01	100	9.4544701	
+Monthly Domestic Values	5	2026	Biomass	BG	B01	100	10.1106718	
+Monthly Domestic Values	6	2026	Biomass	BG	B01	100	9.3651545	
+Monthly Domestic Values	1	2026	Export	BG	67	100	531.2948410	
+Monthly Domestic Values	2	2026	Export	BG	67	100	514.9363190	
+Monthly Domestic Values	3	2026	Export	BG	67	100	663.2212410	
+Monthly Domestic Values	4	2026	Export	BG	67	100	722.4343510	
+Monthly Domestic Values	5	2026	Export	BG	67	100	876.5653260	
+Monthly Domestic Values	6	2026	Export	BG	67	100	953.3865820	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	BG	B02	100	1254.5550861	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	BG	B02	100	744.9283030	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	BG	B02	100	702.3670808	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	BG	B02	100	486.2955171	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	BG	B02	100	400.9685837	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	BG	B02	100	318.4183799	
+Monthly Domestic Values	1	2026	Fossil Gas	BG	B04	100	236.7392148	
+Monthly Domestic Values	2	2026	Fossil Gas	BG	B04	100	215.5889481	
+Monthly Domestic Values	3	2026	Fossil Gas	BG	B04	100	235.4713992	
+Monthly Domestic Values	4	2026	Fossil Gas	BG	B04	100	193.8058560	
+Monthly Domestic Values	5	2026	Fossil Gas	BG	B04	100	135.6033047	
+Monthly Domestic Values	6	2026	Fossil Gas	BG	B04	100	99.8400155	
+Monthly Domestic Values	1	2026	Fossil Hard coal	BG	B05	100	46.9526921	
+Monthly Domestic Values	2	2026	Fossil Hard coal	BG	B05	100	43.2102870	
+Monthly Domestic Values	3	2026	Fossil Hard coal	BG	B05	100	48.7282069	
+Monthly Domestic Values	4	2026	Fossil Hard coal	BG	B05	100	41.4816750	
+Monthly Domestic Values	5	2026	Fossil Hard coal	BG	B05	100	21.9564802	
+Monthly Domestic Values	6	2026	Fossil Hard coal	BG	B05	100	14.8532422	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	BG	B10	100	10.9642500	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	BG	B10	100	12.4235100	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	BG	B10	100	14.7262500	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	BG	B10	100	27.4012200	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	BG	B10	100	26.4409200	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	BG	B10	100	27.5724900	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	BG	B11	100	138.4397641	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	BG	B11	100	165.2759347	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	BG	B11	100	161.3866750	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	BG	B11	100	187.9678298	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	BG	B11	100	233.3047971	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	BG	B11	100	208.8479315	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	BG	B12	100	272.5639892	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	BG	B12	100	360.1698458	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	BG	B12	100	300.4483996	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	BG	B12	100	258.0957881	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	BG	B12	100	250.4457586	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	BG	B12	100	319.5860762	
+Monthly Domestic Values	1	2026	Import	BG	99	100	800.6552750	
+Monthly Domestic Values	2	2026	Import	BG	99	100	781.6327220	
+Monthly Domestic Values	3	2026	Import	BG	99	100	535.5545220	
+Monthly Domestic Values	4	2026	Import	BG	99	100	296.8157490	
+Monthly Domestic Values	5	2026	Import	BG	99	100	615.0224310	
+Monthly Domestic Values	6	2026	Import	BG	99	100	481.4819730	
+Monthly Domestic Values	1	2026	Nuclear	BG	B14	100	1343.0264760	
+Monthly Domestic Values	2	2026	Nuclear	BG	B14	100	1275.5631456	
+Monthly Domestic Values	3	2026	Nuclear	BG	B14	100	1352.2158792	
+Monthly Domestic Values	4	2026	Nuclear	BG	B14	100	1382.6860272	
+Monthly Domestic Values	5	2026	Nuclear	BG	B14	100	863.0977392	
+Monthly Domestic Values	6	2026	Nuclear	BG	B14	100	1014.4460088	
+Monthly Domestic Values	1	2026	Solar	BG	B16	100	291.4361201	
+Monthly Domestic Values	2	2026	Solar	BG	B16	100	287.4361903	
+Monthly Domestic Values	3	2026	Solar	BG	B16	100	541.4309299	
+Monthly Domestic Values	4	2026	Solar	BG	B16	100	588.6524404	
+Monthly Domestic Values	5	2026	Solar	BG	B16	100	820.1306232	
+Monthly Domestic Values	6	2026	Solar	BG	B16	100	926.6847267	
+Monthly Domestic Values	1	2026	Waste	BG	B17	100	1.8457080	
+Monthly Domestic Values	2	2026	Waste	BG	B17	100	1.9509280	
+Monthly Domestic Values	3	2026	Waste	BG	B17	100	2.1276000	
+Monthly Domestic Values	4	2026	Waste	BG	B17	100	2.8767562	
+Monthly Domestic Values	5	2026	Waste	BG	B17	100	2.7506819	
+Monthly Domestic Values	6	2026	Waste	BG	B17	100	2.7370379	
+Monthly Domestic Values	1	2026	Wind Onshore	BG	B19	100	174.1913530	
+Monthly Domestic Values	2	2026	Wind Onshore	BG	B19	100	141.8080321	
+Monthly Domestic Values	3	2026	Wind Onshore	BG	B19	100	112.3793750	
+Monthly Domestic Values	4	2026	Wind Onshore	BG	B19	100	85.6172815	
+Monthly Domestic Values	5	2026	Wind Onshore	BG	B19	100	113.9577144	
+Monthly Domestic Values	6	2026	Wind Onshore	BG	B19	100	45.9549486	
+Monthly Domestic Values	1	2026	Export	CH	67	100	1276.3771210	
+Monthly Domestic Values	2	2026	Export	CH	67	100	1212.8552780	
+Monthly Domestic Values	3	2026	Export	CH	67	100	1906.4981140	
+Monthly Domestic Values	4	2026	Export	CH	67	100	2124.5567370	
+Monthly Domestic Values	5	2026	Export	CH	67	100	2013.0199660	
+Monthly Domestic Values	6	2026	Export	CH	67	100	2086.3454980	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	CH	B10	100	753.9212700	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	CH	B10	100	537.7437600	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	CH	B10	100	589.0643700	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	CH	B10	100	663.0754200	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	CH	B10	100	778.4623600	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	CH	B10	100	901.8997400	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	CH	B11	100	661.7663986	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	CH	B11	100	744.0203993	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	CH	B11	100	788.0290014	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	CH	B11	100	946.2397989	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	CH	B11	100	1192.8742995	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	CH	B11	100	1496.4860018	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	CH	B12	100	1015.0375700	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	CH	B12	100	693.7379600	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	CH	B12	100	725.6447800	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	CH	B12	100	561.6151000	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	CH	B12	100	635.6155600	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	CH	B12	100	678.7254000	
+Monthly Domestic Values	1	2026	Import	CH	99	100	3329.6079960	
+Monthly Domestic Values	2	2026	Import	CH	99	100	2828.6289930	
+Monthly Domestic Values	3	2026	Import	CH	99	100	3119.5228590	
+Monthly Domestic Values	4	2026	Import	CH	99	100	1743.2376220	
+Monthly Domestic Values	5	2026	Import	CH	99	100	1688.0218230	
+Monthly Domestic Values	6	2026	Import	CH	99	100	1338.4958790	
+Monthly Domestic Values	1	2026	Nuclear	CH	B14	100	1458.4139900	
+Monthly Domestic Values	2	2026	Nuclear	CH	B14	100	1316.6622700	
+Monthly Domestic Values	3	2026	Nuclear	CH	B14	100	1474.0524100	
+Monthly Domestic Values	4	2026	Nuclear	CH	B14	100	1850.4309900	
+Monthly Domestic Values	5	2026	Nuclear	CH	B14	100	1139.8582100	
+Monthly Domestic Values	6	2026	Nuclear	CH	B14	100	1229.8616400	
+Monthly Domestic Values	1	2026	Solar	CH	B16	100	93.1197956	
+Monthly Domestic Values	2	2026	Solar	CH	B16	100	197.8314233	
+Monthly Domestic Values	3	2026	Solar	CH	B16	100	452.8870447	
+Monthly Domestic Values	4	2026	Solar	CH	B16	100	701.7450173	
+Monthly Domestic Values	5	2026	Solar	CH	B16	100	839.7468209	
+Monthly Domestic Values	6	2026	Solar	CH	B16	100	902.2790911	
+Monthly Domestic Values	1	2026	Wind Onshore	CH	B19	100	17.9887853	
+Monthly Domestic Values	2	2026	Wind Onshore	CH	B19	100	20.0046736	
+Monthly Domestic Values	3	2026	Wind Onshore	CH	B19	100	31.0302817	
+Monthly Domestic Values	4	2026	Wind Onshore	CH	B19	100	9.9804493	
+Monthly Domestic Values	5	2026	Wind Onshore	CH	B19	100	10.9981203	
+Monthly Domestic Values	6	2026	Wind Onshore	CH	B19	100	8.9992071	
+Monthly Domestic Values	1	2026	Biomass	CY	B01	100	2.9202000	
+Monthly Domestic Values	2	2026	Biomass	CY	B01	100	1.0168000	
+Monthly Domestic Values	2	2026	Fossil Gas	CY	B04	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Gas	CY	B04	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Gas	CY	B04	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Gas	CY	B04	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Gas	CY	B04	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Oil	CY	B06	100	275.9704824	
+Monthly Domestic Values	2	2026	Fossil Oil	CY	B06	100	272.9530467	
+Monthly Domestic Values	3	2026	Fossil Oil	CY	B06	100	332.0963560	
+Monthly Domestic Values	4	2026	Fossil Oil	CY	B06	100	270.9689010	
+Monthly Domestic Values	5	2026	Fossil Oil	CY	B06	100	264.6818885	
+Monthly Domestic Values	6	2026	Fossil Oil	CY	B06	100	321.9795195	
+Monthly Domestic Values	1	2026	Solar	CY	B16	100	36.8135850	
+Monthly Domestic Values	2	2026	Solar	CY	B16	100	4.4083060	
+Monthly Domestic Values	3	2026	Solar	CY	B16	100	2.6963905	
+Monthly Domestic Values	4	2026	Solar	CY	B16	100	2.3704425	
+Monthly Domestic Values	5	2026	Solar	CY	B16	100	103.8017555	
+Monthly Domestic Values	6	2026	Solar	CY	B16	100	83.1008025	
+Monthly Domestic Values	1	2026	Wind Onshore	CY	B19	100	18.3505932	
+Monthly Domestic Values	2	2026	Wind Onshore	CY	B19	100	13.4736730	
+Monthly Domestic Values	3	2026	Wind Onshore	CY	B19	100	11.5636900	
+Monthly Domestic Values	4	2026	Wind Onshore	CY	B19	100	8.3288335	
+Monthly Domestic Values	5	2026	Wind Onshore	CY	B19	100	19.4510095	
+Monthly Domestic Values	6	2026	Wind Onshore	CY	B19	100	13.4127735	
+Monthly Domestic Values	1	2026	Biomass	CZ	B01	100	247.2993225	
+Monthly Domestic Values	2	2026	Biomass	CZ	B01	100	223.5425775	
+Monthly Domestic Values	3	2026	Biomass	CZ	B01	100	228.2092275	
+Monthly Domestic Values	4	2026	Biomass	CZ	B01	100	211.7115400	
+Monthly Domestic Values	5	2026	Biomass	CZ	B01	100	221.4952225	
+Monthly Domestic Values	6	2026	Biomass	CZ	B01	100	210.0364200	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	CZ	(B10)	100	142.0788625	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	CZ	(B10)	100	121.6401700	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	CZ	(B10)	100	177.9981550	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	CZ	(B10)	100	189.1293825	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	CZ	(B10)	100	149.2095925	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	CZ	(B10)	100	107.3917550	
+Monthly Domestic Values	1	2026	Export	CZ	67	100	2392.0042470	
+Monthly Domestic Values	2	2026	Export	CZ	67	100	1443.8782950	
+Monthly Domestic Values	3	2026	Export	CZ	67	100	2131.5946370	
+Monthly Domestic Values	4	2026	Export	CZ	67	100	1835.5757920	
+Monthly Domestic Values	5	2026	Export	CZ	67	100	1607.3819530	
+Monthly Domestic Values	6	2026	Export	CZ	67	100	1651.8438270	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	CZ	B02	100	3091.7678050	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	CZ	B02	100	2541.0985275	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	CZ	B02	100	2574.3496950	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	CZ	B02	100	1689.8506650	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	CZ	B02	100	1354.4500325	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	CZ	B02	100	1443.1807375	
+Monthly Domestic Values	1	2026	Fossil Coal-derived gas	CZ	B03	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Coal-derived gas	CZ	B03	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Coal-derived gas	CZ	B03	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Coal-derived gas	CZ	B03	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Coal-derived gas	CZ	B03	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Coal-derived gas	CZ	B03	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Gas	CZ	B04	100	832.6758100	
+Monthly Domestic Values	2	2026	Fossil Gas	CZ	B04	100	615.6384025	
+Monthly Domestic Values	3	2026	Fossil Gas	CZ	B04	100	377.5888775	
+Monthly Domestic Values	4	2026	Fossil Gas	CZ	B04	100	272.6291250	
+Monthly Domestic Values	5	2026	Fossil Gas	CZ	B04	100	181.1508925	
+Monthly Domestic Values	6	2026	Fossil Gas	CZ	B04	100	301.5683525	
+Monthly Domestic Values	1	2026	Fossil Hard coal	CZ	B05	100	86.5776050	
+Monthly Domestic Values	2	2026	Fossil Hard coal	CZ	B05	100	75.9162450	
+Monthly Domestic Values	3	2026	Fossil Hard coal	CZ	B05	100	67.8094975	
+Monthly Domestic Values	4	2026	Fossil Hard coal	CZ	B05	100	63.8197425	
+Monthly Domestic Values	5	2026	Fossil Hard coal	CZ	B05	100	34.3182650	
+Monthly Domestic Values	6	2026	Fossil Hard coal	CZ	B05	100	24.7153950	
+Monthly Domestic Values	1	2026	Fossil Oil	CZ	B06	100	1.1678025	
+Monthly Domestic Values	2	2026	Fossil Oil	CZ	B06	100	0.6275550	
+Monthly Domestic Values	3	2026	Fossil Oil	CZ	B06	100	0.4653600	
+Monthly Domestic Values	4	2026	Fossil Oil	CZ	B06	100	2.2538150	
+Monthly Domestic Values	5	2026	Fossil Oil	CZ	B06	100	2.4468225	
+Monthly Domestic Values	6	2026	Fossil Oil	CZ	B06	100	2.1394650	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	CZ	B10	100	104.8976125	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	CZ	B10	100	94.1935250	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	CZ	B10	100	134.4671350	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	CZ	B10	100	146.0300975	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	CZ	B10	100	112.2658050	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	CZ	B10	100	84.0893475	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	CZ	B11	100	55.1199975	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	CZ	B11	100	84.3771850	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	CZ	B11	100	111.3943525	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	CZ	B11	100	71.0545425	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	CZ	B11	100	57.4834750	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	CZ	B11	100	48.2085000	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	CZ	B12	100	41.9611725	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	CZ	B12	100	32.2388425	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	CZ	B12	100	48.8128650	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	CZ	B12	100	54.3208125	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	CZ	B12	100	48.7273075	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	CZ	B12	100	52.4127125	
+Monthly Domestic Values	1	2026	Import	CZ	99	100	1610.9090480	
+Monthly Domestic Values	2	2026	Import	CZ	99	100	965.7244250	
+Monthly Domestic Values	3	2026	Import	CZ	99	100	1446.6024320	
+Monthly Domestic Values	4	2026	Import	CZ	99	100	1292.0727700	
+Monthly Domestic Values	5	2026	Import	CZ	99	100	1028.5969430	
+Monthly Domestic Values	6	2026	Import	CZ	99	100	966.5348630	
+Monthly Domestic Values	1	2026	Nuclear	CZ	B14	100	2583.7586000	
+Monthly Domestic Values	2	2026	Nuclear	CZ	B14	100	2126.6544975	
+Monthly Domestic Values	3	2026	Nuclear	CZ	B14	100	2208.7208200	
+Monthly Domestic Values	4	2026	Nuclear	CZ	B14	100	2426.9835325	
+Monthly Domestic Values	5	2026	Nuclear	CZ	B14	100	2590.4449175	
+Monthly Domestic Values	6	2026	Nuclear	CZ	B14	100	2519.8270975	
+Monthly Domestic Values	1	2026	Other	CZ	B20	100	8.2968550	
+Monthly Domestic Values	2	2026	Other	CZ	B20	100	12.0012925	
+Monthly Domestic Values	3	2026	Other	CZ	B20	100	27.1093300	
+Monthly Domestic Values	4	2026	Other	CZ	B20	100	47.5006800	
+Monthly Domestic Values	5	2026	Other	CZ	B20	100	54.7031700	
+Monthly Domestic Values	6	2026	Other	CZ	B20	100	51.1403225	
+Monthly Domestic Values	1	2026	Other renewable	CZ	B15	100	199.9654425	
+Monthly Domestic Values	2	2026	Other renewable	CZ	B15	100	182.6761500	
+Monthly Domestic Values	3	2026	Other renewable	CZ	B15	100	201.2477650	
+Monthly Domestic Values	4	2026	Other renewable	CZ	B15	100	196.3114025	
+Monthly Domestic Values	5	2026	Other renewable	CZ	B15	100	194.2436225	
+Monthly Domestic Values	6	2026	Other renewable	CZ	B15	100	188.0805175	
+Monthly Domestic Values	1	2026	Solar	CZ	B16	100	107.1864650	
+Monthly Domestic Values	2	2026	Solar	CZ	B16	100	163.7890400	
+Monthly Domestic Values	3	2026	Solar	CZ	B16	100	462.8032400	
+Monthly Domestic Values	4	2026	Solar	CZ	B16	100	611.9275850	
+Monthly Domestic Values	5	2026	Solar	CZ	B16	100	701.3922750	
+Monthly Domestic Values	6	2026	Solar	CZ	B16	100	677.2860925	
+Monthly Domestic Values	1	2026	Waste	CZ	B17	100	23.4489875	
+Monthly Domestic Values	2	2026	Waste	CZ	B17	100	22.0129850	
+Monthly Domestic Values	3	2026	Waste	CZ	B17	100	24.1152125	
+Monthly Domestic Values	4	2026	Waste	CZ	B17	100	24.0760650	
+Monthly Domestic Values	5	2026	Waste	CZ	B17	100	25.4771025	
+Monthly Domestic Values	6	2026	Waste	CZ	B17	100	22.8009525	
+Monthly Domestic Values	1	2026	Wind Onshore	CZ	B19	100	74.9444350	
+Monthly Domestic Values	2	2026	Wind Onshore	CZ	B19	100	56.9018900	
+Monthly Domestic Values	3	2026	Wind Onshore	CZ	B19	100	57.9018800	
+Monthly Domestic Values	4	2026	Wind Onshore	CZ	B19	100	63.1409675	
+Monthly Domestic Values	5	2026	Wind Onshore	CZ	B19	100	47.1973625	
+Monthly Domestic Values	6	2026	Wind Onshore	CZ	B19	100	41.6312050	
+Monthly Domestic Values	1	2026	Biomass	DE	B01	100	3197.5196749	
+Monthly Domestic Values	2	2026	Biomass	DE	B01	100	2861.4887242	
+Monthly Domestic Values	3	2026	Biomass	DE	B01	100	3060.7028389	
+Monthly Domestic Values	4	2026	Biomass	DE	B01	100	2960.2507758	
+Monthly Domestic Values	5	2026	Biomass	DE	B01	100	2938.0627048	
+Monthly Domestic Values	6	2026	Biomass	DE	B01	100	2691.7335065	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	DE	(B10)	100	895.3564056	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	DE	(B10)	100	705.7940878	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	DE	(B10)	100	1078.5014057	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	DE	(B10)	100	1183.6954724	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	DE	(B10)	100	1187.1310288	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	DE	(B10)	100	1156.0315950	
+Monthly Domestic Values	1	2026	Export	DE	67	100	5791.5057310	
+Monthly Domestic Values	2	2026	Export	DE	67	100	5237.5249290	
+Monthly Domestic Values	3	2026	Export	DE	67	100	4818.2095440	
+Monthly Domestic Values	4	2026	Export	DE	67	100	4124.4343310	
+Monthly Domestic Values	5	2026	Export	DE	67	100	3446.0790740	
+Monthly Domestic Values	6	2026	Export	DE	67	100	2962.6984940	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	DE	B02	100	6861.3473870	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	DE	B02	100	6432.3076307	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	DE	B02	100	6846.7767830	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	DE	B02	100	4207.3168702	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	DE	B02	100	4516.0483406	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	DE	B02	100	4340.6048332	
+Monthly Domestic Values	1	2026	Fossil Coal-derived gas	DE	B03	100	401.6141255	
+Monthly Domestic Values	2	2026	Fossil Coal-derived gas	DE	B03	100	341.5069555	
+Monthly Domestic Values	3	2026	Fossil Coal-derived gas	DE	B03	100	397.7696316	
+Monthly Domestic Values	4	2026	Fossil Coal-derived gas	DE	B03	100	373.5362934	
+Monthly Domestic Values	5	2026	Fossil Coal-derived gas	DE	B03	100	362.8052602	
+Monthly Domestic Values	6	2026	Fossil Coal-derived gas	DE	B03	100	311.3424512	
+Monthly Domestic Values	1	2026	Fossil Gas	DE	B04	100	9819.2218949	
+Monthly Domestic Values	2	2026	Fossil Gas	DE	B04	100	8034.9646250	
+Monthly Domestic Values	3	2026	Fossil Gas	DE	B04	100	4666.2268761	
+Monthly Domestic Values	4	2026	Fossil Gas	DE	B04	100	3779.6882401	
+Monthly Domestic Values	5	2026	Fossil Gas	DE	B04	100	3147.9428037	
+Monthly Domestic Values	6	2026	Fossil Gas	DE	B04	100	2908.0283034	
+Monthly Domestic Values	1	2026	Fossil Hard coal	DE	B05	100	4405.2398104	
+Monthly Domestic Values	2	2026	Fossil Hard coal	DE	B05	100	3318.2686116	
+Monthly Domestic Values	3	2026	Fossil Hard coal	DE	B05	100	2987.4847940	
+Monthly Domestic Values	4	2026	Fossil Hard coal	DE	B05	100	2218.4256996	
+Monthly Domestic Values	5	2026	Fossil Hard coal	DE	B05	100	1924.0484712	
+Monthly Domestic Values	6	2026	Fossil Hard coal	DE	B05	100	1516.5732486	
+Monthly Domestic Values	1	2026	Fossil Oil	DE	B06	100	195.5610894	
+Monthly Domestic Values	2	2026	Fossil Oil	DE	B06	100	224.3940275	
+Monthly Domestic Values	3	2026	Fossil Oil	DE	B06	100	192.9551640	
+Monthly Domestic Values	4	2026	Fossil Oil	DE	B06	100	225.8286414	
+Monthly Domestic Values	5	2026	Fossil Oil	DE	B06	100	209.6249043	
+Monthly Domestic Values	6	2026	Fossil Oil	DE	B06	100	230.3302484	
+Monthly Domestic Values	1	2026	Geothermal	DE	B09	100	23.7041079	
+Monthly Domestic Values	2	2026	Geothermal	DE	B09	100	19.0093468	
+Monthly Domestic Values	3	2026	Geothermal	DE	B09	100	19.8345856	
+Monthly Domestic Values	4	2026	Geothermal	DE	B09	100	17.6150005	
+Monthly Domestic Values	5	2026	Geothermal	DE	B09	100	15.4452427	
+Monthly Domestic Values	6	2026	Geothermal	DE	B09	100	14.1141049	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	DE	B10	100	754.2086704	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	DE	B10	100	607.8332565	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	DE	B10	100	867.7179083	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	DE	B10	100	915.2575740	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	DE	B10	100	940.2811866	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	DE	B10	100	930.7910457	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	DE	B11	100	833.9020401	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	DE	B11	100	946.1962446	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	DE	B11	100	1046.0106978	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	DE	B11	100	1002.3579541	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	DE	B11	100	1040.8657847	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	DE	B11	100	1248.7035722	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	DE	B12	100	81.4726025	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	DE	B12	100	49.9456186	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	DE	B12	100	91.4410649	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	DE	B12	100	69.3545666	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	DE	B12	100	99.9597197	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	DE	B12	100	170.5816603	
+Monthly Domestic Values	1	2026	Import	DE	99	100	4391.1048500	
+Monthly Domestic Values	2	2026	Import	DE	99	100	3422.9735660	
+Monthly Domestic Values	3	2026	Import	DE	99	100	4643.7468780	
+Monthly Domestic Values	4	2026	Import	DE	99	100	4406.0546770	
+Monthly Domestic Values	5	2026	Import	DE	99	100	4888.5936560	
+Monthly Domestic Values	6	2026	Import	DE	99	100	4860.9314290	
+Monthly Domestic Values	1	2026	Other	DE	B20	100	227.3897031	
+Monthly Domestic Values	2	2026	Other	DE	B20	100	199.6060273	
+Monthly Domestic Values	3	2026	Other	DE	B20	100	172.3184334	
+Monthly Domestic Values	4	2026	Other	DE	B20	100	142.1253196	
+Monthly Domestic Values	5	2026	Other	DE	B20	100	134.1696590	
+Monthly Domestic Values	6	2026	Other	DE	B20	100	98.7675166	
+Monthly Domestic Values	1	2026	Other renewable	DE	B15	100	59.2725125	
+Monthly Domestic Values	2	2026	Other renewable	DE	B15	100	54.6475553	
+Monthly Domestic Values	3	2026	Other renewable	DE	B15	100	53.6633412	
+Monthly Domestic Values	4	2026	Other renewable	DE	B15	100	56.2172407	
+Monthly Domestic Values	5	2026	Other renewable	DE	B15	100	59.9760516	
+Monthly Domestic Values	6	2026	Other renewable	DE	B15	100	56.7930613	
+Monthly Domestic Values	1	2026	Solar	DE	B16	100	1636.8337951	
+Monthly Domestic Values	2	2026	Solar	DE	B16	100	2535.8678617	
+Monthly Domestic Values	3	2026	Solar	DE	B16	100	7301.7113341	
+Monthly Domestic Values	4	2026	Solar	DE	B16	100	10046.4288659	
+Monthly Domestic Values	5	2026	Solar	DE	B16	100	11548.9687344	
+Monthly Domestic Values	6	2026	Solar	DE	B16	100	11160.7060572	
+Monthly Domestic Values	1	2026	Waste	DE	B17	100	550.7482141	
+Monthly Domestic Values	2	2026	Waste	DE	B17	100	515.2265627	
+Monthly Domestic Values	3	2026	Waste	DE	B17	100	548.0813543	
+Monthly Domestic Values	4	2026	Waste	DE	B17	100	538.2457709	
+Monthly Domestic Values	5	2026	Waste	DE	B17	100	498.4723234	
+Monthly Domestic Values	6	2026	Waste	DE	B17	100	463.1098988	
+Monthly Domestic Values	1	2026	Wind Offshore	DE	B18	100	3727.2743065	
+Monthly Domestic Values	2	2026	Wind Offshore	DE	B18	100	3690.0470558	
+Monthly Domestic Values	3	2026	Wind Offshore	DE	B18	100	2314.1099155	
+Monthly Domestic Values	4	2026	Wind Offshore	DE	B18	100	1843.6143375	
+Monthly Domestic Values	5	2026	Wind Offshore	DE	B18	100	1527.7739585	
+Monthly Domestic Values	6	2026	Wind Offshore	DE	B18	100	1499.7397275	
+Monthly Domestic Values	1	2026	Wind Onshore	DE	B19	100	13016.9475557	
+Monthly Domestic Values	2	2026	Wind Onshore	DE	B19	100	11155.2781914	
+Monthly Domestic Values	3	2026	Wind Onshore	DE	B19	100	9098.8017310	
+Monthly Domestic Values	4	2026	Wind Onshore	DE	B19	100	7882.4876926	
+Monthly Domestic Values	5	2026	Wind Onshore	DE	B19	100	5474.8234131	
+Monthly Domestic Values	6	2026	Wind Onshore	DE	B19	100	6393.4668810	
+Monthly Domestic Values	1	2026	Biomass	DK	B01	100	642.4379582	
+Monthly Domestic Values	2	2026	Biomass	DK	B01	100	552.3486625	
+Monthly Domestic Values	3	2026	Biomass	DK	B01	100	519.4943684	
+Monthly Domestic Values	4	2026	Biomass	DK	B01	100	430.8759384	
+Monthly Domestic Values	5	2026	Biomass	DK	B01	100	466.5959428	
+Monthly Domestic Values	6	2026	Biomass	DK	B01	100	274.5662364	
+Monthly Domestic Values	1	2026	Export	DK	67	100	1457.6315630	
+Monthly Domestic Values	2	2026	Export	DK	67	100	1180.6776870	
+Monthly Domestic Values	3	2026	Export	DK	67	100	1661.4974590	
+Monthly Domestic Values	4	2026	Export	DK	67	100	1769.6201380	
+Monthly Domestic Values	5	2026	Export	DK	67	100	1669.9167100	
+Monthly Domestic Values	6	2026	Export	DK	67	100	1298.8913920	
+Monthly Domestic Values	1	2026	Fossil Gas	DK	B04	100	127.7875280	
+Monthly Domestic Values	2	2026	Fossil Gas	DK	B04	100	105.1076116	
+Monthly Domestic Values	3	2026	Fossil Gas	DK	B04	100	54.3993945	
+Monthly Domestic Values	4	2026	Fossil Gas	DK	B04	100	36.4058414	
+Monthly Domestic Values	5	2026	Fossil Gas	DK	B04	100	43.7225583	
+Monthly Domestic Values	6	2026	Fossil Gas	DK	B04	100	48.2642199	
+Monthly Domestic Values	1	2026	Fossil Hard coal	DK	B05	100	206.9978899	
+Monthly Domestic Values	2	2026	Fossil Hard coal	DK	B05	100	169.9904972	
+Monthly Domestic Values	3	2026	Fossil Hard coal	DK	B05	100	73.7285314	
+Monthly Domestic Values	4	2026	Fossil Hard coal	DK	B05	100	41.6023519	
+Monthly Domestic Values	1	2026	Fossil Oil	DK	B06	100	16.1500593	
+Monthly Domestic Values	2	2026	Fossil Oil	DK	B06	100	15.2180159	
+Monthly Domestic Values	3	2026	Fossil Oil	DK	B06	100	8.6938551	
+Monthly Domestic Values	4	2026	Fossil Oil	DK	B06	100	7.5316767	
+Monthly Domestic Values	5	2026	Fossil Oil	DK	B06	100	6.7640227	
+Monthly Domestic Values	6	2026	Fossil Oil	DK	B06	100	5.4130538	
+Monthly Domestic Values	1	2026	Import	DK	99	100	1746.9035270	
+Monthly Domestic Values	2	2026	Import	DK	99	100	1655.7927380	
+Monthly Domestic Values	3	2026	Import	DK	99	100	2330.5928310	
+Monthly Domestic Values	4	2026	Import	DK	99	100	2408.8287130	
+Monthly Domestic Values	5	2026	Import	DK	99	100	2288.8123060	
+Monthly Domestic Values	6	2026	Import	DK	99	100	2201.9014980	
+Monthly Domestic Values	1	2026	Solar	DK	B16	100	57.2353241	
+Monthly Domestic Values	2	2026	Solar	DK	B16	100	120.3204618	
+Monthly Domestic Values	3	2026	Solar	DK	B16	100	461.9788373	
+Monthly Domestic Values	4	2026	Solar	DK	B16	100	638.2452958	
+Monthly Domestic Values	5	2026	Solar	DK	B16	100	733.2825173	
+Monthly Domestic Values	6	2026	Solar	DK	B16	100	765.2411901	
+Monthly Domestic Values	1	2026	Waste	DK	B17	100	195.3868577	
+Monthly Domestic Values	2	2026	Waste	DK	B17	100	182.1375418	
+Monthly Domestic Values	3	2026	Waste	DK	B17	100	231.4281861	
+Monthly Domestic Values	4	2026	Waste	DK	B17	100	200.7593490	
+Monthly Domestic Values	5	2026	Waste	DK	B17	100	187.4385730	
+Monthly Domestic Values	6	2026	Waste	DK	B17	100	134.4667238	
+Monthly Domestic Values	1	2026	Wind Offshore	DK	B18	100	1448.8189350	
+Monthly Domestic Values	2	2026	Wind Offshore	DK	B18	100	1181.0283856	
+Monthly Domestic Values	3	2026	Wind Offshore	DK	B18	100	917.2770783	
+Monthly Domestic Values	4	2026	Wind Offshore	DK	B18	100	713.5448046	
+Monthly Domestic Values	5	2026	Wind Offshore	DK	B18	100	573.6591899	
+Monthly Domestic Values	6	2026	Wind Offshore	DK	B18	100	589.6849732	
+Monthly Domestic Values	1	2026	Wind Onshore	DK	B19	100	1382.8431340	
+Monthly Domestic Values	2	2026	Wind Onshore	DK	B19	100	1165.1587908	
+Monthly Domestic Values	3	2026	Wind Onshore	DK	B19	100	961.6226124	
+Monthly Domestic Values	4	2026	Wind Onshore	DK	B19	100	793.0534334	
+Monthly Domestic Values	5	2026	Wind Onshore	DK	B19	100	536.1368633	
+Monthly Domestic Values	6	2026	Wind Onshore	DK	B19	100	531.2083588	
+Monthly Domestic Values	1	2026	Biomass	EE	B01	100	62.0289750	
+Monthly Domestic Values	2	2026	Biomass	EE	B01	100	53.4454000	
+Monthly Domestic Values	3	2026	Biomass	EE	B01	100	35.7200500	
+Monthly Domestic Values	4	2026	Biomass	EE	B01	100	32.6343250	
+Monthly Domestic Values	5	2026	Biomass	EE	B01	100	29.9006500	
+Monthly Domestic Values	6	2026	Biomass	EE	B01	100	33.8512500	
+Monthly Domestic Values	3	2026	Energy storage	EE	B25	100	2.0939500	
+Monthly Domestic Values	4	2026	Energy storage	EE	B25	100	3.2402500	
+Monthly Domestic Values	5	2026	Energy storage	EE	B25	100	3.0659750	
+Monthly Domestic Values	6	2026	Energy storage	EE	B25	100	4.8872000	
+Monthly Domestic Values	1	2026	Export	EE	67	100	198.3923440	
+Monthly Domestic Values	2	2026	Export	EE	67	100	183.5644930	
+Monthly Domestic Values	3	2026	Export	EE	67	100	303.7280730	
+Monthly Domestic Values	4	2026	Export	EE	67	100	241.0034400	
+Monthly Domestic Values	5	2026	Export	EE	67	100	334.3123260	
+Monthly Domestic Values	6	2026	Export	EE	67	100	305.7850650	
+Monthly Domestic Values	1	2026	Fossil Coal-derived gas	EE	B03	100	42.3679750	
+Monthly Domestic Values	2	2026	Fossil Coal-derived gas	EE	B03	100	35.8688500	
+Monthly Domestic Values	3	2026	Fossil Coal-derived gas	EE	B03	100	41.2495250	
+Monthly Domestic Values	4	2026	Fossil Coal-derived gas	EE	B03	100	37.1818750	
+Monthly Domestic Values	5	2026	Fossil Coal-derived gas	EE	B03	100	37.8552500	
+Monthly Domestic Values	6	2026	Fossil Coal-derived gas	EE	B03	100	44.8903500	
+Monthly Domestic Values	1	2026	Fossil Gas	EE	B04	100	4.5375000	
+Monthly Domestic Values	2	2026	Fossil Gas	EE	B04	100	3.9447750	
+Monthly Domestic Values	3	2026	Fossil Gas	EE	B04	100	3.3160250	
+Monthly Domestic Values	4	2026	Fossil Gas	EE	B04	100	3.2558000	
+Monthly Domestic Values	5	2026	Fossil Gas	EE	B04	100	1.8037250	
+Monthly Domestic Values	6	2026	Fossil Gas	EE	B04	100	0.9150000	
+Monthly Domestic Values	1	2026	Fossil Oil shale	EE	B07	100	261.9150750	
+Monthly Domestic Values	2	2026	Fossil Oil shale	EE	B07	100	254.0952250	
+Monthly Domestic Values	3	2026	Fossil Oil shale	EE	B07	100	75.1059250	
+Monthly Domestic Values	4	2026	Fossil Oil shale	EE	B07	100	54.6886000	
+Monthly Domestic Values	5	2026	Fossil Oil shale	EE	B07	100	63.4429750	
+Monthly Domestic Values	6	2026	Fossil Oil shale	EE	B07	100	20.5034250	
+Monthly Domestic Values	1	2026	Fossil Peat	EE	B08	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Peat	EE	B08	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Peat	EE	B08	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Peat	EE	B08	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Peat	EE	B08	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Peat	EE	B08	100	0.0000000	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	EE	B11	100	0.5017250	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	EE	B11	100	0.1967500	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	EE	B11	100	0.5647750	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	EE	B11	100	0.3986500	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	EE	B11	100	0.1355500	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	EE	B11	100	0.2221000	
+Monthly Domestic Values	1	2026	Import	EE	99	100	652.6916460	
+Monthly Domestic Values	2	2026	Import	EE	99	100	521.0830780	
+Monthly Domestic Values	3	2026	Import	EE	99	100	600.3669510	
+Monthly Domestic Values	4	2026	Import	EE	99	100	479.5686740	
+Monthly Domestic Values	5	2026	Import	EE	99	100	523.4056330	
+Monthly Domestic Values	6	2026	Import	EE	99	100	527.6478850	
+Monthly Domestic Values	1	2026	Other	EE	B20	100	0.0000000	
+Monthly Domestic Values	2	2026	Other	EE	B20	100	0.0000000	
+Monthly Domestic Values	3	2026	Other	EE	B20	100	0.0000000	
+Monthly Domestic Values	4	2026	Other	EE	B20	100	0.0000000	
+Monthly Domestic Values	5	2026	Other	EE	B20	100	0.0000000	
+Monthly Domestic Values	6	2026	Other	EE	B20	100	0.0000000	
+Monthly Domestic Values	1	2026	Other renewable	EE	B15	100	0.5530250	
+Monthly Domestic Values	2	2026	Other renewable	EE	B15	100	0.3031250	
+Monthly Domestic Values	3	2026	Other renewable	EE	B15	100	0.1266250	
+Monthly Domestic Values	4	2026	Other renewable	EE	B15	100	0.0739000	
+Monthly Domestic Values	5	2026	Other renewable	EE	B15	100	0.0114250	
+Monthly Domestic Values	6	2026	Other renewable	EE	B15	100	0.1495750	
+Monthly Domestic Values	1	2026	Solar	EE	B16	100	4.7898772	
+Monthly Domestic Values	2	2026	Solar	EE	B16	100	22.3500500	
+Monthly Domestic Values	3	2026	Solar	EE	B16	100	131.6597750	
+Monthly Domestic Values	4	2026	Solar	EE	B16	100	162.8516750	
+Monthly Domestic Values	5	2026	Solar	EE	B16	100	183.6454370	
+Monthly Domestic Values	6	2026	Solar	EE	B16	100	186.2078000	
+Monthly Domestic Values	1	2026	Waste	EE	B17	100	11.8128500	
+Monthly Domestic Values	2	2026	Waste	EE	B17	100	10.6864500	
+Monthly Domestic Values	3	2026	Waste	EE	B17	100	12.3228250	
+Monthly Domestic Values	4	2026	Waste	EE	B17	100	12.0265000	
+Monthly Domestic Values	5	2026	Waste	EE	B17	100	12.6839250	
+Monthly Domestic Values	6	2026	Waste	EE	B17	100	12.4701750	
+Monthly Domestic Values	1	2026	Wind Onshore	EE	B19	100	103.4698500	
+Monthly Domestic Values	2	2026	Wind Onshore	EE	B19	100	118.5222250	
+Monthly Domestic Values	3	2026	Wind Onshore	EE	B19	100	134.2729250	
+Monthly Domestic Values	4	2026	Wind Onshore	EE	B19	100	120.5755500	
+Monthly Domestic Values	5	2026	Wind Onshore	EE	B19	100	94.1894750	
+Monthly Domestic Values	6	2026	Wind Onshore	EE	B19	100	60.4696500	
+Monthly Domestic Values	1	2026	Biomass	ES	B01	100	306.8630000	
+Monthly Domestic Values	2	2026	Biomass	ES	B01	100	205.3660000	
+Monthly Domestic Values	3	2026	Biomass	ES	B01	100	308.1900000	
+Monthly Domestic Values	4	2026	Biomass	ES	B01	100	274.7070000	
+Monthly Domestic Values	5	2026	Biomass	ES	B01	100	305.0200000	
+Monthly Domestic Values	6	2026	Biomass	ES	B01	100	326.9460000	
+Monthly Domestic Values	3	2026	Consumption of Energy storage	ES	(B25)	100	0.0560000	
+Monthly Domestic Values	4	2026	Consumption of Energy storage	ES	(B25)	100	0.0390000	
+Monthly Domestic Values	5	2026	Consumption of Energy storage	ES	(B25)	100	0.0330000	
+Monthly Domestic Values	6	2026	Consumption of Energy storage	ES	(B25)	100	0.6400000	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	ES	(B10)	100	776.2420000	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	ES	(B10)	100	910.8200000	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	ES	(B10)	100	925.1620000	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	ES	(B10)	100	1084.7540000	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	ES	(B10)	100	1144.3490000	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	ES	(B10)	100	983.2520000	
+Monthly Domestic Values	1	2026	Energy storage	ES	B25	100	0.6790000	
+Monthly Domestic Values	2	2026	Energy storage	ES	B25	100	0.9790000	
+Monthly Domestic Values	3	2026	Energy storage	ES	B25	100	0.7660000	
+Monthly Domestic Values	4	2026	Energy storage	ES	B25	100	1.6370000	
+Monthly Domestic Values	5	2026	Energy storage	ES	B25	100	2.9530000	
+Monthly Domestic Values	6	2026	Energy storage	ES	B25	100	0.9530000	
+Monthly Domestic Values	1	2026	Export	ES	67	100	1675.6372700	
+Monthly Domestic Values	2	2026	Export	ES	67	100	1079.7434700	
+Monthly Domestic Values	3	2026	Export	ES	67	100	1672.5584400	
+Monthly Domestic Values	4	2026	Export	ES	67	100	1597.6450200	
+Monthly Domestic Values	5	2026	Export	ES	67	100	1733.0474300	
+Monthly Domestic Values	6	2026	Export	ES	67	100	1855.8842900	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	ES	B02	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	ES	B02	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	ES	B02	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	ES	B02	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	ES	B02	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	ES	B02	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Coal-derived gas	ES	B03	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Coal-derived gas	ES	B03	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Coal-derived gas	ES	B03	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Coal-derived gas	ES	B03	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Coal-derived gas	ES	B03	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Coal-derived gas	ES	B03	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Gas	ES	B04	100	4645.0940000	
+Monthly Domestic Values	2	2026	Fossil Gas	ES	B04	100	2865.6590000	
+Monthly Domestic Values	3	2026	Fossil Gas	ES	B04	100	3322.7810000	
+Monthly Domestic Values	4	2026	Fossil Gas	ES	B04	100	3061.5280000	
+Monthly Domestic Values	5	2026	Fossil Gas	ES	B04	100	3477.9030000	
+Monthly Domestic Values	6	2026	Fossil Gas	ES	B04	100	4182.8360000	
+Monthly Domestic Values	1	2026	Fossil Hard coal	ES	B05	100	20.2080000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	ES	B05	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Hard coal	ES	B05	100	13.0690000	
+Monthly Domestic Values	4	2026	Fossil Hard coal	ES	B05	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Hard coal	ES	B05	100	80.5800000	
+Monthly Domestic Values	6	2026	Fossil Hard coal	ES	B05	100	12.8690000	
+Monthly Domestic Values	1	2026	Fossil Oil	ES	B06	100	19.7400000	
+Monthly Domestic Values	2	2026	Fossil Oil	ES	B06	100	12.2530000	
+Monthly Domestic Values	3	2026	Fossil Oil	ES	B06	100	14.3410000	
+Monthly Domestic Values	4	2026	Fossil Oil	ES	B06	100	11.8150000	
+Monthly Domestic Values	5	2026	Fossil Oil	ES	B06	100	12.5710000	
+Monthly Domestic Values	6	2026	Fossil Oil	ES	B06	100	14.3670000	
+Monthly Domestic Values	1	2026	Fossil Oil shale	ES	B07	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Oil shale	ES	B07	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Oil shale	ES	B07	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Oil shale	ES	B07	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Oil shale	ES	B07	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Oil shale	ES	B07	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Peat	ES	B08	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Peat	ES	B08	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Peat	ES	B08	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Peat	ES	B08	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Peat	ES	B08	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Peat	ES	B08	100	0.0000000	
+Monthly Domestic Values	1	2026	Geothermal	ES	B09	100	0.0000000	
+Monthly Domestic Values	2	2026	Geothermal	ES	B09	100	0.0000000	
+Monthly Domestic Values	3	2026	Geothermal	ES	B09	100	0.0000000	
+Monthly Domestic Values	4	2026	Geothermal	ES	B09	100	0.0000000	
+Monthly Domestic Values	5	2026	Geothermal	ES	B09	100	0.0000000	
+Monthly Domestic Values	6	2026	Geothermal	ES	B09	100	0.0000000	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	ES	B10	100	765.8120000	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	ES	B10	100	737.1760000	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	ES	B10	100	1036.8370000	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	ES	B10	100	858.9200000	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	ES	B10	100	837.5700000	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	ES	B10	100	878.7040000	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	ES	B11	100	782.0840000	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	ES	B11	100	947.3120000	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	ES	B11	100	1001.0980000	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	ES	B11	100	809.0380000	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	ES	B11	100	873.2010000	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	ES	B11	100	632.4410000	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	ES	B12	100	2061.1830000	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	ES	B12	100	3227.6560000	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	ES	B12	100	2850.6010000	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	ES	B12	100	1519.3170000	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	ES	B12	100	1617.2660000	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	ES	B12	100	1232.4770000	
+Monthly Domestic Values	1	2026	Import	ES	99	100	837.6404850	
+Monthly Domestic Values	2	2026	Import	ES	99	100	691.9228100	
+Monthly Domestic Values	3	2026	Import	ES	99	100	619.1865100	
+Monthly Domestic Values	4	2026	Import	ES	99	100	951.2643300	
+Monthly Domestic Values	5	2026	Import	ES	99	100	775.7359600	
+Monthly Domestic Values	6	2026	Import	ES	99	100	681.7050030	
+Monthly Domestic Values	1	2026	Marine	ES	B13	100	0.0000000	
+Monthly Domestic Values	2	2026	Marine	ES	B13	100	0.0000000	
+Monthly Domestic Values	3	2026	Marine	ES	B13	100	0.0000000	
+Monthly Domestic Values	4	2026	Marine	ES	B13	100	0.0000000	
+Monthly Domestic Values	5	2026	Marine	ES	B13	100	0.0000000	
+Monthly Domestic Values	6	2026	Marine	ES	B13	100	0.0000000	
+Monthly Domestic Values	1	2026	Nuclear	ES	B14	100	5234.1080000	
+Monthly Domestic Values	2	2026	Nuclear	ES	B14	100	4028.5400000	
+Monthly Domestic Values	3	2026	Nuclear	ES	B14	100	3915.6050000	
+Monthly Domestic Values	4	2026	Nuclear	ES	B14	100	3886.6300000	
+Monthly Domestic Values	5	2026	Nuclear	ES	B14	100	3750.2290000	
+Monthly Domestic Values	6	2026	Nuclear	ES	B14	100	4456.1080000	
+Monthly Domestic Values	1	2026	Other	ES	B20	100	3.0460000	
+Monthly Domestic Values	2	2026	Other	ES	B20	100	2.5610000	
+Monthly Domestic Values	3	2026	Other	ES	B20	100	5.0950000	
+Monthly Domestic Values	4	2026	Other	ES	B20	100	8.7710000	
+Monthly Domestic Values	5	2026	Other	ES	B20	100	9.6530000	
+Monthly Domestic Values	6	2026	Other	ES	B20	100	7.5870000	
+Monthly Domestic Values	1	2026	Other renewable	ES	B15	100	47.0920000	
+Monthly Domestic Values	2	2026	Other renewable	ES	B15	100	40.7000000	
+Monthly Domestic Values	3	2026	Other renewable	ES	B15	100	51.3490000	
+Monthly Domestic Values	4	2026	Other renewable	ES	B15	100	49.0230000	
+Monthly Domestic Values	5	2026	Other renewable	ES	B15	100	48.2050000	
+Monthly Domestic Values	6	2026	Other renewable	ES	B15	100	45.8890000	
+Monthly Domestic Values	1	2026	Solar	ES	B16	100	2223.2850000	
+Monthly Domestic Values	2	2026	Solar	ES	B16	100	2562.0650000	
+Monthly Domestic Values	3	2026	Solar	ES	B16	100	4646.4570000	
+Monthly Domestic Values	4	2026	Solar	ES	B16	100	5416.8680000	
+Monthly Domestic Values	5	2026	Solar	ES	B16	100	6623.9720000	
+Monthly Domestic Values	6	2026	Solar	ES	B16	100	7623.7130000	
+Monthly Domestic Values	1	2026	Waste	ES	B17	100	130.1060000	
+Monthly Domestic Values	2	2026	Waste	ES	B17	100	91.5890000	
+Monthly Domestic Values	3	2026	Waste	ES	B17	100	104.5910000	
+Monthly Domestic Values	4	2026	Waste	ES	B17	100	137.5560000	
+Monthly Domestic Values	5	2026	Waste	ES	B17	100	158.7970000	
+Monthly Domestic Values	6	2026	Waste	ES	B17	100	165.4230000	
+Monthly Domestic Values	1	2026	Wind Offshore	ES	B18	100	0.0000000	
+Monthly Domestic Values	2	2026	Wind Offshore	ES	B18	100	0.0000000	
+Monthly Domestic Values	3	2026	Wind Offshore	ES	B18	100	0.0000000	
+Monthly Domestic Values	4	2026	Wind Offshore	ES	B18	100	0.0000000	
+Monthly Domestic Values	5	2026	Wind Offshore	ES	B18	100	0.0000000	
+Monthly Domestic Values	6	2026	Wind Offshore	ES	B18	100	0.0000000	
+Monthly Domestic Values	1	2026	Wind Onshore	ES	B19	100	7815.4410000	
+Monthly Domestic Values	2	2026	Wind Onshore	ES	B19	100	5904.3830000	
+Monthly Domestic Values	3	2026	Wind Onshore	ES	B19	100	4893.9680000	
+Monthly Domestic Values	4	2026	Wind Onshore	ES	B19	100	3645.7530000	
+Monthly Domestic Values	5	2026	Wind Onshore	ES	B19	100	3137.9000000	
+Monthly Domestic Values	6	2026	Wind Onshore	ES	B19	100	3504.3150000	
+Monthly Domestic Values	1	2026	Biomass	FI	B01	100	1074.6797075	
+Monthly Domestic Values	2	2026	Biomass	FI	B01	100	1070.8782000	
+Monthly Domestic Values	3	2026	Biomass	FI	B01	100	748.7036350	
+Monthly Domestic Values	4	2026	Biomass	FI	B01	100	773.2054950	
+Monthly Domestic Values	5	2026	Biomass	FI	B01	100	661.9005200	
+Monthly Domestic Values	6	2026	Biomass	FI	B01	100	555.5510225	
+Monthly Domestic Values	1	2026	Consumption of Energy storage	FI	(B25)	100	22.1611550	
+Monthly Domestic Values	2	2026	Consumption of Energy storage	FI	(B25)	100	23.6652878	
+Monthly Domestic Values	3	2026	Consumption of Energy storage	FI	(B25)	100	30.0747121	
+Monthly Domestic Values	4	2026	Consumption of Energy storage	FI	(B25)	100	38.6218862	
+Monthly Domestic Values	5	2026	Consumption of Energy storage	FI	(B25)	100	44.9128674	
+Monthly Domestic Values	6	2026	Consumption of Energy storage	FI	(B25)	100	48.5201868	
+Monthly Domestic Values	1	2026	Energy storage	FI	B25	100	24.3533956	
+Monthly Domestic Values	2	2026	Energy storage	FI	B25	100	25.6962366	
+Monthly Domestic Values	3	2026	Energy storage	FI	B25	100	29.9565344	
+Monthly Domestic Values	4	2026	Energy storage	FI	B25	100	37.3282860	
+Monthly Domestic Values	5	2026	Energy storage	FI	B25	100	44.9386995	
+Monthly Domestic Values	6	2026	Energy storage	FI	B25	100	51.7376692	
+Monthly Domestic Values	1	2026	Export	FI	67	100	593.3856900	
+Monthly Domestic Values	2	2026	Export	FI	67	100	486.0159910	
+Monthly Domestic Values	3	2026	Export	FI	67	100	719.5556620	
+Monthly Domestic Values	4	2026	Export	FI	67	100	381.6259840	
+Monthly Domestic Values	5	2026	Export	FI	67	100	524.5613790	
+Monthly Domestic Values	6	2026	Export	FI	67	100	645.9179630	
+Monthly Domestic Values	1	2026	Fossil Gas	FI	B04	100	485.2946455	
+Monthly Domestic Values	2	2026	Fossil Gas	FI	B04	100	498.6582865	
+Monthly Domestic Values	3	2026	Fossil Gas	FI	B04	100	36.0454600	
+Monthly Domestic Values	4	2026	Fossil Gas	FI	B04	100	28.2859930	
+Monthly Domestic Values	5	2026	Fossil Gas	FI	B04	100	27.9993675	
+Monthly Domestic Values	6	2026	Fossil Gas	FI	B04	100	22.0303330	
+Monthly Domestic Values	1	2026	Fossil Hard coal	FI	B05	100	116.1646563	
+Monthly Domestic Values	2	2026	Fossil Hard coal	FI	B05	100	110.3724812	
+Monthly Domestic Values	3	2026	Fossil Hard coal	FI	B05	100	2.3089169	
+Monthly Domestic Values	4	2026	Fossil Hard coal	FI	B05	100	5.0873578	
+Monthly Domestic Values	5	2026	Fossil Hard coal	FI	B05	100	3.0466679	
+Monthly Domestic Values	6	2026	Fossil Hard coal	FI	B05	100	2.9599557	
+Monthly Domestic Values	1	2026	Fossil Oil	FI	B06	100	0.8291367	
+Monthly Domestic Values	2	2026	Fossil Oil	FI	B06	100	0.7603558	
+Monthly Domestic Values	3	2026	Fossil Oil	FI	B06	100	0.4423579	
+Monthly Domestic Values	4	2026	Fossil Oil	FI	B06	100	0.5984294	
+Monthly Domestic Values	5	2026	Fossil Oil	FI	B06	100	0.3640664	
+Monthly Domestic Values	6	2026	Fossil Oil	FI	B06	100	0.5782970	
+Monthly Domestic Values	1	2026	Fossil Peat	FI	B08	100	335.9110275	
+Monthly Domestic Values	2	2026	Fossil Peat	FI	B08	100	307.8342175	
+Monthly Domestic Values	3	2026	Fossil Peat	FI	B08	100	119.5284702	
+Monthly Domestic Values	4	2026	Fossil Peat	FI	B08	100	66.3633070	
+Monthly Domestic Values	5	2026	Fossil Peat	FI	B08	100	31.8444565	
+Monthly Domestic Values	6	2026	Fossil Peat	FI	B08	100	7.2736227	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	FI	B11	100	1308.1040775	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	FI	B11	100	1126.2959750	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	FI	B11	100	814.4300475	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	FI	B11	100	935.5543550	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	FI	B11	100	946.8794075	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	FI	B11	100	977.5444875	
+Monthly Domestic Values	1	2026	Import	FI	99	100	1732.6263640	
+Monthly Domestic Values	2	2026	Import	FI	99	100	1680.4723430	
+Monthly Domestic Values	3	2026	Import	FI	99	100	866.7690390	
+Monthly Domestic Values	4	2026	Import	FI	99	100	1186.1157730	
+Monthly Domestic Values	5	2026	Import	FI	99	100	863.7845930	
+Monthly Domestic Values	6	2026	Import	FI	99	100	697.3803290	
+Monthly Domestic Values	1	2026	Nuclear	FI	B14	100	3127.9100500	
+Monthly Domestic Values	2	2026	Nuclear	FI	B14	100	2839.6271250	
+Monthly Domestic Values	3	2026	Nuclear	FI	B14	100	3080.9463250	
+Monthly Domestic Values	4	2026	Nuclear	FI	B14	100	2515.8766750	
+Monthly Domestic Values	5	2026	Nuclear	FI	B14	100	2433.4540750	
+Monthly Domestic Values	6	2026	Nuclear	FI	B14	100	2618.4329000	
+Monthly Domestic Values	1	2026	Other	FI	B20	100	273.5935500	
+Monthly Domestic Values	2	2026	Other	FI	B20	100	242.3459450	
+Monthly Domestic Values	3	2026	Other	FI	B20	100	185.3875675	
+Monthly Domestic Values	4	2026	Other	FI	B20	100	104.0553435	
+Monthly Domestic Values	5	2026	Other	FI	B20	100	101.3597260	
+Monthly Domestic Values	6	2026	Other	FI	B20	100	58.9877222	
+Monthly Domestic Values	1	2026	Other renewable	FI	B15	100	42.5235417	
+Monthly Domestic Values	2	2026	Other renewable	FI	B15	100	44.8952990	
+Monthly Domestic Values	3	2026	Other renewable	FI	B15	100	19.0799599	
+Monthly Domestic Values	4	2026	Other renewable	FI	B15	100	28.3507777	
+Monthly Domestic Values	5	2026	Other renewable	FI	B15	100	31.9891263	
+Monthly Domestic Values	6	2026	Other renewable	FI	B15	100	17.3806742	
+Monthly Domestic Values	1	2026	Solar	FI	B16	100	10.0719401	
+Monthly Domestic Values	2	2026	Solar	FI	B16	100	33.6495771	
+Monthly Domestic Values	3	2026	Solar	FI	B16	100	90.2618749	
+Monthly Domestic Values	4	2026	Solar	FI	B16	100	195.2651257	
+Monthly Domestic Values	5	2026	Solar	FI	B16	100	263.1865302	
+Monthly Domestic Values	6	2026	Solar	FI	B16	100	292.7539026	
+Monthly Domestic Values	1	2026	Waste	FI	B17	100	37.6904725	
+Monthly Domestic Values	2	2026	Waste	FI	B17	100	36.0801842	
+Monthly Domestic Values	3	2026	Waste	FI	B17	100	26.2930163	
+Monthly Domestic Values	4	2026	Waste	FI	B17	100	25.0150585	
+Monthly Domestic Values	5	2026	Waste	FI	B17	100	28.3527196	
+Monthly Domestic Values	6	2026	Waste	FI	B17	100	20.2524786	
+Monthly Domestic Values	1	2026	Wind Onshore	FI	B19	100	1606.8998185	
+Monthly Domestic Values	2	2026	Wind Onshore	FI	B19	100	1206.0285137	
+Monthly Domestic Values	3	2026	Wind Onshore	FI	B19	100	2936.9571618	
+Monthly Domestic Values	4	2026	Wind Onshore	FI	B19	100	1597.4722408	
+Monthly Domestic Values	5	2026	Wind Onshore	FI	B19	100	1593.5858540	
+Monthly Domestic Values	6	2026	Wind Onshore	FI	B19	100	1306.8657834	
+Monthly Domestic Values	1	2026	Biomass	FR	B01	100	240.2445550	
+Monthly Domestic Values	2	2026	Biomass	FR	B01	100	278.8003325	
+Monthly Domestic Values	3	2026	Biomass	FR	B01	100	338.9111800	
+Monthly Domestic Values	4	2026	Biomass	FR	B01	100	334.9504475	
+Monthly Domestic Values	5	2026	Biomass	FR	B01	100	271.1792750	
+Monthly Domestic Values	6	2026	Biomass	FR	B01	100	223.5302425	
+Monthly Domestic Values	1	2026	Consumption of Energy storage	FR	(B25)	100	15.4369400	
+Monthly Domestic Values	2	2026	Consumption of Energy storage	FR	(B25)	100	12.4972800	
+Monthly Domestic Values	3	2026	Consumption of Energy storage	FR	(B25)	100	14.2826925	
+Monthly Domestic Values	4	2026	Consumption of Energy storage	FR	(B25)	100	16.8621800	
+Monthly Domestic Values	5	2026	Consumption of Energy storage	FR	(B25)	100	31.3809550	
+Monthly Domestic Values	6	2026	Consumption of Energy storage	FR	(B25)	100	39.7257800	
+Monthly Domestic Values	1	2026	Consumption of Fossil Hard coal	FR	(B05)	100	1.5988425	
+Monthly Domestic Values	2	2026	Consumption of Fossil Hard coal	FR	(B05)	100	1.2893700	
+Monthly Domestic Values	3	2026	Consumption of Fossil Hard coal	FR	(B05)	100	1.5506175	
+Monthly Domestic Values	4	2026	Consumption of Fossil Hard coal	FR	(B05)	100	1.2935450	
+Monthly Domestic Values	5	2026	Consumption of Fossil Hard coal	FR	(B05)	100	1.2037200	
+Monthly Domestic Values	6	2026	Consumption of Fossil Hard coal	FR	(B05)	100	1.1220175	
+Monthly Domestic Values	2	2026	Consumption of Fossil Oil	FR	(B06)	100	0.0007500	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	FR	(B10)	100	458.6175225	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	FR	(B10)	100	830.5531175	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	FR	(B10)	100	893.4450325	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	FR	(B10)	100	789.0068250	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	FR	(B10)	100	962.3568675	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	FR	(B10)	100	677.9179325	
+Monthly Domestic Values	2	2026	Consumption of Wind Offshore	FR	(B18)	100	0.0246075	
+Monthly Domestic Values	3	2026	Consumption of Wind Offshore	FR	(B18)	100	0.0808450	
+Monthly Domestic Values	4	2026	Consumption of Wind Offshore	FR	(B18)	100	0.0904400	
+Monthly Domestic Values	5	2026	Consumption of Wind Offshore	FR	(B18)	100	0.0222350	
+Monthly Domestic Values	6	2026	Consumption of Wind Offshore	FR	(B18)	100	0.0553300	
+Monthly Domestic Values	1	2026	Consumption of Wind Onshore	FR	(B19)	100	3.6949150	
+Monthly Domestic Values	1	2026	Energy storage	FR	B25	100	12.3483000	
+Monthly Domestic Values	2	2026	Energy storage	FR	B25	100	9.5987550	
+Monthly Domestic Values	3	2026	Energy storage	FR	B25	100	10.7957525	
+Monthly Domestic Values	4	2026	Energy storage	FR	B25	100	16.1303475	
+Monthly Domestic Values	5	2026	Energy storage	FR	B25	100	24.1949300	
+Monthly Domestic Values	6	2026	Energy storage	FR	B25	100	32.4835300	
+Monthly Domestic Values	1	2026	Export	FR	67	100	8011.2672480	
+Monthly Domestic Values	2	2026	Export	FR	67	100	9446.2235990	
+Monthly Domestic Values	3	2026	Export	FR	67	100	10452.4732030	
+Monthly Domestic Values	4	2026	Export	FR	67	100	9633.2095200	
+Monthly Domestic Values	5	2026	Export	FR	67	100	10206.4133350	
+Monthly Domestic Values	6	2026	Export	FR	67	100	8718.9762080	
+Monthly Domestic Values	1	2026	Fossil Gas	FR	B04	100	3710.2604800	
+Monthly Domestic Values	2	2026	Fossil Gas	FR	B04	100	1361.9587775	
+Monthly Domestic Values	3	2026	Fossil Gas	FR	B04	100	1306.2845500	
+Monthly Domestic Values	4	2026	Fossil Gas	FR	B04	100	523.2613000	
+Monthly Domestic Values	5	2026	Fossil Gas	FR	B04	100	344.8883400	
+Monthly Domestic Values	6	2026	Fossil Gas	FR	B04	100	953.8462050	
+Monthly Domestic Values	1	2026	Fossil Hard coal	FR	B05	100	253.1745475	
+Monthly Domestic Values	1	2026	Fossil Oil	FR	B06	100	87.0598200	
+Monthly Domestic Values	2	2026	Fossil Oil	FR	B06	100	39.2194900	
+Monthly Domestic Values	3	2026	Fossil Oil	FR	B06	100	58.3940775	
+Monthly Domestic Values	4	2026	Fossil Oil	FR	B06	100	38.9926525	
+Monthly Domestic Values	5	2026	Fossil Oil	FR	B06	100	38.1428350	
+Monthly Domestic Values	6	2026	Fossil Oil	FR	B06	100	58.5140100	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	FR	B10	100	726.3502375	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	FR	B10	100	737.3204325	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	FR	B10	100	935.0295450	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	FR	B10	100	736.6593075	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	FR	B10	100	896.5294425	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	FR	B10	100	650.9460775	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	FR	B11	100	3373.4619525	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	FR	B11	100	3987.7499575	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	FR	B11	100	3909.7009975	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	FR	B11	100	3330.0892675	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	FR	B11	100	3629.7204825	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	FR	B11	100	2767.6699900	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	FR	B12	100	1835.2112950	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	FR	B12	100	1378.0265850	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	FR	B12	100	1650.0665875	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	FR	B12	100	765.8909650	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	FR	B12	100	1072.9455275	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	FR	B12	100	789.8288950	
+Monthly Domestic Values	1	2026	Import	FR	99	100	1566.5332380	
+Monthly Domestic Values	2	2026	Import	FR	99	100	905.7936990	
+Monthly Domestic Values	3	2026	Import	FR	99	100	969.9463400	
+Monthly Domestic Values	4	2026	Import	FR	99	100	560.0879900	
+Monthly Domestic Values	5	2026	Import	FR	99	100	505.9121380	
+Monthly Domestic Values	6	2026	Import	FR	99	100	536.3853770	
+Monthly Domestic Values	1	2026	Nuclear	FR	B14	100	36831.3604750	
+Monthly Domestic Values	2	2026	Nuclear	FR	B14	100	32435.2424675	
+Monthly Domestic Values	3	2026	Nuclear	FR	B14	100	33042.7522675	
+Monthly Domestic Values	4	2026	Nuclear	FR	B14	100	29162.7096675	
+Monthly Domestic Values	5	2026	Nuclear	FR	B14	100	28664.4991225	
+Monthly Domestic Values	6	2026	Nuclear	FR	B14	100	27764.5186850	
+Monthly Domestic Values	1	2026	Solar	FR	B16	100	1103.8577650	
+Monthly Domestic Values	2	2026	Solar	FR	B16	100	1467.1766075	
+Monthly Domestic Values	3	2026	Solar	FR	B16	100	3021.9542375	
+Monthly Domestic Values	4	2026	Solar	FR	B16	100	3473.0191275	
+Monthly Domestic Values	5	2026	Solar	FR	B16	100	3950.5428800	
+Monthly Domestic Values	6	2026	Solar	FR	B16	100	4384.4327575	
+Monthly Domestic Values	1	2026	Waste	FR	B17	100	256.6617950	
+Monthly Domestic Values	2	2026	Waste	FR	B17	100	244.2410625	
+Monthly Domestic Values	3	2026	Waste	FR	B17	100	290.1892325	
+Monthly Domestic Values	4	2026	Waste	FR	B17	100	277.9522050	
+Monthly Domestic Values	5	2026	Waste	FR	B17	100	299.5531650	
+Monthly Domestic Values	6	2026	Waste	FR	B17	100	276.0689825	
+Monthly Domestic Values	1	2026	Wind Offshore	FR	B18	100	712.2578475	
+Monthly Domestic Values	2	2026	Wind Offshore	FR	B18	100	743.9866025	
+Monthly Domestic Values	3	2026	Wind Offshore	FR	B18	100	538.9506150	
+Monthly Domestic Values	4	2026	Wind Offshore	FR	B18	100	481.1600025	
+Monthly Domestic Values	5	2026	Wind Offshore	FR	B18	100	367.0805175	
+Monthly Domestic Values	6	2026	Wind Offshore	FR	B18	100	391.6159250	
+Monthly Domestic Values	1	2026	Wind Onshore	FR	B19	100	5051.3584225	
+Monthly Domestic Values	2	2026	Wind Onshore	FR	B19	100	5502.1080725	
+Monthly Domestic Values	3	2026	Wind Onshore	FR	B19	100	4063.6558100	
+Monthly Domestic Values	4	2026	Wind Onshore	FR	B19	100	3101.1147800	
+Monthly Domestic Values	5	2026	Wind Onshore	FR	B19	100	2339.1508175	
+Monthly Domestic Values	6	2026	Wind Onshore	FR	B19	100	2579.9233600	
+Monthly Domestic Values	1	2026	Export	GE	67	100	0.0411830	
+Monthly Domestic Values	2	2026	Export	GE	67	100	6.5450140	
+Monthly Domestic Values	3	2026	Export	GE	67	100	4.8697800	
+Monthly Domestic Values	4	2026	Export	GE	67	100	11.0238920	
+Monthly Domestic Values	5	2026	Export	GE	67	100	34.7941000	
+Monthly Domestic Values	6	2026	Export	GE	67	100	35.4556870	
+Monthly Domestic Values	1	2026	Fossil Gas	GE	B04	100	368.8857579	
+Monthly Domestic Values	2	2026	Fossil Gas	GE	B04	100	317.1017850	
+Monthly Domestic Values	3	2026	Fossil Gas	GE	B04	100	326.6081783	
+Monthly Domestic Values	4	2026	Fossil Gas	GE	B04	100	95.5858951	
+Monthly Domestic Values	5	2026	Fossil Gas	GE	B04	100	0.0429600	
+Monthly Domestic Values	6	2026	Fossil Gas	GE	B04	100	1.7095629	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	GE	B11	100	283.4785689	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	GE	B11	100	356.5647560	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	GE	B11	100	389.7169899	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	GE	B11	100	333.1676305	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	GE	B11	100	417.5616885	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	GE	B11	100	314.5159403	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	GE	B12	100	191.4642108	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	GE	B12	100	227.7831847	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	GE	B12	100	273.4802049	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	GE	B12	100	187.7230265	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	GE	B12	100	226.7321380	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	GE	B12	100	685.6135604	
+Monthly Domestic Values	1	2026	Import	GE	99	100	594.4372850	
+Monthly Domestic Values	2	2026	Import	GE	99	100	291.5557850	
+Monthly Domestic Values	3	2026	Import	GE	99	100	243.4059560	
+Monthly Domestic Values	4	2026	Import	GE	99	100	33.8785840	
+Monthly Domestic Values	5	2026	Import	GE	99	100	18.8754510	
+Monthly Domestic Values	6	2026	Import	GE	99	100	21.2798680	
+Monthly Domestic Values	1	2026	Wind Onshore	GE	B19	100	5.1368082	
+Monthly Domestic Values	2	2026	Wind Onshore	GE	B19	100	6.5488188	
+Monthly Domestic Values	3	2026	Wind Onshore	GE	B19	100	10.6320997	
+Monthly Domestic Values	4	2026	Wind Onshore	GE	B19	100	6.3850024	
+Monthly Domestic Values	5	2026	Wind Onshore	GE	B19	100	6.5303267	
+Monthly Domestic Values	6	2026	Wind Onshore	GE	B19	100	5.7031039	
+Monthly Domestic Values	6	2026	Consumption of Energy storage	GR	(B25)	100	7.7162500	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	GR	(B10)	100	23.9155000	
+Monthly Domestic Values	6	2026	Energy storage	GR	B25	100	6.8595000	
+Monthly Domestic Values	1	2026	Export	GR	67	100	1272.2674630	
+Monthly Domestic Values	2	2026	Export	GR	67	100	1159.5306730	
+Monthly Domestic Values	3	2026	Export	GR	67	100	1075.5537680	
+Monthly Domestic Values	4	2026	Export	GR	67	100	387.5174610	
+Monthly Domestic Values	5	2026	Export	GR	67	100	759.1561320	
+Monthly Domestic Values	6	2026	Export	GR	67	100	700.7583410	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	GR	B02	100	374.4070000	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	GR	B02	100	235.2140000	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	GR	B02	100	265.9580000	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	GR	B02	100	197.1570000	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	GR	B02	100	200.6750000	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	GR	B02	100	128.7300000	
+Monthly Domestic Values	1	2026	Fossil Gas	GR	B04	100	2363.1630000	
+Monthly Domestic Values	2	2026	Fossil Gas	GR	B04	100	1573.5740000	
+Monthly Domestic Values	3	2026	Fossil Gas	GR	B04	100	1911.5530000	
+Monthly Domestic Values	4	2026	Fossil Gas	GR	B04	100	1289.0470000	
+Monthly Domestic Values	5	2026	Fossil Gas	GR	B04	100	1461.6245000	
+Monthly Domestic Values	6	2026	Fossil Gas	GR	B04	100	1796.1260000	
+Monthly Domestic Values	1	2026	Fossil Oil	GR	B06	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Oil	GR	B06	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Oil	GR	B06	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Oil	GR	B06	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Oil	GR	B06	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Oil	GR	B06	100	0.0000000	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	GR	B10	100	106.1740000	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	GR	B10	100	184.1000000	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	GR	B10	100	105.9880000	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	GR	B10	100	87.3550000	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	GR	B10	100	103.2842500	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	GR	B10	100	89.9087500	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	GR	B12	100	635.0920000	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	GR	B12	100	907.5290000	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	GR	B12	100	597.4840000	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	GR	B12	100	253.0890000	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	GR	B12	100	362.4025000	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	GR	B12	100	320.5772500	
+Monthly Domestic Values	1	2026	Import	GR	99	100	68.0567560	
+Monthly Domestic Values	2	2026	Import	GR	99	100	73.0550210	
+Monthly Domestic Values	3	2026	Import	GR	99	100	90.4051420	
+Monthly Domestic Values	4	2026	Import	GR	99	100	256.3213020	
+Monthly Domestic Values	5	2026	Import	GR	99	100	25.2973700	
+Monthly Domestic Values	6	2026	Import	GR	99	100	98.9443960	
+Monthly Domestic Values	1	2026	Solar	GR	B16	100	553.2690000	
+Monthly Domestic Values	2	2026	Solar	GR	B16	100	651.7930000	
+Monthly Domestic Values	3	2026	Solar	GR	B16	100	1003.8970000	
+Monthly Domestic Values	4	2026	Solar	GR	B16	100	890.2410000	
+Monthly Domestic Values	5	2026	Solar	GR	B16	100	1257.2380000	
+Monthly Domestic Values	6	2026	Solar	GR	B16	100	1456.5067500	
+Monthly Domestic Values	1	2026	Wind Onshore	GR	B19	100	1574.3660000	
+Monthly Domestic Values	2	2026	Wind Onshore	GR	B19	100	1122.2060000	
+Monthly Domestic Values	3	2026	Wind Onshore	GR	B19	100	1102.0310000	
+Monthly Domestic Values	4	2026	Wind Onshore	GR	B19	100	810.9410000	
+Monthly Domestic Values	5	2026	Wind Onshore	GR	B19	100	910.7695000	
+Monthly Domestic Values	6	2026	Wind Onshore	GR	B19	100	943.9852500	
+Monthly Domestic Values	1	2026	Biomass	HR	B01	100	56.0660000	
+Monthly Domestic Values	2	2026	Biomass	HR	B01	100	49.2216000	
+Monthly Domestic Values	3	2026	Biomass	HR	B01	100	52.0353000	
+Monthly Domestic Values	4	2026	Biomass	HR	B01	100	48.9387000	
+Monthly Domestic Values	5	2026	Biomass	HR	B01	100	50.6138000	
+Monthly Domestic Values	6	2026	Biomass	HR	B01	100	49.5755000	
+Monthly Domestic Values	1	2026	Consumption of Energy storage	HR	(B25)	100	0.3098000	
+Monthly Domestic Values	2	2026	Consumption of Energy storage	HR	(B25)	100	0.3924000	
+Monthly Domestic Values	3	2026	Consumption of Energy storage	HR	(B25)	100	0.7631000	
+Monthly Domestic Values	4	2026	Consumption of Energy storage	HR	(B25)	100	0.6629000	
+Monthly Domestic Values	5	2026	Consumption of Energy storage	HR	(B25)	100	1.4389000	
+Monthly Domestic Values	6	2026	Consumption of Energy storage	HR	(B25)	100	1.3544000	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	HR	(B10)	100	7.1385000	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	HR	(B10)	100	6.4710000	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	HR	(B10)	100	37.9595000	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	HR	(B10)	100	38.6506000	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	HR	(B10)	100	35.6320000	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	HR	(B10)	100	28.9206000	
+Monthly Domestic Values	1	2026	Energy storage	HR	B25	100	0.1863000	
+Monthly Domestic Values	2	2026	Energy storage	HR	B25	100	0.2187000	
+Monthly Domestic Values	3	2026	Energy storage	HR	B25	100	0.5323000	
+Monthly Domestic Values	4	2026	Energy storage	HR	B25	100	0.4700000	
+Monthly Domestic Values	5	2026	Energy storage	HR	B25	100	1.1405000	
+Monthly Domestic Values	6	2026	Energy storage	HR	B25	100	1.0829000	
+Monthly Domestic Values	1	2026	Export	HR	67	100	358.0307500	
+Monthly Domestic Values	2	2026	Export	HR	67	100	496.1237500	
+Monthly Domestic Values	3	2026	Export	HR	67	100	367.6915000	
+Monthly Domestic Values	4	2026	Export	HR	67	100	354.5810000	
+Monthly Domestic Values	5	2026	Export	HR	67	100	309.6580000	
+Monthly Domestic Values	6	2026	Export	HR	67	100	246.0342500	
+Monthly Domestic Values	1	2026	Fossil Gas	HR	B04	100	381.5038000	
+Monthly Domestic Values	2	2026	Fossil Gas	HR	B04	100	311.7879000	
+Monthly Domestic Values	3	2026	Fossil Gas	HR	B04	100	192.8398000	
+Monthly Domestic Values	4	2026	Fossil Gas	HR	B04	100	56.7035000	
+Monthly Domestic Values	5	2026	Fossil Gas	HR	B04	100	2.5759000	
+Monthly Domestic Values	6	2026	Fossil Gas	HR	B04	100	68.1729000	
+Monthly Domestic Values	1	2026	Fossil Hard coal	HR	B05	100	125.3570000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	HR	B05	100	96.3246000	
+Monthly Domestic Values	3	2026	Fossil Hard coal	HR	B05	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Hard coal	HR	B05	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Hard coal	HR	B05	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Hard coal	HR	B05	100	31.5980000	
+Monthly Domestic Values	1	2026	Fossil Oil	HR	B06	100	8.9076000	
+Monthly Domestic Values	2	2026	Fossil Oil	HR	B06	100	7.7899000	
+Monthly Domestic Values	3	2026	Fossil Oil	HR	B06	100	0.1303000	
+Monthly Domestic Values	4	2026	Fossil Oil	HR	B06	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Oil	HR	B06	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Oil	HR	B06	100	0.0000000	
+Monthly Domestic Values	1	2026	Geothermal	HR	B09	100	0.0000000	
+Monthly Domestic Values	2	2026	Geothermal	HR	B09	100	0.0000000	
+Monthly Domestic Values	3	2026	Geothermal	HR	B09	100	0.0000000	
+Monthly Domestic Values	4	2026	Geothermal	HR	B09	100	0.0070000	
+Monthly Domestic Values	5	2026	Geothermal	HR	B09	100	0.0000000	
+Monthly Domestic Values	6	2026	Geothermal	HR	B09	100	0.0000000	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	HR	B10	100	97.9103000	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	HR	B10	100	78.5547000	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	HR	B10	100	38.6225000	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	HR	B10	100	32.2450000	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	HR	B10	100	32.9468000	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	HR	B10	100	22.6323000	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	HR	B11	100	111.5040000	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	HR	B11	100	126.0313000	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	HR	B11	100	102.2837000	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	HR	B11	100	74.4348000	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	HR	B11	100	94.2048000	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	HR	B11	100	113.9488000	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	HR	B12	100	553.7419000	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	HR	B12	100	608.0333000	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	HR	B12	100	348.4005000	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	HR	B12	100	249.0767000	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	HR	B12	100	165.3576000	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	HR	B12	100	149.3962000	
+Monthly Domestic Values	1	2026	Import	HR	99	100	564.7785000	
+Monthly Domestic Values	2	2026	Import	HR	99	100	453.8035000	
+Monthly Domestic Values	3	2026	Import	HR	99	100	830.1555000	
+Monthly Domestic Values	4	2026	Import	HR	99	100	854.5135000	
+Monthly Domestic Values	5	2026	Import	HR	99	100	914.6697500	
+Monthly Domestic Values	6	2026	Import	HR	99	100	1019.6640000	
+Monthly Domestic Values	1	2026	Other renewable	HR	B15	100	25.9584000	
+Monthly Domestic Values	2	2026	Other renewable	HR	B15	100	22.6672000	
+Monthly Domestic Values	3	2026	Other renewable	HR	B15	100	25.0152000	
+Monthly Domestic Values	4	2026	Other renewable	HR	B15	100	23.4099000	
+Monthly Domestic Values	5	2026	Other renewable	HR	B15	100	24.4851000	
+Monthly Domestic Values	6	2026	Other renewable	HR	B15	100	23.4119000	
+Monthly Domestic Values	1	2026	Solar	HR	B16	100	23.8238000	
+Monthly Domestic Values	2	2026	Solar	HR	B16	100	35.0535000	
+Monthly Domestic Values	3	2026	Solar	HR	B16	100	58.3605000	
+Monthly Domestic Values	4	2026	Solar	HR	B16	100	68.7723000	
+Monthly Domestic Values	5	2026	Solar	HR	B16	100	94.3335000	
+Monthly Domestic Values	6	2026	Solar	HR	B16	100	108.7909000	
+Monthly Domestic Values	1	2026	Waste	HR	B17	100	3.3692000	
+Monthly Domestic Values	2	2026	Waste	HR	B17	100	3.0054000	
+Monthly Domestic Values	3	2026	Waste	HR	B17	100	3.9392000	
+Monthly Domestic Values	4	2026	Waste	HR	B17	100	3.1751000	
+Monthly Domestic Values	5	2026	Waste	HR	B17	100	3.8941000	
+Monthly Domestic Values	6	2026	Waste	HR	B17	100	3.4138000	
+Monthly Domestic Values	1	2026	Wind Onshore	HR	B19	100	246.2915000	
+Monthly Domestic Values	2	2026	Wind Onshore	HR	B19	100	226.9857000	
+Monthly Domestic Values	3	2026	Wind Onshore	HR	B19	100	288.3621000	
+Monthly Domestic Values	4	2026	Wind Onshore	HR	B19	100	295.7430000	
+Monthly Domestic Values	5	2026	Wind Onshore	HR	B19	100	267.3617000	
+Monthly Domestic Values	6	2026	Wind Onshore	HR	B19	100	150.9489000	
+Monthly Domestic Values	1	2026	Biomass	HU	B01	100	123.4457762	
+Monthly Domestic Values	2	2026	Biomass	HU	B01	100	114.1530782	
+Monthly Domestic Values	3	2026	Biomass	HU	B01	100	115.7550292	
+Monthly Domestic Values	4	2026	Biomass	HU	B01	100	127.6791122	
+Monthly Domestic Values	5	2026	Biomass	HU	B01	100	103.6255600	
+Monthly Domestic Values	6	2026	Biomass	HU	B01	100	106.0405535	
+Monthly Domestic Values	1	2026	Consumption of Fossil Oil	HU	(B06)	100	0.0180250	
+Monthly Domestic Values	2	2026	Consumption of Fossil Oil	HU	(B06)	100	0.0048205	
+Monthly Domestic Values	3	2026	Consumption of Fossil Oil	HU	(B06)	100	0.0071030	
+Monthly Domestic Values	4	2026	Consumption of Fossil Oil	HU	(B06)	100	0.0185180	
+Monthly Domestic Values	5	2026	Consumption of Fossil Oil	HU	(B06)	100	0.0315952	
+Monthly Domestic Values	6	2026	Consumption of Fossil Oil	HU	(B06)	100	0.0575285	
+Monthly Domestic Values	1	2026	Export	HU	67	100	624.1363410	
+Monthly Domestic Values	2	2026	Export	HU	67	100	496.4664570	
+Monthly Domestic Values	3	2026	Export	HU	67	100	751.8857560	
+Monthly Domestic Values	4	2026	Export	HU	67	100	1273.9807620	
+Monthly Domestic Values	5	2026	Export	HU	67	100	968.0242710	
+Monthly Domestic Values	6	2026	Export	HU	67	100	1023.4259670	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	HU	B02	100	160.2406282	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	HU	B02	100	96.4237722	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	HU	B02	100	115.6911050	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	HU	B02	100	99.7316305	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	HU	B02	100	90.7898505	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	HU	B02	100	90.0837092	
+Monthly Domestic Values	1	2026	Fossil Gas	HU	B04	100	1305.2794878	
+Monthly Domestic Values	2	2026	Fossil Gas	HU	B04	100	887.2319822	
+Monthly Domestic Values	3	2026	Fossil Gas	HU	B04	100	457.5072625	
+Monthly Domestic Values	4	2026	Fossil Gas	HU	B04	100	283.9824542	
+Monthly Domestic Values	5	2026	Fossil Gas	HU	B04	100	283.2766415	
+Monthly Domestic Values	6	2026	Fossil Gas	HU	B04	100	482.1616835	
+Monthly Domestic Values	1	2026	Fossil Hard coal	HU	B05	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	HU	B05	100	0.0681782	
+Monthly Domestic Values	3	2026	Fossil Hard coal	HU	B05	100	0.0876578	
+Monthly Domestic Values	4	2026	Fossil Hard coal	HU	B05	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Hard coal	HU	B05	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Hard coal	HU	B05	100	4.0265855	
+Monthly Domestic Values	1	2026	Fossil Oil	HU	B06	100	0.7594930	
+Monthly Domestic Values	2	2026	Fossil Oil	HU	B06	100	0.5031115	
+Monthly Domestic Values	3	2026	Fossil Oil	HU	B06	100	0.1023222	
+Monthly Domestic Values	4	2026	Fossil Oil	HU	B06	100	1.1501965	
+Monthly Domestic Values	5	2026	Fossil Oil	HU	B06	100	0.4176540	
+Monthly Domestic Values	6	2026	Fossil Oil	HU	B06	100	2.6303972	
+Monthly Domestic Values	1	2026	Geothermal	HU	B09	100	0.3673762	
+Monthly Domestic Values	2	2026	Geothermal	HU	B09	100	0.2692685	
+Monthly Domestic Values	3	2026	Geothermal	HU	B09	100	0.2387522	
+Monthly Domestic Values	4	2026	Geothermal	HU	B09	100	0.2190785	
+Monthly Domestic Values	5	2026	Geothermal	HU	B09	100	0.2007872	
+Monthly Domestic Values	6	2026	Geothermal	HU	B09	100	0.1667150	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	HU	B11	100	8.4255258	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	HU	B11	100	11.4658752	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	HU	B11	100	11.8006425	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	HU	B11	100	8.8169105	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	HU	B11	100	7.2823285	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	HU	B11	100	5.8395338	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	HU	B12	100	7.9944118	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	HU	B12	100	9.1447592	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	HU	B12	100	10.6623418	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	HU	B12	100	9.6714202	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	HU	B12	100	6.8823000	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	HU	B12	100	4.2578672	
+Monthly Domestic Values	1	2026	Import	HU	99	100	2188.1300430	
+Monthly Domestic Values	2	2026	Import	HU	99	100	1704.4835230	
+Monthly Domestic Values	3	2026	Import	HU	99	100	1590.5741820	
+Monthly Domestic Values	4	2026	Import	HU	99	100	1693.3781700	
+Monthly Domestic Values	5	2026	Import	HU	99	100	1556.5631370	
+Monthly Domestic Values	6	2026	Import	HU	99	100	1446.0383330	
+Monthly Domestic Values	1	2026	Nuclear	HU	B14	100	1266.4355945	
+Monthly Domestic Values	2	2026	Nuclear	HU	B14	100	1146.0050980	
+Monthly Domestic Values	3	2026	Nuclear	HU	B14	100	1420.7686352	
+Monthly Domestic Values	4	2026	Nuclear	HU	B14	100	1381.6242958	
+Monthly Domestic Values	5	2026	Nuclear	HU	B14	100	1029.4964328	
+Monthly Domestic Values	6	2026	Nuclear	HU	B14	100	1235.5510320	
+Monthly Domestic Values	1	2026	Other	HU	B20	100	39.4772532	
+Monthly Domestic Values	2	2026	Other	HU	B20	100	36.7490062	
+Monthly Domestic Values	3	2026	Other	HU	B20	100	54.0666235	
+Monthly Domestic Values	4	2026	Other	HU	B20	100	48.3211018	
+Monthly Domestic Values	5	2026	Other	HU	B20	100	47.3495998	
+Monthly Domestic Values	6	2026	Other	HU	B20	100	42.6000468	
+Monthly Domestic Values	1	2026	Other renewable	HU	B15	100	11.0740712	
+Monthly Domestic Values	2	2026	Other renewable	HU	B15	100	11.5107160	
+Monthly Domestic Values	3	2026	Other renewable	HU	B15	100	11.6318118	
+Monthly Domestic Values	4	2026	Other renewable	HU	B15	100	10.5957935	
+Monthly Domestic Values	5	2026	Other renewable	HU	B15	100	11.1804858	
+Monthly Domestic Values	6	2026	Other renewable	HU	B15	100	10.8308262	
+Monthly Domestic Values	1	2026	Solar	HU	B16	100	150.9871205	
+Monthly Domestic Values	2	2026	Solar	HU	B16	100	301.3573578	
+Monthly Domestic Values	3	2026	Solar	HU	B16	100	644.2806547	
+Monthly Domestic Values	4	2026	Solar	HU	B16	100	799.8211725	
+Monthly Domestic Values	5	2026	Solar	HU	B16	100	928.9422080	
+Monthly Domestic Values	6	2026	Solar	HU	B16	100	945.6868685	
+Monthly Domestic Values	1	2026	Waste	HU	B17	100	7.9619530	
+Monthly Domestic Values	2	2026	Waste	HU	B17	100	6.0505865	
+Monthly Domestic Values	3	2026	Waste	HU	B17	100	11.4170845	
+Monthly Domestic Values	4	2026	Waste	HU	B17	100	5.7053132	
+Monthly Domestic Values	5	2026	Waste	HU	B17	100	1.0280080	
+Monthly Domestic Values	6	2026	Waste	HU	B17	100	3.7189188	
+Monthly Domestic Values	1	2026	Wind Onshore	HU	B19	100	39.3660766	
+Monthly Domestic Values	2	2026	Wind Onshore	HU	B19	100	46.8422734	
+Monthly Domestic Values	3	2026	Wind Onshore	HU	B19	100	61.9708030	
+Monthly Domestic Values	4	2026	Wind Onshore	HU	B19	100	52.9979993	
+Monthly Domestic Values	5	2026	Wind Onshore	HU	B19	100	53.2288649	
+Monthly Domestic Values	6	2026	Wind Onshore	HU	B19	100	29.7392259	
+Monthly Domestic Values	1	2026	Consumption of Fossil Gas	IE	(B04)	100	1.0353315	
+Monthly Domestic Values	2	2026	Consumption of Fossil Gas	IE	(B04)	100	0.1864220	
+Monthly Domestic Values	3	2026	Consumption of Fossil Gas	IE	(B04)	100	0.9205760	
+Monthly Domestic Values	4	2026	Consumption of Fossil Gas	IE	(B04)	100	1.0538705	
+Monthly Domestic Values	5	2026	Consumption of Fossil Gas	IE	(B04)	100	0.2871585	
+Monthly Domestic Values	6	2026	Consumption of Fossil Gas	IE	(B04)	100	0.8009015	
+Monthly Domestic Values	1	2026	Consumption of Fossil Hard coal	IE	(B05)	100	6.4208640	
+Monthly Domestic Values	2	2026	Consumption of Fossil Hard coal	IE	(B05)	100	0.8407530	
+Monthly Domestic Values	3	2026	Consumption of Fossil Hard coal	IE	(B05)	100	4.2687070	
+Monthly Domestic Values	4	2026	Consumption of Fossil Hard coal	IE	(B05)	100	4.1430760	
+Monthly Domestic Values	5	2026	Consumption of Fossil Hard coal	IE	(B05)	100	1.8343235	
+Monthly Domestic Values	6	2026	Consumption of Fossil Hard coal	IE	(B05)	100	1.5513360	
+Monthly Domestic Values	1	2026	Consumption of Fossil Oil	IE	(B06)	100	0.3216470	
+Monthly Domestic Values	2	2026	Consumption of Fossil Oil	IE	(B06)	100	0.1221780	
+Monthly Domestic Values	3	2026	Consumption of Fossil Oil	IE	(B06)	100	1.0192805	
+Monthly Domestic Values	4	2026	Consumption of Fossil Oil	IE	(B06)	100	0.6659910	
+Monthly Domestic Values	5	2026	Consumption of Fossil Oil	IE	(B06)	100	0.6040055	
+Monthly Domestic Values	6	2026	Consumption of Fossil Oil	IE	(B06)	100	0.7186425	
+Monthly Domestic Values	1	2026	Consumption of Fossil Peat	IE	(B08)	100	0.1934810	
+Monthly Domestic Values	2	2026	Consumption of Fossil Peat	IE	(B08)	100	0.0004040	
+Monthly Domestic Values	3	2026	Consumption of Fossil Peat	IE	(B08)	100	0.2781795	
+Monthly Domestic Values	4	2026	Consumption of Fossil Peat	IE	(B08)	100	0.1799315	
+Monthly Domestic Values	5	2026	Consumption of Fossil Peat	IE	(B08)	100	0.0640360	
+Monthly Domestic Values	6	2026	Consumption of Fossil Peat	IE	(B08)	100	0.0027960	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	IE	(B10)	100	43.8945255	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	IE	(B10)	100	6.2690375	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	IE	(B10)	100	1.4649600	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	IE	(B10)	100	15.3199240	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	IE	(B10)	100	37.5324185	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	IE	(B10)	100	43.4776905	
+Monthly Domestic Values	1	2026	Consumption of Hydro Run-of-river and poundage	IE	(B11)	100	0.0021510	
+Monthly Domestic Values	3	2026	Consumption of Hydro Run-of-river and poundage	IE	(B11)	100	0.0002870	
+Monthly Domestic Values	4	2026	Consumption of Hydro Run-of-river and poundage	IE	(B11)	100	0.0011090	
+Monthly Domestic Values	5	2026	Consumption of Hydro Run-of-river and poundage	IE	(B11)	100	0.4895900	
+Monthly Domestic Values	6	2026	Consumption of Hydro Run-of-river and poundage	IE	(B11)	100	0.0027535	
+Monthly Domestic Values	1	2026	Consumption of Other	IE	(B20)	100	0.4746260	
+Monthly Domestic Values	2	2026	Consumption of Other	IE	(B20)	100	0.0657580	
+Monthly Domestic Values	3	2026	Consumption of Other	IE	(B20)	100	0.3760980	
+Monthly Domestic Values	4	2026	Consumption of Other	IE	(B20)	100	0.3172760	
+Monthly Domestic Values	5	2026	Consumption of Other	IE	(B20)	100	0.2913220	
+Monthly Domestic Values	6	2026	Consumption of Other	IE	(B20)	100	0.2776730	
+Monthly Domestic Values	1	2026	Export	IE	67	100	30.3677400	
+Monthly Domestic Values	2	2026	Export	IE	67	100	7.8553680	
+Monthly Domestic Values	3	2026	Export	IE	67	100	25.2805750	
+Monthly Domestic Values	4	2026	Export	IE	67	100	10.6945190	
+Monthly Domestic Values	5	2026	Export	IE	67	100	9.4549690	
+Monthly Domestic Values	6	2026	Export	IE	67	100	3.5922830	
+Monthly Domestic Values	1	2026	Fossil Gas	IE	B04	100	946.6122585	
+Monthly Domestic Values	2	2026	Fossil Gas	IE	B04	100	90.1660490	
+Monthly Domestic Values	3	2026	Fossil Gas	IE	B04	100	560.1788855	
+Monthly Domestic Values	4	2026	Fossil Gas	IE	B04	100	545.8583375	
+Monthly Domestic Values	5	2026	Fossil Gas	IE	B04	100	733.2017785	
+Monthly Domestic Values	6	2026	Fossil Gas	IE	B04	100	548.7773540	
+Monthly Domestic Values	1	2026	Fossil Hard coal	IE	B05	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	IE	B05	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Hard coal	IE	B05	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Hard coal	IE	B05	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Hard coal	IE	B05	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Hard coal	IE	B05	100	4.1611605	
+Monthly Domestic Values	1	2026	Fossil Oil	IE	B06	100	204.9159205	
+Monthly Domestic Values	2	2026	Fossil Oil	IE	B06	100	17.8415735	
+Monthly Domestic Values	3	2026	Fossil Oil	IE	B06	100	48.0528045	
+Monthly Domestic Values	4	2026	Fossil Oil	IE	B06	100	108.2022735	
+Monthly Domestic Values	5	2026	Fossil Oil	IE	B06	100	0.0103695	
+Monthly Domestic Values	6	2026	Fossil Oil	IE	B06	100	116.8901140	
+Monthly Domestic Values	1	2026	Fossil Peat	IE	B08	100	50.1562815	
+Monthly Domestic Values	2	2026	Fossil Peat	IE	B08	100	5.1701260	
+Monthly Domestic Values	3	2026	Fossil Peat	IE	B08	100	28.6105595	
+Monthly Domestic Values	4	2026	Fossil Peat	IE	B08	100	43.1845945	
+Monthly Domestic Values	5	2026	Fossil Peat	IE	B08	100	48.8348380	
+Monthly Domestic Values	6	2026	Fossil Peat	IE	B08	100	44.3774745	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	IE	B10	100	31.1682500	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	IE	B10	100	3.6771425	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	IE	B10	100	1.7506085	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	IE	B10	100	10.6220920	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	IE	B10	100	25.6190930	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	IE	B10	100	29.7201865	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	IE	B11	100	84.3177445	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	IE	B11	100	15.8467885	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	IE	B11	100	70.4766315	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	IE	B11	100	66.2507605	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	IE	B11	100	20.2881920	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	IE	B11	100	29.7438950	
+Monthly Domestic Values	1	2026	Import	IE	99	100	439.0349400	
+Monthly Domestic Values	2	2026	Import	IE	99	100	32.2078360	
+Monthly Domestic Values	3	2026	Import	IE	99	100	302.6714510	
+Monthly Domestic Values	4	2026	Import	IE	99	100	322.1063570	
+Monthly Domestic Values	5	2026	Import	IE	99	100	411.1180330	
+Monthly Domestic Values	6	2026	Import	IE	99	100	318.9451370	
+Monthly Domestic Values	1	2026	Other	IE	B20	100	3.4563890	
+Monthly Domestic Values	2	2026	Other	IE	B20	100	0.1083195	
+Monthly Domestic Values	3	2026	Other	IE	B20	100	0.3135190	
+Monthly Domestic Values	4	2026	Other	IE	B20	100	0.7150595	
+Monthly Domestic Values	5	2026	Other	IE	B20	100	0.0687555	
+Monthly Domestic Values	6	2026	Other	IE	B20	100	3.5976755	
+Monthly Domestic Values	1	2026	Solar	IE	B16	100	0.0000000	
+Monthly Domestic Values	2	2026	Solar	IE	B16	100	0.0000000	
+Monthly Domestic Values	3	2026	Solar	IE	B16	100	0.0000000	
+Monthly Domestic Values	4	2026	Solar	IE	B16	100	0.0000000	
+Monthly Domestic Values	5	2026	Solar	IE	B16	100	0.0000000	
+Monthly Domestic Values	6	2026	Solar	IE	B16	100	0.0000000	
+Monthly Domestic Values	1	2026	Wind Onshore	IE	B19	100	1112.5041675	
+Monthly Domestic Values	2	2026	Wind Onshore	IE	B19	100	233.8817480	
+Monthly Domestic Values	3	2026	Wind Onshore	IE	B19	100	1018.5324090	
+Monthly Domestic Values	4	2026	Wind Onshore	IE	B19	100	1031.5899240	
+Monthly Domestic Values	5	2026	Wind Onshore	IE	B19	100	753.1052010	
+Monthly Domestic Values	6	2026	Wind Onshore	IE	B19	100	792.6462335	
+Monthly Domestic Values	1	2026	Biomass	IT	B01	100	209.5105000	
+Monthly Domestic Values	2	2026	Biomass	IT	B01	100	258.2255000	
+Monthly Domestic Values	3	2026	Biomass	IT	B01	100	558.5052500	
+Monthly Domestic Values	4	2026	Biomass	IT	B01	100	290.4145000	
+Monthly Domestic Values	5	2026	Biomass	IT	B01	100	358.3367500	
+Monthly Domestic Values	6	2026	Biomass	IT	B01	100	517.6900000	
+Monthly Domestic Values	1	2026	Consumption of Energy storage	IT	(B25)	100	65.0342500	
+Monthly Domestic Values	2	2026	Consumption of Energy storage	IT	(B25)	100	69.3970000	
+Monthly Domestic Values	3	2026	Consumption of Energy storage	IT	(B25)	100	105.6370000	
+Monthly Domestic Values	4	2026	Consumption of Energy storage	IT	(B25)	100	145.7110000	
+Monthly Domestic Values	5	2026	Consumption of Energy storage	IT	(B25)	100	111.0265000	
+Monthly Domestic Values	6	2026	Consumption of Energy storage	IT	(B25)	100	94.7645000	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	IT	(B10)	100	27.2115000	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	IT	(B10)	100	4.9677500	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	IT	(B10)	100	57.4750000	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	IT	(B10)	100	187.0167500	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	IT	(B10)	100	204.5945000	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	IT	(B10)	100	105.6520000	
+Monthly Domestic Values	1	2026	Energy storage	IT	B25	100	147.4240000	
+Monthly Domestic Values	2	2026	Energy storage	IT	B25	100	142.2062500	
+Monthly Domestic Values	3	2026	Energy storage	IT	B25	100	174.6622500	
+Monthly Domestic Values	4	2026	Energy storage	IT	B25	100	216.5085000	
+Monthly Domestic Values	5	2026	Energy storage	IT	B25	100	166.8082500	
+Monthly Domestic Values	6	2026	Energy storage	IT	B25	100	136.0487500	
+Monthly Domestic Values	1	2026	Export	IT	67	100	377.2985330	
+Monthly Domestic Values	2	2026	Export	IT	67	100	135.6985100	
+Monthly Domestic Values	3	2026	Export	IT	67	100	113.4211920	
+Monthly Domestic Values	4	2026	Export	IT	67	100	183.0218980	
+Monthly Domestic Values	5	2026	Export	IT	67	100	255.2596730	
+Monthly Domestic Values	6	2026	Export	IT	67	100	191.7593880	
+Monthly Domestic Values	1	2026	Fossil Coal-derived gas	IT	B03	100	302.6635000	
+Monthly Domestic Values	2	2026	Fossil Coal-derived gas	IT	B03	100	233.8072500	
+Monthly Domestic Values	3	2026	Fossil Coal-derived gas	IT	B03	100	191.2272500	
+Monthly Domestic Values	4	2026	Fossil Coal-derived gas	IT	B03	100	231.4855000	
+Monthly Domestic Values	5	2026	Fossil Coal-derived gas	IT	B03	100	274.8172500	
+Monthly Domestic Values	6	2026	Fossil Coal-derived gas	IT	B03	100	328.3000000	
+Monthly Domestic Values	1	2026	Fossil Gas	IT	B04	100	13266.6900000	
+Monthly Domestic Values	2	2026	Fossil Gas	IT	B04	100	9130.6240000	
+Monthly Domestic Values	3	2026	Fossil Gas	IT	B04	100	7984.5662500	
+Monthly Domestic Values	4	2026	Fossil Gas	IT	B04	100	5305.6195000	
+Monthly Domestic Values	5	2026	Fossil Gas	IT	B04	100	5479.4500000	
+Monthly Domestic Values	6	2026	Fossil Gas	IT	B04	100	7966.7000000	
+Monthly Domestic Values	1	2026	Fossil Hard coal	IT	B05	100	166.3265000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	IT	B05	100	119.8650000	
+Monthly Domestic Values	3	2026	Fossil Hard coal	IT	B05	100	193.7117500	
+Monthly Domestic Values	4	2026	Fossil Hard coal	IT	B05	100	158.8705000	
+Monthly Domestic Values	5	2026	Fossil Hard coal	IT	B05	100	157.5547500	
+Monthly Domestic Values	6	2026	Fossil Hard coal	IT	B05	100	161.2790000	
+Monthly Domestic Values	1	2026	Fossil Oil	IT	B06	100	9.1890000	
+Monthly Domestic Values	2	2026	Fossil Oil	IT	B06	100	21.0822500	
+Monthly Domestic Values	3	2026	Fossil Oil	IT	B06	100	6.8682500	
+Monthly Domestic Values	4	2026	Fossil Oil	IT	B06	100	24.4960000	
+Monthly Domestic Values	5	2026	Fossil Oil	IT	B06	100	28.6102500	
+Monthly Domestic Values	6	2026	Fossil Oil	IT	B06	100	49.3560000	
+Monthly Domestic Values	1	2026	Geothermal	IT	B09	100	14.0365000	
+Monthly Domestic Values	2	2026	Geothermal	IT	B09	100	311.8477500	
+Monthly Domestic Values	3	2026	Geothermal	IT	B09	100	451.3082500	
+Monthly Domestic Values	4	2026	Geothermal	IT	B09	100	429.5682500	
+Monthly Domestic Values	5	2026	Geothermal	IT	B09	100	425.3292500	
+Monthly Domestic Values	6	2026	Geothermal	IT	B09	100	415.3180000	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	IT	B10	100	105.2602500	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	IT	B10	100	117.4297500	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	IT	B10	100	133.8295000	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	IT	B10	100	172.9317500	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	IT	B10	100	196.2450000	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	IT	B10	100	200.4030000	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	IT	B11	100	1482.3332500	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	IT	B11	100	1591.0610000	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	IT	B11	100	1601.7130000	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	IT	B11	100	1988.9610000	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	IT	B11	100	2309.0605000	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	IT	B11	100	2503.3247500	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	IT	B12	100	267.4310000	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	IT	B12	100	269.1350000	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	IT	B12	100	276.6280000	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	IT	B12	100	278.5700000	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	IT	B12	100	250.0720000	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	IT	B12	100	322.0557500	
+Monthly Domestic Values	1	2026	Import	IT	99	100	3645.0422930	
+Monthly Domestic Values	2	2026	Import	IT	99	100	4361.9272500	
+Monthly Domestic Values	3	2026	Import	IT	99	100	5586.5639180	
+Monthly Domestic Values	4	2026	Import	IT	99	100	4706.0405240	
+Monthly Domestic Values	5	2026	Import	IT	99	100	4113.5924970	
+Monthly Domestic Values	6	2026	Import	IT	99	100	4492.9920250	
+Monthly Domestic Values	1	2026	Other	IT	B20	100	1382.1972500	
+Monthly Domestic Values	2	2026	Other	IT	B20	100	1293.3510000	
+Monthly Domestic Values	3	2026	Other	IT	B20	100	1366.2652500	
+Monthly Domestic Values	4	2026	Other	IT	B20	100	1275.4950000	
+Monthly Domestic Values	5	2026	Other	IT	B20	100	1275.3767500	
+Monthly Domestic Values	6	2026	Other	IT	B20	100	1212.1522500	
+Monthly Domestic Values	1	2026	Solar	IT	B16	100	1281.0922500	
+Monthly Domestic Values	2	2026	Solar	IT	B16	100	1977.0175000	
+Monthly Domestic Values	3	2026	Solar	IT	B16	100	2870.7660000	
+Monthly Domestic Values	4	2026	Solar	IT	B16	100	3704.8465000	
+Monthly Domestic Values	5	2026	Solar	IT	B16	100	4120.3705000	
+Monthly Domestic Values	6	2026	Solar	IT	B16	100	4455.9542500	
+Monthly Domestic Values	1	2026	Waste	IT	B17	100	2.7002500	
+Monthly Domestic Values	2	2026	Waste	IT	B17	100	3.1015000	
+Monthly Domestic Values	3	2026	Waste	IT	B17	100	4.0740000	
+Monthly Domestic Values	4	2026	Waste	IT	B17	100	4.6432500	
+Monthly Domestic Values	5	2026	Waste	IT	B17	100	1.0170000	
+Monthly Domestic Values	1	2026	Wind Offshore	IT	B18	100	6.6490000	
+Monthly Domestic Values	2	2026	Wind Offshore	IT	B18	100	6.0347500	
+Monthly Domestic Values	3	2026	Wind Offshore	IT	B18	100	3.9955000	
+Monthly Domestic Values	4	2026	Wind Offshore	IT	B18	100	5.4575000	
+Monthly Domestic Values	5	2026	Wind Offshore	IT	B18	100	5.6580000	
+Monthly Domestic Values	6	2026	Wind Offshore	IT	B18	100	1.6957500	
+Monthly Domestic Values	1	2026	Wind Onshore	IT	B19	100	2992.9822500	
+Monthly Domestic Values	2	2026	Wind Onshore	IT	B19	100	2756.0062500	
+Monthly Domestic Values	3	2026	Wind Onshore	IT	B19	100	1943.4062500	
+Monthly Domestic Values	4	2026	Wind Onshore	IT	B19	100	1924.7440000	
+Monthly Domestic Values	5	2026	Wind Onshore	IT	B19	100	2125.1252500	
+Monthly Domestic Values	6	2026	Wind Onshore	IT	B19	100	1172.3530000	
+Monthly Domestic Values	1	2026	Biomass	LT	B01	100	15.5345687	
+Monthly Domestic Values	2	2026	Biomass	LT	B01	100	13.8105111	
+Monthly Domestic Values	3	2026	Biomass	LT	B01	100	14.4003320	
+Monthly Domestic Values	4	2026	Biomass	LT	B01	100	13.8430089	
+Monthly Domestic Values	5	2026	Biomass	LT	B01	100	13.5788435	
+Monthly Domestic Values	6	2026	Biomass	LT	B01	100	12.3961081	
+Monthly Domestic Values	1	2026	Consumption of Energy storage	LT	(B25)	100	0.0082761	
+Monthly Domestic Values	4	2026	Consumption of Energy storage	LT	(B25)	100	0.0231453	
+Monthly Domestic Values	6	2026	Consumption of Energy storage	LT	(B25)	100	13.0988065	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	LT	(B10)	100	57.2476430	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	LT	(B10)	100	51.5784771	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	LT	(B10)	100	59.5902525	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	LT	(B10)	100	68.6669018	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	LT	(B10)	100	67.3681482	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	LT	(B10)	100	61.6960120	
+Monthly Domestic Values	1	2026	Energy storage	LT	B25	100	2.1919885	
+Monthly Domestic Values	2	2026	Energy storage	LT	B25	100	4.9416363	
+Monthly Domestic Values	3	2026	Energy storage	LT	B25	100	7.9275682	
+Monthly Domestic Values	4	2026	Energy storage	LT	B25	100	7.5485804	
+Monthly Domestic Values	5	2026	Energy storage	LT	B25	100	8.7937706	
+Monthly Domestic Values	6	2026	Energy storage	LT	B25	100	11.7588063	
+Monthly Domestic Values	1	2026	Export	LT	67	100	148.6359880	
+Monthly Domestic Values	2	2026	Export	LT	67	100	81.6873370	
+Monthly Domestic Values	3	2026	Export	LT	67	100	234.8902420	
+Monthly Domestic Values	4	2026	Export	LT	67	100	315.5658670	
+Monthly Domestic Values	5	2026	Export	LT	67	100	288.4736240	
+Monthly Domestic Values	6	2026	Export	LT	67	100	276.1936690	
+Monthly Domestic Values	1	2026	Fossil Gas	LT	B04	100	198.7502446	
+Monthly Domestic Values	2	2026	Fossil Gas	LT	B04	100	170.8143657	
+Monthly Domestic Values	3	2026	Fossil Gas	LT	B04	100	28.9064201	
+Monthly Domestic Values	4	2026	Fossil Gas	LT	B04	100	24.5538561	
+Monthly Domestic Values	5	2026	Fossil Gas	LT	B04	100	33.9480403	
+Monthly Domestic Values	6	2026	Fossil Gas	LT	B04	100	44.0260238	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	LT	B10	100	40.5454707	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	LT	B10	100	37.2455713	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	LT	B10	100	44.8237869	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	LT	B10	100	52.0417422	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	LT	B10	100	47.4313975	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	LT	B10	100	47.3350231	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	LT	B11	100	20.4461393	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	LT	B11	100	22.5832049	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	LT	B11	100	40.3427883	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	LT	B11	100	27.7985823	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	LT	B11	100	25.1380299	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	LT	B11	100	19.5315012	
+Monthly Domestic Values	1	2026	Import	LT	99	100	698.9502600	
+Monthly Domestic Values	2	2026	Import	LT	99	100	617.4443550	
+Monthly Domestic Values	3	2026	Import	LT	99	100	502.6299250	
+Monthly Domestic Values	4	2026	Import	LT	99	100	336.8719310	
+Monthly Domestic Values	5	2026	Import	LT	99	100	362.4910920	
+Monthly Domestic Values	6	2026	Import	LT	99	100	424.9643840	
+Monthly Domestic Values	1	2026	Other	LT	B20	100	48.0687541	
+Monthly Domestic Values	2	2026	Other	LT	B20	100	47.2510658	
+Monthly Domestic Values	3	2026	Other	LT	B20	100	41.4638236	
+Monthly Domestic Values	4	2026	Other	LT	B20	100	41.8222112	
+Monthly Domestic Values	5	2026	Other	LT	B20	100	34.4814296	
+Monthly Domestic Values	6	2026	Other	LT	B20	100	42.5136426	
+Monthly Domestic Values	1	2026	Solar	LT	B16	100	15.9882440	
+Monthly Domestic Values	2	2026	Solar	LT	B16	100	46.3273308	
+Monthly Domestic Values	3	2026	Solar	LT	B16	100	157.6337918	
+Monthly Domestic Values	4	2026	Solar	LT	B16	100	203.0487607	
+Monthly Domestic Values	5	2026	Solar	LT	B16	100	320.0000981	
+Monthly Domestic Values	6	2026	Solar	LT	B16	100	421.7632325	
+Monthly Domestic Values	1	2026	Waste	LT	B17	100	74.4634391	
+Monthly Domestic Values	2	2026	Waste	LT	B17	100	57.1045759	
+Monthly Domestic Values	3	2026	Waste	LT	B17	100	66.1164370	
+Monthly Domestic Values	4	2026	Waste	LT	B17	100	65.9946382	
+Monthly Domestic Values	5	2026	Waste	LT	B17	100	51.8880883	
+Monthly Domestic Values	6	2026	Waste	LT	B17	100	49.6871542	
+Monthly Domestic Values	1	2026	Wind Onshore	LT	B19	100	542.5197618	
+Monthly Domestic Values	2	2026	Wind Onshore	LT	B19	100	431.7244632	
+Monthly Domestic Values	3	2026	Wind Onshore	LT	B19	100	403.7853347	
+Monthly Domestic Values	4	2026	Wind Onshore	LT	B19	100	512.6001651	
+Monthly Domestic Values	5	2026	Wind Onshore	LT	B19	100	416.8441253	
+Monthly Domestic Values	6	2026	Wind Onshore	LT	B19	100	248.4313028	
+Monthly Domestic Values	1	2026	Biomass	LU	B01	100	12.9172745	
+Monthly Domestic Values	2	2026	Biomass	LU	B01	100	17.7070255	
+Monthly Domestic Values	3	2026	Biomass	LU	B01	100	14.8456695	
+Monthly Domestic Values	4	2026	Biomass	LU	B01	100	14.8448968	
+Monthly Domestic Values	5	2026	Biomass	LU	B01	100	13.7617278	
+Monthly Domestic Values	6	2026	Biomass	LU	B01	100	9.8555138	
+Monthly Domestic Values	1	2026	Export	LU	67	100	2.4068550	
+Monthly Domestic Values	2	2026	Export	LU	67	100	2.7651780	
+Monthly Domestic Values	3	2026	Export	LU	67	100	1.2624450	
+Monthly Domestic Values	4	2026	Export	LU	67	100	4.7533750	
+Monthly Domestic Values	5	2026	Export	LU	67	100	1.2618670	
+Monthly Domestic Values	6	2026	Export	LU	67	100	3.2456140	
+Monthly Domestic Values	1	2026	Fossil Gas	LU	B04	100	6.8875240	
+Monthly Domestic Values	2	2026	Fossil Gas	LU	B04	100	5.6471798	
+Monthly Domestic Values	3	2026	Fossil Gas	LU	B04	100	4.6319335	
+Monthly Domestic Values	4	2026	Fossil Gas	LU	B04	100	3.1424585	
+Monthly Domestic Values	5	2026	Fossil Gas	LU	B04	100	2.5866530	
+Monthly Domestic Values	6	2026	Fossil Gas	LU	B04	100	1.6129822	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	LU	B11	100	6.8714795	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	LU	B11	100	5.9098652	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	LU	B11	100	7.4293678	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	LU	B11	100	4.8913545	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	LU	B11	100	2.8799485	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	LU	B11	100	1.4556458	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	LU	B12	100	2.0958172	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	LU	B12	100	3.9721850	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	LU	B12	100	1.1535432	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	LU	B12	100	0.4945275	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	LU	B12	100	0.2644605	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	LU	B12	100	0.2414425	
+Monthly Domestic Values	1	2026	Import	LU	99	100	384.0121720	
+Monthly Domestic Values	2	2026	Import	LU	99	100	303.9873150	
+Monthly Domestic Values	3	2026	Import	LU	99	100	303.5756610	
+Monthly Domestic Values	4	2026	Import	LU	99	100	253.7926150	
+Monthly Domestic Values	5	2026	Import	LU	99	100	259.6965200	
+Monthly Domestic Values	6	2026	Import	LU	99	100	266.2824670	
+Monthly Domestic Values	1	2026	Solar	LU	B16	100	4.8105165	
+Monthly Domestic Values	2	2026	Solar	LU	B16	100	11.4002352	
+Monthly Domestic Values	3	2026	Solar	LU	B16	100	40.4137908	
+Monthly Domestic Values	4	2026	Solar	LU	B16	100	62.9808898	
+Monthly Domestic Values	5	2026	Solar	LU	B16	100	65.3616078	
+Monthly Domestic Values	6	2026	Solar	LU	B16	100	72.8743510	
+Monthly Domestic Values	1	2026	Waste	LU	B17	100	7.7382622	
+Monthly Domestic Values	2	2026	Waste	LU	B17	100	7.1283952	
+Monthly Domestic Values	3	2026	Waste	LU	B17	100	5.8045062	
+Monthly Domestic Values	4	2026	Waste	LU	B17	100	8.1429672	
+Monthly Domestic Values	5	2026	Waste	LU	B17	100	8.8505922	
+Monthly Domestic Values	6	2026	Waste	LU	B17	100	8.0980702	
+Monthly Domestic Values	1	2026	Wind Onshore	LU	B19	100	46.9974462	
+Monthly Domestic Values	2	2026	Wind Onshore	LU	B19	100	58.1497898	
+Monthly Domestic Values	3	2026	Wind Onshore	LU	B19	100	43.5918325	
+Monthly Domestic Values	4	2026	Wind Onshore	LU	B19	100	31.0975422	
+Monthly Domestic Values	5	2026	Wind Onshore	LU	B19	100	25.8547900	
+Monthly Domestic Values	6	2026	Wind Onshore	LU	B19	100	32.1234402	
+Monthly Domestic Values	1	2026	Biomass	LV	B01	100	40.7791840	
+Monthly Domestic Values	2	2026	Biomass	LV	B01	100	37.7861875	
+Monthly Domestic Values	3	2026	Biomass	LV	B01	100	33.5805756	
+Monthly Domestic Values	4	2026	Biomass	LV	B01	100	27.8480701	
+Monthly Domestic Values	5	2026	Biomass	LV	B01	100	24.4159260	
+Monthly Domestic Values	6	2026	Biomass	LV	B01	100	25.4847229	
+Monthly Domestic Values	1	2026	Energy storage	LV	B25	100	3.0611986	
+Monthly Domestic Values	2	2026	Energy storage	LV	B25	100	3.1903433	
+Monthly Domestic Values	3	2026	Energy storage	LV	B25	100	4.6796879	
+Monthly Domestic Values	4	2026	Energy storage	LV	B25	100	6.4224094	
+Monthly Domestic Values	5	2026	Energy storage	LV	B25	100	5.6128182	
+Monthly Domestic Values	6	2026	Energy storage	LV	B25	100	5.3687779	
+Monthly Domestic Values	1	2026	Export	LV	67	100	270.2382500	
+Monthly Domestic Values	2	2026	Export	LV	67	100	216.3475000	
+Monthly Domestic Values	3	2026	Export	LV	67	100	399.4002500	
+Monthly Domestic Values	4	2026	Export	LV	67	100	323.0985000	
+Monthly Domestic Values	5	2026	Export	LV	67	100	292.8018750	
+Monthly Domestic Values	6	2026	Export	LV	67	100	269.1055000	
+Monthly Domestic Values	1	2026	Fossil Gas	LV	B04	100	534.4825582	
+Monthly Domestic Values	2	2026	Fossil Gas	LV	B04	100	499.8492432	
+Monthly Domestic Values	3	2026	Fossil Gas	LV	B04	100	64.6190636	
+Monthly Domestic Values	4	2026	Fossil Gas	LV	B04	100	4.1223202	
+Monthly Domestic Values	5	2026	Fossil Gas	LV	B04	100	18.2332025	
+Monthly Domestic Values	6	2026	Fossil Gas	LV	B04	100	10.6770992	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	LV	B11	100	163.1497779	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	LV	B11	100	127.5112831	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	LV	B11	100	496.1923665	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	LV	B11	100	436.3086662	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	LV	B11	100	226.4006826	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	LV	B11	100	158.1136955	
+Monthly Domestic Values	1	2026	Import	LV	99	100	278.8005000	
+Monthly Domestic Values	2	2026	Import	LV	99	100	223.5805000	
+Monthly Domestic Values	3	2026	Import	LV	99	100	301.7806250	
+Monthly Domestic Values	4	2026	Import	LV	99	100	214.6141250	
+Monthly Domestic Values	5	2026	Import	LV	99	100	327.9465500	
+Monthly Domestic Values	6	2026	Import	LV	99	100	334.2986250	
+Monthly Domestic Values	1	2026	Other	LV	B20	100	0.3690000	
+Monthly Domestic Values	2	2026	Other	LV	B20	100	0.0000000	
+Monthly Domestic Values	3	2026	Other	LV	B20	100	0.0000000	
+Monthly Domestic Values	4	2026	Other	LV	B20	100	0.0000000	
+Monthly Domestic Values	5	2026	Other	LV	B20	100	0.5730000	
+Monthly Domestic Values	6	2026	Other	LV	B20	100	0.0000000	
+Monthly Domestic Values	1	2026	Solar	LV	B16	100	7.7689874	
+Monthly Domestic Values	2	2026	Solar	LV	B16	100	27.3683444	
+Monthly Domestic Values	3	2026	Solar	LV	B16	100	153.7620451	
+Monthly Domestic Values	4	2026	Solar	LV	B16	100	212.7382045	
+Monthly Domestic Values	5	2026	Solar	LV	B16	100	233.0909966	
+Monthly Domestic Values	6	2026	Solar	LV	B16	100	274.1741368	
+Monthly Domestic Values	1	2026	Wind Onshore	LV	B19	100	21.0182689	
+Monthly Domestic Values	2	2026	Wind Onshore	LV	B19	100	17.3046311	
+Monthly Domestic Values	3	2026	Wind Onshore	LV	B19	100	14.3319588	
+Monthly Domestic Values	4	2026	Wind Onshore	LV	B19	100	30.5065796	
+Monthly Domestic Values	5	2026	Wind Onshore	LV	B19	100	39.1034818	
+Monthly Domestic Values	6	2026	Wind Onshore	LV	B19	100	21.1974563	
+Monthly Domestic Values	1	2026	Biomass	MD	B01	100	0.7700000	
+Monthly Domestic Values	2	2026	Biomass	MD	B01	100	0.7530000	
+Monthly Domestic Values	3	2026	Biomass	MD	B01	100	1.1720000	
+Monthly Domestic Values	4	2026	Biomass	MD	B01	100	1.3120000	
+Monthly Domestic Values	5	2026	Biomass	MD	B01	100	1.2370000	
+Monthly Domestic Values	6	2026	Biomass	MD	B01	100	0.0880000	
+Monthly Domestic Values	1	2026	Export	MD	67	100	329.1050000	
+Monthly Domestic Values	2	2026	Export	MD	67	100	456.1490000	
+Monthly Domestic Values	3	2026	Export	MD	67	100	363.8760000	
+Monthly Domestic Values	4	2026	Export	MD	67	100	197.6850000	
+Monthly Domestic Values	5	2026	Export	MD	67	100	209.6880000	
+Monthly Domestic Values	6	2026	Export	MD	67	100	176.3857500	
+Monthly Domestic Values	1	2026	Fossil Gas	MD	B04	100	234.3220000	
+Monthly Domestic Values	2	2026	Fossil Gas	MD	B04	100	197.7620000	
+Monthly Domestic Values	3	2026	Fossil Gas	MD	B04	100	166.9230000	
+Monthly Domestic Values	4	2026	Fossil Gas	MD	B04	100	104.8180000	
+Monthly Domestic Values	5	2026	Fossil Gas	MD	B04	100	82.9810000	
+Monthly Domestic Values	6	2026	Fossil Gas	MD	B04	100	4.2260000	
+Monthly Domestic Values	1	2026	Fossil Hard coal	MD	B05	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	MD	B05	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Hard coal	MD	B05	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Hard coal	MD	B05	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Hard coal	MD	B05	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Hard coal	MD	B05	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Oil	MD	B06	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Oil	MD	B06	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Oil	MD	B06	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Oil	MD	B06	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Oil	MD	B06	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Oil	MD	B06	100	0.0000000	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	MD	B11	100	14.1610000	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	MD	B11	100	15.2890000	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	MD	B11	100	17.5500000	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	MD	B11	100	16.5130000	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	MD	B11	100	14.7750000	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	MD	B11	100	0.7120000	
+Monthly Domestic Values	1	2026	Import	MD	99	100	626.5790000	
+Monthly Domestic Values	2	2026	Import	MD	99	100	717.2797500	
+Monthly Domestic Values	3	2026	Import	MD	99	100	547.5320000	
+Monthly Domestic Values	4	2026	Import	MD	99	100	402.7942500	
+Monthly Domestic Values	5	2026	Import	MD	99	100	390.5672500	
+Monthly Domestic Values	6	2026	Import	MD	99	100	394.5090000	
+Monthly Domestic Values	1	2026	Solar	MD	B16	100	8.1640000	
+Monthly Domestic Values	2	2026	Solar	MD	B16	100	11.4020000	
+Monthly Domestic Values	3	2026	Solar	MD	B16	100	29.7570000	
+Monthly Domestic Values	4	2026	Solar	MD	B16	100	27.7690000	
+Monthly Domestic Values	5	2026	Solar	MD	B16	100	30.9200000	
+Monthly Domestic Values	6	2026	Solar	MD	B16	100	1.2360000	
+Monthly Domestic Values	1	2026	Wind Onshore	MD	B19	100	10.3970000	
+Monthly Domestic Values	2	2026	Wind Onshore	MD	B19	100	10.8190000	
+Monthly Domestic Values	3	2026	Wind Onshore	MD	B19	100	11.3130000	
+Monthly Domestic Values	4	2026	Wind Onshore	MD	B19	100	12.4970000	
+Monthly Domestic Values	5	2026	Wind Onshore	MD	B19	100	12.7210000	
+Monthly Domestic Values	6	2026	Wind Onshore	MD	B19	100	0.7600000	
+Monthly Domestic Values	1	2026	Export	ME	67	100	446.0573850	
+Monthly Domestic Values	2	2026	Export	ME	67	100	444.1245970	
+Monthly Domestic Values	3	2026	Export	ME	67	100	493.6038350	
+Monthly Domestic Values	4	2026	Export	ME	67	100	342.2405490	
+Monthly Domestic Values	5	2026	Export	ME	67	100	395.5473740	
+Monthly Domestic Values	6	2026	Export	ME	67	100	415.1277620	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	ME	B02	100	123.7474700	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	ME	B02	100	124.4155550	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	ME	B02	100	137.1620800	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	ME	B02	100	56.8192900	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	ME	B02	100	44.3214200	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	ME	B02	100	137.1689000	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	ME	B12	100	320.7865155	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	ME	B12	100	302.7739440	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	ME	B12	100	192.4662300	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	ME	B12	100	86.0664998	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	ME	B12	100	60.7178962	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	ME	B12	100	46.3666665	
+Monthly Domestic Values	1	2026	Import	ME	99	100	307.1972670	
+Monthly Domestic Values	2	2026	Import	ME	99	100	269.2841610	
+Monthly Domestic Values	3	2026	Import	ME	99	100	411.3706480	
+Monthly Domestic Values	4	2026	Import	ME	99	100	404.3728950	
+Monthly Domestic Values	5	2026	Import	ME	99	100	458.1843640	
+Monthly Domestic Values	6	2026	Import	ME	99	100	472.5440640	
+Monthly Domestic Values	1	2026	Wind Onshore	ME	B19	100	35.1227910	
+Monthly Domestic Values	2	2026	Wind Onshore	ME	B19	100	27.5129168	
+Monthly Domestic Values	3	2026	Wind Onshore	ME	B19	100	18.9770928	
+Monthly Domestic Values	4	2026	Wind Onshore	ME	B19	100	27.9376498	
+Monthly Domestic Values	5	2026	Wind Onshore	ME	B19	100	40.4116200	
+Monthly Domestic Values	6	2026	Wind Onshore	ME	B19	100	23.5866973	
+Monthly Domestic Values	1	2026	Export	MK	67	100	333.3070880	
+Monthly Domestic Values	2	2026	Export	MK	67	100	244.5571040	
+Monthly Domestic Values	3	2026	Export	MK	67	100	285.5303740	
+Monthly Domestic Values	4	2026	Export	MK	67	100	302.1429000	
+Monthly Domestic Values	5	2026	Export	MK	67	100	386.3039310	
+Monthly Domestic Values	6	2026	Export	MK	67	100	321.1443710	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	MK	B02	100	160.4705043	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	MK	B02	100	137.3522032	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	MK	B02	100	156.6842932	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	MK	B02	100	148.7182608	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	MK	B02	100	127.4649354	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	MK	B02	100	123.6274501	
+Monthly Domestic Values	1	2026	Fossil Gas	MK	B04	100	149.3668900	
+Monthly Domestic Values	2	2026	Fossil Gas	MK	B04	100	115.8606200	
+Monthly Domestic Values	3	2026	Fossil Gas	MK	B04	100	6.0213400	
+Monthly Domestic Values	4	2026	Fossil Gas	MK	B04	100	3.2391000	
+Monthly Domestic Values	5	2026	Fossil Gas	MK	B04	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Gas	MK	B04	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Oil	MK	B06	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Oil	MK	B06	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Oil	MK	B06	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Oil	MK	B06	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Oil	MK	B06	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Oil	MK	B06	100	0.0000000	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	MK	B12	100	168.1212370	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	MK	B12	100	118.8796255	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	MK	B12	100	152.1448260	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	MK	B12	100	107.7375855	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	MK	B12	100	73.0723815	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	MK	B12	100	58.8544445	
+Monthly Domestic Values	1	2026	Import	MK	99	100	524.5052790	
+Monthly Domestic Values	2	2026	Import	MK	99	100	352.5395930	
+Monthly Domestic Values	3	2026	Import	MK	99	100	414.1669040	
+Monthly Domestic Values	4	2026	Import	MK	99	100	356.3394350	
+Monthly Domestic Values	5	2026	Import	MK	99	100	393.5895940	
+Monthly Domestic Values	6	2026	Import	MK	99	100	353.1128510	
+Monthly Domestic Values	1	2026	Wind Onshore	MK	B19	100	7.8216200	
+Monthly Domestic Values	2	2026	Wind Onshore	MK	B19	100	7.5314200	
+Monthly Domestic Values	3	2026	Wind Onshore	MK	B19	100	7.7503900	
+Monthly Domestic Values	4	2026	Wind Onshore	MK	B19	100	10.7135600	
+Monthly Domestic Values	5	2026	Wind Onshore	MK	B19	100	10.9707900	
+Monthly Domestic Values	6	2026	Wind Onshore	MK	B19	100	4.7310600	
+Monthly Domestic Values	1	2026	Export	MT	67	100	0.0012500	
+Monthly Domestic Values	2	2026	Export	MT	67	100	0.0165000	
+Monthly Domestic Values	3	2026	Export	MT	67	100	0.0005000	
+Monthly Domestic Values	4	2026	Export	MT	67	100	0.0017500	
+Monthly Domestic Values	1	2026	Import	MT	99	100	86.5475000	
+Monthly Domestic Values	2	2026	Import	MT	99	100	56.6555000	
+Monthly Domestic Values	3	2026	Import	MT	99	100	80.7790000	
+Monthly Domestic Values	4	2026	Import	MT	99	100	85.4010000	
+Monthly Domestic Values	5	2026	Import	MT	99	100	82.2215000	
+Monthly Domestic Values	6	2026	Import	MT	99	100	116.5975000	
+Monthly Domestic Values	1	2026	Biomass	NL	B01	100	300.7937320	
+Monthly Domestic Values	2	2026	Biomass	NL	B01	100	94.4628758	
+Monthly Domestic Values	3	2026	Biomass	NL	B01	100	142.8597848	
+Monthly Domestic Values	4	2026	Biomass	NL	B01	100	67.2900548	
+Monthly Domestic Values	5	2026	Biomass	NL	B01	100	142.5178168	
+Monthly Domestic Values	6	2026	Biomass	NL	B01	100	34.4806742	
+Monthly Domestic Values	2	2026	Consumption of Biomass	NL	(B01)	100	2.8589252	
+Monthly Domestic Values	3	2026	Consumption of Biomass	NL	(B01)	100	2.1878802	
+Monthly Domestic Values	4	2026	Consumption of Biomass	NL	(B01)	100	3.3404822	
+Monthly Domestic Values	5	2026	Consumption of Biomass	NL	(B01)	100	2.8861895	
+Monthly Domestic Values	6	2026	Consumption of Biomass	NL	(B01)	100	1.4907502	
+Monthly Domestic Values	1	2026	Consumption of Fossil Gas	NL	(B04)	100	47.7770680	
+Monthly Domestic Values	2	2026	Consumption of Fossil Gas	NL	(B04)	100	49.1876768	
+Monthly Domestic Values	3	2026	Consumption of Fossil Gas	NL	(B04)	100	59.6425218	
+Monthly Domestic Values	4	2026	Consumption of Fossil Gas	NL	(B04)	100	48.6742720	
+Monthly Domestic Values	5	2026	Consumption of Fossil Gas	NL	(B04)	100	46.1318428	
+Monthly Domestic Values	6	2026	Consumption of Fossil Gas	NL	(B04)	100	52.4934140	
+Monthly Domestic Values	1	2026	Consumption of Fossil Hard coal	NL	(B05)	100	5.7821012	
+Monthly Domestic Values	2	2026	Consumption of Fossil Hard coal	NL	(B05)	100	5.5897162	
+Monthly Domestic Values	3	2026	Consumption of Fossil Hard coal	NL	(B05)	100	9.5016728	
+Monthly Domestic Values	4	2026	Consumption of Fossil Hard coal	NL	(B05)	100	14.0085410	
+Monthly Domestic Values	5	2026	Consumption of Fossil Hard coal	NL	(B05)	100	9.6361762	
+Monthly Domestic Values	6	2026	Consumption of Fossil Hard coal	NL	(B05)	100	5.9535278	
+Monthly Domestic Values	1	2026	Consumption of Nuclear	NL	(B14)	100	0.0208172	
+Monthly Domestic Values	2	2026	Consumption of Nuclear	NL	(B14)	100	0.0190335	
+Monthly Domestic Values	3	2026	Consumption of Nuclear	NL	(B14)	100	0.0211935	
+Monthly Domestic Values	4	2026	Consumption of Nuclear	NL	(B14)	100	0.3602492	
+Monthly Domestic Values	5	2026	Consumption of Nuclear	NL	(B14)	100	0.4095220	
+Monthly Domestic Values	6	2026	Consumption of Nuclear	NL	(B14)	100	0.7948458	
+Monthly Domestic Values	1	2026	Consumption of Other	NL	(B20)	100	348.6674392	
+Monthly Domestic Values	2	2026	Consumption of Other	NL	(B20)	100	322.9531192	
+Monthly Domestic Values	3	2026	Consumption of Other	NL	(B20)	100	321.4488240	
+Monthly Domestic Values	4	2026	Consumption of Other	NL	(B20)	100	325.5192465	
+Monthly Domestic Values	5	2026	Consumption of Other	NL	(B20)	100	398.6807418	
+Monthly Domestic Values	6	2026	Consumption of Other	NL	(B20)	100	396.7898895	
+Monthly Domestic Values	1	2026	Consumption of Solar	NL	(B16)	100	0.5756020	
+Monthly Domestic Values	2	2026	Consumption of Solar	NL	(B16)	100	0.4903902	
+Monthly Domestic Values	3	2026	Consumption of Solar	NL	(B16)	100	0.4574880	
+Monthly Domestic Values	4	2026	Consumption of Solar	NL	(B16)	100	0.4173928	
+Monthly Domestic Values	5	2026	Consumption of Solar	NL	(B16)	100	0.3579042	
+Monthly Domestic Values	6	2026	Consumption of Solar	NL	(B16)	100	0.2753492	
+Monthly Domestic Values	1	2026	Consumption of Waste	NL	(B17)	100	2.6320490	
+Monthly Domestic Values	2	2026	Consumption of Waste	NL	(B17)	100	3.5315330	
+Monthly Domestic Values	3	2026	Consumption of Waste	NL	(B17)	100	7.0872752	
+Monthly Domestic Values	4	2026	Consumption of Waste	NL	(B17)	100	8.8478450	
+Monthly Domestic Values	5	2026	Consumption of Waste	NL	(B17)	100	6.2530290	
+Monthly Domestic Values	6	2026	Consumption of Waste	NL	(B17)	100	9.4081565	
+Monthly Domestic Values	1	2026	Consumption of Wind Offshore	NL	(B18)	100	0.6319638	
+Monthly Domestic Values	2	2026	Consumption of Wind Offshore	NL	(B18)	100	0.5037212	
+Monthly Domestic Values	3	2026	Consumption of Wind Offshore	NL	(B18)	100	3.1625258	
+Monthly Domestic Values	4	2026	Consumption of Wind Offshore	NL	(B18)	100	2.8615565	
+Monthly Domestic Values	5	2026	Consumption of Wind Offshore	NL	(B18)	100	3.5949518	
+Monthly Domestic Values	6	2026	Consumption of Wind Offshore	NL	(B18)	100	3.5339265	
+Monthly Domestic Values	1	2026	Consumption of Wind Onshore	NL	(B19)	100	2.8343028	
+Monthly Domestic Values	2	2026	Consumption of Wind Onshore	NL	(B19)	100	2.3808062	
+Monthly Domestic Values	3	2026	Consumption of Wind Onshore	NL	(B19)	100	2.2375015	
+Monthly Domestic Values	4	2026	Consumption of Wind Onshore	NL	(B19)	100	1.7237582	
+Monthly Domestic Values	5	2026	Consumption of Wind Onshore	NL	(B19)	100	2.1572608	
+Monthly Domestic Values	6	2026	Consumption of Wind Onshore	NL	(B19)	100	1.8233460	
+Monthly Domestic Values	1	2026	Export	NL	67	100	3029.2745520	
+Monthly Domestic Values	2	2026	Export	NL	67	100	2706.3630990	
+Monthly Domestic Values	3	2026	Export	NL	67	100	2099.5384110	
+Monthly Domestic Values	4	2026	Export	NL	67	100	2312.3636120	
+Monthly Domestic Values	5	2026	Export	NL	67	100	2248.1275590	
+Monthly Domestic Values	6	2026	Export	NL	67	100	2108.9652050	
+Monthly Domestic Values	1	2026	Fossil Gas	NL	B04	100	5129.4574498	
+Monthly Domestic Values	2	2026	Fossil Gas	NL	B04	100	3437.9848222	
+Monthly Domestic Values	3	2026	Fossil Gas	NL	B04	100	1938.2100712	
+Monthly Domestic Values	4	2026	Fossil Gas	NL	B04	100	2120.5387968	
+Monthly Domestic Values	5	2026	Fossil Gas	NL	B04	100	2706.7291918	
+Monthly Domestic Values	6	2026	Fossil Gas	NL	B04	100	2646.1509632	
+Monthly Domestic Values	1	2026	Fossil Hard coal	NL	B05	100	1623.8047890	
+Monthly Domestic Values	2	2026	Fossil Hard coal	NL	B05	100	1450.6387222	
+Monthly Domestic Values	3	2026	Fossil Hard coal	NL	B05	100	1144.8626855	
+Monthly Domestic Values	4	2026	Fossil Hard coal	NL	B05	100	737.8265402	
+Monthly Domestic Values	5	2026	Fossil Hard coal	NL	B05	100	592.8889185	
+Monthly Domestic Values	6	2026	Fossil Hard coal	NL	B05	100	794.7767540	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	NL	B11	100	0.0000000	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	NL	B11	100	0.0000000	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	NL	B11	100	0.0000000	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	NL	B11	100	0.0000000	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	NL	B11	100	0.0000000	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	NL	B11	100	0.0000000	
+Monthly Domestic Values	1	2026	Import	NL	99	100	784.3403510	
+Monthly Domestic Values	2	2026	Import	NL	99	100	1004.1370740	
+Monthly Domestic Values	3	2026	Import	NL	99	100	1549.3583520	
+Monthly Domestic Values	4	2026	Import	NL	99	100	1374.6617860	
+Monthly Domestic Values	5	2026	Import	NL	99	100	1204.7524810	
+Monthly Domestic Values	6	2026	Import	NL	99	100	876.2962650	
+Monthly Domestic Values	1	2026	Nuclear	NL	B14	100	362.1835255	
+Monthly Domestic Values	2	2026	Nuclear	NL	B14	100	327.0099815	
+Monthly Domestic Values	3	2026	Nuclear	NL	B14	100	357.2393555	
+Monthly Domestic Values	4	2026	Nuclear	NL	B14	100	28.9498070	
+Monthly Domestic Values	5	2026	Nuclear	NL	B14	100	62.9140475	
+Monthly Domestic Values	6	2026	Nuclear	NL	B14	100	295.4201545	
+Monthly Domestic Values	1	2026	Other	NL	B20	100	2743.4621970	
+Monthly Domestic Values	2	2026	Other	NL	B20	100	2836.8934868	
+Monthly Domestic Values	3	2026	Other	NL	B20	100	3800.6313692	
+Monthly Domestic Values	4	2026	Other	NL	B20	100	4176.9619262	
+Monthly Domestic Values	5	2026	Other	NL	B20	100	4086.2398920	
+Monthly Domestic Values	6	2026	Other	NL	B20	100	4005.3041548	
+Monthly Domestic Values	1	2026	Solar	NL	B16	100	6.4987138	
+Monthly Domestic Values	2	2026	Solar	NL	B16	100	14.1921618	
+Monthly Domestic Values	3	2026	Solar	NL	B16	100	44.6665430	
+Monthly Domestic Values	4	2026	Solar	NL	B16	100	60.7948712	
+Monthly Domestic Values	5	2026	Solar	NL	B16	100	70.8779882	
+Monthly Domestic Values	6	2026	Solar	NL	B16	100	71.4185075	
+Monthly Domestic Values	1	2026	Waste	NL	B17	100	234.7504558	
+Monthly Domestic Values	2	2026	Waste	NL	B17	100	215.6985188	
+Monthly Domestic Values	3	2026	Waste	NL	B17	100	204.4920715	
+Monthly Domestic Values	4	2026	Waste	NL	B17	100	181.6306698	
+Monthly Domestic Values	5	2026	Waste	NL	B17	100	189.1751190	
+Monthly Domestic Values	6	2026	Waste	NL	B17	100	140.1213512	
+Monthly Domestic Values	1	2026	Wind Offshore	NL	B18	100	1868.3136705	
+Monthly Domestic Values	2	2026	Wind Offshore	NL	B18	100	1848.5408280	
+Monthly Domestic Values	3	2026	Wind Offshore	NL	B18	100	1315.2016442	
+Monthly Domestic Values	4	2026	Wind Offshore	NL	B18	100	1098.3440112	
+Monthly Domestic Values	5	2026	Wind Offshore	NL	B18	100	892.4402510	
+Monthly Domestic Values	6	2026	Wind Offshore	NL	B18	100	1058.1634640	
+Monthly Domestic Values	1	2026	Wind Onshore	NL	B19	100	719.8783185	
+Monthly Domestic Values	2	2026	Wind Onshore	NL	B19	100	735.3250528	
+Monthly Domestic Values	3	2026	Wind Onshore	NL	B19	100	623.2715028	
+Monthly Domestic Values	4	2026	Wind Onshore	NL	B19	100	486.5871885	
+Monthly Domestic Values	5	2026	Wind Onshore	NL	B19	100	403.3635752	
+Monthly Domestic Values	6	2026	Wind Onshore	NL	B19	100	484.5172718	
+Monthly Domestic Values	1	2026	Biomass	NO	B01	100	0.1210029	
+Monthly Domestic Values	2	2026	Biomass	NO	B01	100	0.1759970	
+Monthly Domestic Values	3	2026	Biomass	NO	B01	100	0.1906996	
+Monthly Domestic Values	4	2026	Biomass	NO	B01	100	0.1419996	
+Monthly Domestic Values	5	2026	Biomass	NO	B01	100	0.0000000	
+Monthly Domestic Values	6	2026	Biomass	NO	B01	100	0.0000000	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	NO	(B10)	100	1.7063159	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	NO	(B10)	100	84.6688342	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	NO	(B10)	100	106.3062237	
+Monthly Domestic Values	1	2026	Export	NO	67	100	2337.1329220	
+Monthly Domestic Values	2	2026	Export	NO	67	100	856.5026590	
+Monthly Domestic Values	3	2026	Export	NO	67	100	1681.8123850	
+Monthly Domestic Values	4	2026	Export	NO	67	100	1406.0866370	
+Monthly Domestic Values	5	2026	Export	NO	67	100	2043.3497640	
+Monthly Domestic Values	6	2026	Export	NO	67	100	2097.2359410	
+Monthly Domestic Values	1	2026	Fossil Gas	NO	B04	100	109.0041641	
+Monthly Domestic Values	2	2026	Fossil Gas	NO	B04	100	96.6530343	
+Monthly Domestic Values	3	2026	Fossil Gas	NO	B04	100	103.4602575	
+Monthly Domestic Values	4	2026	Fossil Gas	NO	B04	100	125.5929825	
+Monthly Domestic Values	5	2026	Fossil Gas	NO	B04	100	107.1008120	
+Monthly Domestic Values	6	2026	Fossil Gas	NO	B04	100	85.9564123	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	NO	B10	100	546.7385356	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	NO	B10	100	391.8294148	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	NO	B10	100	234.4183053	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	NO	B10	100	145.4421481	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	NO	B10	100	97.0560982	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	NO	B10	100	1.7261554	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	NO	B11	100	1950.8577280	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	NO	B11	100	1425.6476539	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	NO	B11	100	1931.2377253	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	NO	B11	100	2020.6842169	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	NO	B11	100	2655.6742885	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	NO	B11	100	2931.5573030	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	NO	B12	100	13517.0071395	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	NO	B12	100	10305.7732323	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	NO	B12	100	8409.8724921	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	NO	B12	100	6631.2643003	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	NO	B12	100	7271.9708493	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	NO	B12	100	7078.3161817	
+Monthly Domestic Values	1	2026	Import	NO	99	100	747.6599490	
+Monthly Domestic Values	2	2026	Import	NO	99	100	1647.7758790	
+Monthly Domestic Values	3	2026	Import	NO	99	100	2286.8865050	
+Monthly Domestic Values	4	2026	Import	NO	99	100	2088.2733060	
+Monthly Domestic Values	5	2026	Import	NO	99	100	1331.7131450	
+Monthly Domestic Values	6	2026	Import	NO	99	100	635.9017230	
+Monthly Domestic Values	1	2026	Other	NO	B20	100	0.0000000	
+Monthly Domestic Values	2	2026	Other	NO	B20	100	0.0000000	
+Monthly Domestic Values	3	2026	Other	NO	B20	100	0.3380214	
+Monthly Domestic Values	4	2026	Other	NO	B20	100	0.0000000	
+Monthly Domestic Values	5	2026	Other	NO	B20	100	0.0000000	
+Monthly Domestic Values	6	2026	Other	NO	B20	100	0.0000000	
+Monthly Domestic Values	1	2026	Other renewable	NO	B15	100	44.5246706	
+Monthly Domestic Values	2	2026	Other renewable	NO	B15	100	32.1211245	
+Monthly Domestic Values	3	2026	Other renewable	NO	B15	100	33.6041237	
+Monthly Domestic Values	4	2026	Other renewable	NO	B15	100	42.9780556	
+Monthly Domestic Values	5	2026	Other renewable	NO	B15	100	42.9375761	
+Monthly Domestic Values	6	2026	Other renewable	NO	B15	100	44.0096064	
+Monthly Domestic Values	1	2026	Solar	NO	B16	100	0.0453177	
+Monthly Domestic Values	2	2026	Solar	NO	B16	100	0.0515528	
+Monthly Domestic Values	3	2026	Solar	NO	B16	100	0.7154934	
+Monthly Domestic Values	4	2026	Solar	NO	B16	100	0.9616489	
+Monthly Domestic Values	5	2026	Solar	NO	B16	100	1.1018565	
+Monthly Domestic Values	6	2026	Solar	NO	B16	100	0.9442829	
+Monthly Domestic Values	1	2026	Waste	NO	B17	100	27.2377517	
+Monthly Domestic Values	2	2026	Waste	NO	B17	100	18.1297092	
+Monthly Domestic Values	3	2026	Waste	NO	B17	100	25.2559837	
+Monthly Domestic Values	4	2026	Waste	NO	B17	100	24.4468401	
+Monthly Domestic Values	5	2026	Waste	NO	B17	100	31.0194023	
+Monthly Domestic Values	6	2026	Waste	NO	B17	100	23.6605933	
+Monthly Domestic Values	1	2026	Wind Offshore	NO	B18	100	1.6142687	
+Monthly Domestic Values	2	2026	Wind Offshore	NO	B18	100	1.7211819	
+Monthly Domestic Values	3	2026	Wind Offshore	NO	B18	100	1.9178881	
+Monthly Domestic Values	4	2026	Wind Offshore	NO	B18	100	1.9157050	
+Monthly Domestic Values	5	2026	Wind Offshore	NO	B18	100	1.5288649	
+Monthly Domestic Values	6	2026	Wind Offshore	NO	B18	100	1.4073546	
+Monthly Domestic Values	1	2026	Wind Onshore	NO	B19	100	1529.3934407	
+Monthly Domestic Values	2	2026	Wind Onshore	NO	B19	100	1192.3385050	
+Monthly Domestic Values	3	2026	Wind Onshore	NO	B19	100	1588.5320004	
+Monthly Domestic Values	4	2026	Wind Onshore	NO	B19	100	1479.5627012	
+Monthly Domestic Values	5	2026	Wind Onshore	NO	B19	100	924.7305189	
+Monthly Domestic Values	6	2026	Wind Onshore	NO	B19	100	869.4717442	
+Monthly Domestic Values	1	2026	Biomass	PL	B01	100	281.2655170	
+Monthly Domestic Values	2	2026	Biomass	PL	B01	100	236.8149812	
+Monthly Domestic Values	3	2026	Biomass	PL	B01	100	166.3988655	
+Monthly Domestic Values	4	2026	Biomass	PL	B01	100	199.1295962	
+Monthly Domestic Values	5	2026	Biomass	PL	B01	100	201.5741618	
+Monthly Domestic Values	6	2026	Biomass	PL	B01	100	202.6455118	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	PL	(B10)	100	118.7291968	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	PL	(B10)	100	90.8430855	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	PL	(B10)	100	179.7263365	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	PL	(B10)	100	160.7536772	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	PL	(B10)	100	174.3171012	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	PL	(B10)	100	157.3587450	
+Monthly Domestic Values	1	2026	Export	PL	67	100	1715.9249680	
+Monthly Domestic Values	2	2026	Export	PL	67	100	888.2407390	
+Monthly Domestic Values	3	2026	Export	PL	67	100	1533.0277360	
+Monthly Domestic Values	4	2026	Export	PL	67	100	1418.3968730	
+Monthly Domestic Values	5	2026	Export	PL	67	100	1269.5022890	
+Monthly Domestic Values	6	2026	Export	PL	67	100	1186.6971900	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	PL	B02	100	2969.9305828	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	PL	B02	100	2618.8752698	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	PL	B02	100	2700.9979055	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	PL	B02	100	2411.2898942	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	PL	B02	100	2537.5709128	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	PL	B02	100	2455.6170940	
+Monthly Domestic Values	1	2026	Fossil Coal-derived gas	PL	B03	100	116.2606602	
+Monthly Domestic Values	2	2026	Fossil Coal-derived gas	PL	B03	100	118.5739392	
+Monthly Domestic Values	3	2026	Fossil Coal-derived gas	PL	B03	100	113.6905358	
+Monthly Domestic Values	4	2026	Fossil Coal-derived gas	PL	B03	100	106.9222558	
+Monthly Domestic Values	5	2026	Fossil Coal-derived gas	PL	B03	100	106.4912132	
+Monthly Domestic Values	6	2026	Fossil Coal-derived gas	PL	B03	100	99.5466838	
+Monthly Domestic Values	1	2026	Fossil Gas	PL	B04	100	2582.9848325	
+Monthly Domestic Values	2	2026	Fossil Gas	PL	B04	100	2354.5537412	
+Monthly Domestic Values	3	2026	Fossil Gas	PL	B04	100	1818.1074268	
+Monthly Domestic Values	4	2026	Fossil Gas	PL	B04	100	1677.7815472	
+Monthly Domestic Values	5	2026	Fossil Gas	PL	B04	100	1270.1131352	
+Monthly Domestic Values	6	2026	Fossil Gas	PL	B04	100	1262.3676862	
+Monthly Domestic Values	1	2026	Fossil Hard coal	PL	B05	100	6422.2722515	
+Monthly Domestic Values	2	2026	Fossil Hard coal	PL	B05	100	5260.8383038	
+Monthly Domestic Values	3	2026	Fossil Hard coal	PL	B05	100	5307.1455488	
+Monthly Domestic Values	4	2026	Fossil Hard coal	PL	B05	100	4176.6166605	
+Monthly Domestic Values	5	2026	Fossil Hard coal	PL	B05	100	4029.8920420	
+Monthly Domestic Values	6	2026	Fossil Hard coal	PL	B05	100	4144.6792588	
+Monthly Domestic Values	1	2026	Fossil Oil	PL	B06	100	174.4078385	
+Monthly Domestic Values	2	2026	Fossil Oil	PL	B06	100	149.8111018	
+Monthly Domestic Values	3	2026	Fossil Oil	PL	B06	100	136.8482272	
+Monthly Domestic Values	4	2026	Fossil Oil	PL	B06	100	124.1468388	
+Monthly Domestic Values	5	2026	Fossil Oil	PL	B06	100	108.1594050	
+Monthly Domestic Values	6	2026	Fossil Oil	PL	B06	100	83.3146430	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	PL	B10	100	87.3923948	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	PL	B10	100	71.0114615	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	PL	B10	100	125.4734362	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	PL	B10	100	116.9846382	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	PL	B10	100	125.5471825	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	PL	B10	100	114.1550662	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	PL	B11	100	61.3878418	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	PL	B11	100	75.6552252	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	PL	B11	100	105.6457675	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	PL	B11	100	80.1251328	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	PL	B11	100	56.9733298	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	PL	B11	100	50.4904192	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	PL	B12	100	40.5917235	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	PL	B12	100	43.0037028	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	PL	B12	100	55.2228835	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	PL	B12	100	49.9648702	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	PL	B12	100	41.4074625	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	PL	B12	100	39.2652400	
+Monthly Domestic Values	1	2026	Import	PL	99	100	1567.0224200	
+Monthly Domestic Values	2	2026	Import	PL	99	100	1294.6657720	
+Monthly Domestic Values	3	2026	Import	PL	99	100	739.8239750	
+Monthly Domestic Values	4	2026	Import	PL	99	100	650.5727850	
+Monthly Domestic Values	5	2026	Import	PL	99	100	855.3417980	
+Monthly Domestic Values	6	2026	Import	PL	99	100	861.9948900	
+Monthly Domestic Values	1	2026	Other	PL	B20	100	524.2449818	
+Monthly Domestic Values	2	2026	Other	PL	B20	100	459.5386610	
+Monthly Domestic Values	3	2026	Other	PL	B20	100	456.4916018	
+Monthly Domestic Values	4	2026	Other	PL	B20	100	447.8870292	
+Monthly Domestic Values	5	2026	Other	PL	B20	100	409.1787625	
+Monthly Domestic Values	6	2026	Other	PL	B20	100	378.3799465	
+Monthly Domestic Values	1	2026	Other renewable	PL	B15	100	52.9410772	
+Monthly Domestic Values	2	2026	Other renewable	PL	B15	100	46.8161880	
+Monthly Domestic Values	3	2026	Other renewable	PL	B15	100	47.0947460	
+Monthly Domestic Values	4	2026	Other renewable	PL	B15	100	49.6876858	
+Monthly Domestic Values	5	2026	Other renewable	PL	B15	100	40.3938050	
+Monthly Domestic Values	6	2026	Other renewable	PL	B15	100	40.5607940	
+Monthly Domestic Values	1	2026	Solar	PL	B16	100	560.4973555	
+Monthly Domestic Values	2	2026	Solar	PL	B16	100	831.5901708	
+Monthly Domestic Values	3	2026	Solar	PL	B16	100	2085.8751602	
+Monthly Domestic Values	4	2026	Solar	PL	B16	100	2655.6319018	
+Monthly Domestic Values	5	2026	Solar	PL	B16	100	2985.8544795	
+Monthly Domestic Values	6	2026	Solar	PL	B16	100	3115.9539515	
+Monthly Domestic Values	1	2026	Wind Onshore	PL	B19	100	2305.9734778	
+Monthly Domestic Values	2	2026	Wind Onshore	PL	B19	100	1700.1485050	
+Monthly Domestic Values	3	2026	Wind Onshore	PL	B19	100	1548.8707352	
+Monthly Domestic Values	4	2026	Wind Onshore	PL	B19	100	1758.5918268	
+Monthly Domestic Values	5	2026	Wind Onshore	PL	B19	100	1324.2506228	
+Monthly Domestic Values	6	2026	Wind Onshore	PL	B19	100	994.3437085	
+Monthly Domestic Values	1	2026	Biomass	PT	B01	100	228.1516000	
+Monthly Domestic Values	2	2026	Biomass	PT	B01	100	182.4253000	
+Monthly Domestic Values	3	2026	Biomass	PT	B01	100	217.5579000	
+Monthly Domestic Values	4	2026	Biomass	PT	B01	100	233.9569000	
+Monthly Domestic Values	5	2026	Biomass	PT	B01	100	220.7399000	
+Monthly Domestic Values	6	2026	Biomass	PT	B01	100	194.5254000	
+Monthly Domestic Values	1	2026	Consumption of Fossil Gas	PT	(B04)	100	4.4948000	
+Monthly Domestic Values	2	2026	Consumption of Fossil Gas	PT	(B04)	100	3.3155000	
+Monthly Domestic Values	3	2026	Consumption of Fossil Gas	PT	(B04)	100	3.7682000	
+Monthly Domestic Values	4	2026	Consumption of Fossil Gas	PT	(B04)	100	3.8387000	
+Monthly Domestic Values	5	2026	Consumption of Fossil Gas	PT	(B04)	100	4.1093000	
+Monthly Domestic Values	6	2026	Consumption of Fossil Gas	PT	(B04)	100	3.9559000	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	PT	(B10)	100	369.9065000	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	PT	(B10)	100	297.8706000	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	PT	(B10)	100	471.2203000	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	PT	(B10)	100	538.8046000	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	PT	(B10)	100	653.7095000	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	PT	(B10)	100	569.5726000	
+Monthly Domestic Values	1	2026	Consumption of Hydro Run-of-river and poundage	PT	(B11)	100	0.6967000	
+Monthly Domestic Values	2	2026	Consumption of Hydro Run-of-river and poundage	PT	(B11)	100	0.6692000	
+Monthly Domestic Values	3	2026	Consumption of Hydro Run-of-river and poundage	PT	(B11)	100	0.3202000	
+Monthly Domestic Values	4	2026	Consumption of Hydro Run-of-river and poundage	PT	(B11)	100	0.6398000	
+Monthly Domestic Values	5	2026	Consumption of Hydro Run-of-river and poundage	PT	(B11)	100	0.7967000	
+Monthly Domestic Values	6	2026	Consumption of Hydro Run-of-river and poundage	PT	(B11)	100	0.9643000	
+Monthly Domestic Values	1	2026	Consumption of Hydro Water Reservoir	PT	(B12)	100	0.3899000	
+Monthly Domestic Values	2	2026	Consumption of Hydro Water Reservoir	PT	(B12)	100	0.2632000	
+Monthly Domestic Values	3	2026	Consumption of Hydro Water Reservoir	PT	(B12)	100	0.4761000	
+Monthly Domestic Values	4	2026	Consumption of Hydro Water Reservoir	PT	(B12)	100	0.4268000	
+Monthly Domestic Values	5	2026	Consumption of Hydro Water Reservoir	PT	(B12)	100	0.4667000	
+Monthly Domestic Values	6	2026	Consumption of Hydro Water Reservoir	PT	(B12)	100	0.4409000	
+Monthly Domestic Values	1	2026	Export	PT	67	100	367.0922700	
+Monthly Domestic Values	2	2026	Export	PT	67	100	429.7822300	
+Monthly Domestic Values	3	2026	Export	PT	67	100	308.1419900	
+Monthly Domestic Values	4	2026	Export	PT	67	100	127.3910100	
+Monthly Domestic Values	5	2026	Export	PT	67	100	104.3127100	
+Monthly Domestic Values	6	2026	Export	PT	67	100	19.6727700	
+Monthly Domestic Values	1	2026	Fossil Gas	PT	B04	100	756.3415000	
+Monthly Domestic Values	2	2026	Fossil Gas	PT	B04	100	954.6278000	
+Monthly Domestic Values	3	2026	Fossil Gas	PT	B04	100	673.2054000	
+Monthly Domestic Values	4	2026	Fossil Gas	PT	B04	100	557.0642000	
+Monthly Domestic Values	5	2026	Fossil Gas	PT	B04	100	478.1887000	
+Monthly Domestic Values	6	2026	Fossil Gas	PT	B04	100	492.9608000	
+Monthly Domestic Values	1	2026	Fossil Hard coal	PT	B05	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	PT	B05	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Hard coal	PT	B05	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Hard coal	PT	B05	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Hard coal	PT	B05	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Hard coal	PT	B05	100	0.0000000	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	PT	B10	100	756.0187000	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	PT	B10	100	865.2860000	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	PT	B10	100	589.1059000	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	PT	B10	100	628.4027000	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	PT	B10	100	635.6089000	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	PT	B10	100	570.5708000	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	PT	B11	100	924.8684000	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	PT	B11	100	786.6837000	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	PT	B11	100	1192.7713000	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	PT	B11	100	562.0028000	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	PT	B11	100	598.0458000	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	PT	B11	100	268.4683000	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	PT	B12	100	634.4144000	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	PT	B12	100	482.3822000	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	PT	B12	100	296.2145000	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	PT	B12	100	188.5401000	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	PT	B12	100	148.7858000	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	PT	B12	100	122.6258000	
+Monthly Domestic Values	1	2026	Import	PT	99	100	677.3852700	
+Monthly Domestic Values	2	2026	Import	PT	99	100	182.2698100	
+Monthly Domestic Values	3	2026	Import	PT	99	100	744.4992100	
+Monthly Domestic Values	4	2026	Import	PT	99	100	1199.2009100	
+Monthly Domestic Values	5	2026	Import	PT	99	100	1327.8116100	
+Monthly Domestic Values	6	2026	Import	PT	99	100	1449.6913800	
+Monthly Domestic Values	1	2026	Other	PT	B20	100	18.9380000	
+Monthly Domestic Values	2	2026	Other	PT	B20	100	16.1670000	
+Monthly Domestic Values	3	2026	Other	PT	B20	100	21.4128000	
+Monthly Domestic Values	4	2026	Other	PT	B20	100	18.2197000	
+Monthly Domestic Values	5	2026	Other	PT	B20	100	19.1402000	
+Monthly Domestic Values	6	2026	Other	PT	B20	100	16.8511000	
+Monthly Domestic Values	1	2026	Solar	PT	B16	100	239.1471000	
+Monthly Domestic Values	2	2026	Solar	PT	B16	100	264.7134000	
+Monthly Domestic Values	3	2026	Solar	PT	B16	100	446.1316000	
+Monthly Domestic Values	4	2026	Solar	PT	B16	100	588.2216000	
+Monthly Domestic Values	5	2026	Solar	PT	B16	100	730.2388000	
+Monthly Domestic Values	6	2026	Solar	PT	B16	100	831.9899000	
+Monthly Domestic Values	1	2026	Wind Offshore	PT	B18	100	7.6110000	
+Monthly Domestic Values	2	2026	Wind Offshore	PT	B18	100	9.5961000	
+Monthly Domestic Values	3	2026	Wind Offshore	PT	B18	100	8.5927000	
+Monthly Domestic Values	4	2026	Wind Offshore	PT	B18	100	5.6359000	
+Monthly Domestic Values	5	2026	Wind Offshore	PT	B18	100	5.5058000	
+Monthly Domestic Values	6	2026	Wind Offshore	PT	B18	100	6.1698000	
+Monthly Domestic Values	1	2026	Wind Onshore	PT	B19	100	1904.4783000	
+Monthly Domestic Values	2	2026	Wind Onshore	PT	B19	100	1570.3372000	
+Monthly Domestic Values	3	2026	Wind Onshore	PT	B19	100	1234.9341000	
+Monthly Domestic Values	4	2026	Wind Onshore	PT	B19	100	774.9906000	
+Monthly Domestic Values	5	2026	Wind Onshore	PT	B19	100	827.3338000	
+Monthly Domestic Values	6	2026	Wind Onshore	PT	B19	100	865.6740000	
+Monthly Domestic Values	1	2026	Biomass	RO	B01	100	40.4952500	
+Monthly Domestic Values	2	2026	Biomass	RO	B01	100	43.5697500	
+Monthly Domestic Values	3	2026	Biomass	RO	B01	100	40.5870000	
+Monthly Domestic Values	4	2026	Biomass	RO	B01	100	33.9282500	
+Monthly Domestic Values	5	2026	Biomass	RO	B01	100	29.3397500	
+Monthly Domestic Values	6	2026	Biomass	RO	B01	100	34.7405000	
+Monthly Domestic Values	1	2026	Energy storage	RO	B25	100	36.3295000	
+Monthly Domestic Values	2	2026	Energy storage	RO	B25	100	31.9470000	
+Monthly Domestic Values	3	2026	Energy storage	RO	B25	100	36.3297500	
+Monthly Domestic Values	4	2026	Energy storage	RO	B25	100	35.3365000	
+Monthly Domestic Values	5	2026	Energy storage	RO	B25	100	38.0142500	
+Monthly Domestic Values	6	2026	Energy storage	RO	B25	100	37.9250000	
+Monthly Domestic Values	1	2026	Export	RO	67	100	716.5770710	
+Monthly Domestic Values	2	2026	Export	RO	67	100	845.7385420	
+Monthly Domestic Values	3	2026	Export	RO	67	100	879.8702420	
+Monthly Domestic Values	4	2026	Export	RO	67	100	741.5241290	
+Monthly Domestic Values	5	2026	Export	RO	67	100	659.1227880	
+Monthly Domestic Values	6	2026	Export	RO	67	100	650.6200610	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	RO	B02	100	491.5332500	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	RO	B02	100	403.4177500	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	RO	B02	100	414.7305000	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	RO	B02	100	329.4462500	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	RO	B02	100	362.7797500	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	RO	B02	100	391.6190000	
+Monthly Domestic Values	1	2026	Fossil Gas	RO	B04	100	1284.0545000	
+Monthly Domestic Values	2	2026	Fossil Gas	RO	B04	100	1030.7427500	
+Monthly Domestic Values	3	2026	Fossil Gas	RO	B04	100	1016.8047500	
+Monthly Domestic Values	4	2026	Fossil Gas	RO	B04	100	325.1562500	
+Monthly Domestic Values	5	2026	Fossil Gas	RO	B04	100	439.3440000	
+Monthly Domestic Values	6	2026	Fossil Gas	RO	B04	100	493.2197500	
+Monthly Domestic Values	1	2026	Fossil Hard coal	RO	B05	100	25.3195000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	RO	B05	100	28.8647500	
+Monthly Domestic Values	3	2026	Fossil Hard coal	RO	B05	100	30.4457500	
+Monthly Domestic Values	4	2026	Fossil Hard coal	RO	B05	100	23.9627500	
+Monthly Domestic Values	5	2026	Fossil Hard coal	RO	B05	100	33.4792500	
+Monthly Domestic Values	6	2026	Fossil Hard coal	RO	B05	100	30.2712500	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	RO	B11	100	775.0345000	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	RO	B11	100	940.2172500	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	RO	B11	100	876.8092500	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	RO	B11	100	953.6412500	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	RO	B11	100	763.2870000	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	RO	B11	100	681.3427500	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	RO	B12	100	391.5175000	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	RO	B12	100	365.7330000	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	RO	B12	100	381.9817500	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	RO	B12	100	368.0225000	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	RO	B12	100	467.3777500	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	RO	B12	100	407.3487500	
+Monthly Domestic Values	1	2026	Import	RO	99	100	1110.8761750	
+Monthly Domestic Values	2	2026	Import	RO	99	100	949.0859860	
+Monthly Domestic Values	3	2026	Import	RO	99	100	604.0641020	
+Monthly Domestic Values	4	2026	Import	RO	99	100	693.9906660	
+Monthly Domestic Values	5	2026	Import	RO	99	100	925.8873290	
+Monthly Domestic Values	6	2026	Import	RO	99	100	1031.0529570	
+Monthly Domestic Values	1	2026	Nuclear	RO	B14	100	906.9077500	
+Monthly Domestic Values	2	2026	Nuclear	RO	B14	100	818.4050000	
+Monthly Domestic Values	3	2026	Nuclear	RO	B14	100	906.6465000	
+Monthly Domestic Values	4	2026	Nuclear	RO	B14	100	877.4875000	
+Monthly Domestic Values	5	2026	Nuclear	RO	B14	100	197.3652500	
+Monthly Domestic Values	6	2026	Nuclear	RO	B14	100	452.6410000	
+Monthly Domestic Values	1	2026	Solar	RO	B16	100	90.8505000	
+Monthly Domestic Values	2	2026	Solar	RO	B16	100	149.8622500	
+Monthly Domestic Values	3	2026	Solar	RO	B16	100	348.3307500	
+Monthly Domestic Values	4	2026	Solar	RO	B16	100	368.5825000	
+Monthly Domestic Values	5	2026	Solar	RO	B16	100	480.9337500	
+Monthly Domestic Values	6	2026	Solar	RO	B16	100	574.9145000	
+Monthly Domestic Values	1	2026	Wind Onshore	RO	B19	100	665.2702500	
+Monthly Domestic Values	2	2026	Wind Onshore	RO	B19	100	634.4095000	
+Monthly Domestic Values	3	2026	Wind Onshore	RO	B19	100	520.4695000	
+Monthly Domestic Values	4	2026	Wind Onshore	RO	B19	100	467.9495000	
+Monthly Domestic Values	5	2026	Wind Onshore	RO	B19	100	590.7767500	
+Monthly Domestic Values	6	2026	Wind Onshore	RO	B19	100	243.5730000	
+Monthly Domestic Values	1	2026	Biomass	RS	B01	100	27.8220000	
+Monthly Domestic Values	2	2026	Biomass	RS	B01	100	26.0530000	
+Monthly Domestic Values	3	2026	Biomass	RS	B01	100	30.0150000	
+Monthly Domestic Values	4	2026	Biomass	RS	B01	100	28.2470000	
+Monthly Domestic Values	5	2026	Biomass	RS	B01	100	30.1920000	
+Monthly Domestic Values	6	2026	Biomass	RS	B01	100	30.7860000	
+Monthly Domestic Values	1	2026	Export	RS	67	100	519.8667650	
+Monthly Domestic Values	2	2026	Export	RS	67	100	685.6000320	
+Monthly Domestic Values	3	2026	Export	RS	67	100	565.1296350	
+Monthly Domestic Values	4	2026	Export	RS	67	100	344.5760480	
+Monthly Domestic Values	5	2026	Export	RS	67	100	278.7091170	
+Monthly Domestic Values	6	2026	Export	RS	67	100	264.4815230	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	RS	B02	100	1985.3220000	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	RS	B02	100	1667.6740000	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	RS	B02	100	1838.1990000	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	RS	B02	100	1296.7320000	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	RS	B02	100	1180.3730000	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	RS	B02	100	1377.0560000	
+Monthly Domestic Values	1	2026	Fossil Gas	RS	B04	100	171.9590000	
+Monthly Domestic Values	2	2026	Fossil Gas	RS	B04	100	129.5870000	
+Monthly Domestic Values	3	2026	Fossil Gas	RS	B04	100	40.2780000	
+Monthly Domestic Values	4	2026	Fossil Gas	RS	B04	100	20.1800000	
+Monthly Domestic Values	5	2026	Fossil Gas	RS	B04	100	8.4730000	
+Monthly Domestic Values	6	2026	Fossil Gas	RS	B04	100	19.9590000	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	RS	B10	100	57.8770000	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	RS	B10	100	42.9200000	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	RS	B10	100	36.1100000	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	RS	B10	100	44.7560000	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	RS	B10	100	67.4330000	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	RS	B10	100	63.0710000	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	RS	B11	100	896.9500000	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	RS	B11	100	993.8200000	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	RS	B11	100	841.3280000	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	RS	B11	100	891.1480000	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	RS	B11	100	599.5550000	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	RS	B11	100	494.8550000	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	RS	B12	100	102.5460000	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	RS	B12	100	125.3450000	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	RS	B12	100	88.4370000	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	RS	B12	100	41.7860000	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	RS	B12	100	23.4170000	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	RS	B12	100	74.5040000	
+Monthly Domestic Values	1	2026	Import	RS	99	100	753.8015290	
+Monthly Domestic Values	2	2026	Import	RS	99	100	593.5357390	
+Monthly Domestic Values	3	2026	Import	RS	99	100	662.5994730	
+Monthly Domestic Values	4	2026	Import	RS	99	100	728.2804920	
+Monthly Domestic Values	5	2026	Import	RS	99	100	902.0747720	
+Monthly Domestic Values	6	2026	Import	RS	99	100	759.3448680	
+Monthly Domestic Values	1	2026	Other	RS	B20	100	23.2060000	
+Monthly Domestic Values	2	2026	Other	RS	B20	100	19.4830000	
+Monthly Domestic Values	3	2026	Other	RS	B20	100	21.1300000	
+Monthly Domestic Values	4	2026	Other	RS	B20	100	17.5060000	
+Monthly Domestic Values	5	2026	Other	RS	B20	100	16.6980000	
+Monthly Domestic Values	6	2026	Other	RS	B20	100	15.1880000	
+Monthly Domestic Values	1	2026	Wind Onshore	RS	B19	100	169.5464750	
+Monthly Domestic Values	2	2026	Wind Onshore	RS	B19	100	217.1780750	
+Monthly Domestic Values	3	2026	Wind Onshore	RS	B19	100	186.5895280	
+Monthly Domestic Values	4	2026	Wind Onshore	RS	B19	100	131.9491230	
+Monthly Domestic Values	5	2026	Wind Onshore	RS	B19	100	134.2469270	
+Monthly Domestic Values	6	2026	Wind Onshore	RS	B19	100	54.6846320	
+Monthly Domestic Values	1	2026	Export	RU	67	100	405.6022420	
+Monthly Domestic Values	2	2026	Export	RU	67	100	208.5996900	
+Monthly Domestic Values	3	2026	Export	RU	67	100	169.8884790	
+Monthly Domestic Values	4	2026	Export	RU	67	100	15.3259040	
+Monthly Domestic Values	5	2026	Export	RU	67	100	7.5508100	
+Monthly Domestic Values	6	2026	Export	RU	67	100	8.9251000	
+Monthly Domestic Values	1	2026	Import	RU	99	100	0.0000000	
+Monthly Domestic Values	2	2026	Import	RU	99	100	0.0000000	
+Monthly Domestic Values	3	2026	Import	RU	99	100	0.0000000	
+Monthly Domestic Values	4	2026	Import	RU	99	100	0.0000000	
+Monthly Domestic Values	5	2026	Import	RU	99	100	0.0000000	
+Monthly Domestic Values	6	2026	Import	RU	99	100	0.0000000	
+Monthly Domestic Values	1	2026	Export	SE	67	100	3644.5926950	
+Monthly Domestic Values	2	2026	Export	SE	67	100	2751.6423490	
+Monthly Domestic Values	3	2026	Export	SE	67	100	3382.5350080	
+Monthly Domestic Values	4	2026	Export	SE	67	100	3173.4008050	
+Monthly Domestic Values	5	2026	Export	SE	67	100	2599.9287760	
+Monthly Domestic Values	6	2026	Export	SE	67	100	2029.7941730	
+Monthly Domestic Values	1	2026	Fossil Gas	SE	B04	100	0.7078950	
+Monthly Domestic Values	2	2026	Fossil Gas	SE	B04	100	1.1161230	
+Monthly Domestic Values	3	2026	Fossil Gas	SE	B04	100	2.8160790	
+Monthly Domestic Values	4	2026	Fossil Gas	SE	B04	100	5.0677620	
+Monthly Domestic Values	5	2026	Fossil Gas	SE	B04	100	5.9245360	
+Monthly Domestic Values	6	2026	Fossil Gas	SE	B04	100	5.7779780	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	SE	B12	100	8224.4724788	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	SE	B12	100	6920.1812018	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	SE	B12	100	5504.4836885	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	SE	B12	100	5113.9759758	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	SE	B12	100	4768.6162992	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	SE	B12	100	4473.5674828	
+Monthly Domestic Values	1	2026	Import	SE	99	100	680.6625070	
+Monthly Domestic Values	2	2026	Import	SE	99	100	713.0013270	
+Monthly Domestic Values	3	2026	Import	SE	99	100	373.0620160	
+Monthly Domestic Values	4	2026	Import	SE	99	100	444.2863670	
+Monthly Domestic Values	5	2026	Import	SE	99	100	654.2306730	
+Monthly Domestic Values	6	2026	Import	SE	99	100	813.8954130	
+Monthly Domestic Values	1	2026	Nuclear	SE	B14	100	5101.7777500	
+Monthly Domestic Values	2	2026	Nuclear	SE	B14	100	4551.3652500	
+Monthly Domestic Values	3	2026	Nuclear	SE	B14	100	3452.1660000	
+Monthly Domestic Values	4	2026	Nuclear	SE	B14	100	3093.3272500	
+Monthly Domestic Values	5	2026	Nuclear	SE	B14	100	2457.9197500	
+Monthly Domestic Values	6	2026	Nuclear	SE	B14	100	1996.2817500	
+Monthly Domestic Values	1	2026	Other	SE	B20	100	1016.5195792	
+Monthly Domestic Values	2	2026	Other	SE	B20	100	954.6449578	
+Monthly Domestic Values	3	2026	Other	SE	B20	100	766.0894575	
+Monthly Domestic Values	4	2026	Other	SE	B20	100	588.8362718	
+Monthly Domestic Values	5	2026	Other	SE	B20	100	467.0823412	
+Monthly Domestic Values	6	2026	Other	SE	B20	100	325.8311115	
+Monthly Domestic Values	1	2026	Solar	SE	B16	100	9.5535842	
+Monthly Domestic Values	2	2026	Solar	SE	B16	100	28.4188865	
+Monthly Domestic Values	3	2026	Solar	SE	B16	100	163.4364042	
+Monthly Domestic Values	4	2026	Solar	SE	B16	100	386.1392875	
+Monthly Domestic Values	5	2026	Solar	SE	B16	100	494.2479640	
+Monthly Domestic Values	6	2026	Solar	SE	B16	100	475.3196242	
+Monthly Domestic Values	1	2026	Wind Onshore	SE	B19	100	3296.6652962	
+Monthly Domestic Values	2	2026	Wind Onshore	SE	B19	100	3069.3814515	
+Monthly Domestic Values	3	2026	Wind Onshore	SE	B19	100	4806.2351080	
+Monthly Domestic Values	4	2026	Wind Onshore	SE	B19	100	3647.5399560	
+Monthly Domestic Values	5	2026	Wind Onshore	SE	B19	100	2901.2923690	
+Monthly Domestic Values	6	2026	Wind Onshore	SE	B19	100	2409.5592742	
+Monthly Domestic Values	1	2026	Biomass	SI	B01	100	18.1294100	
+Monthly Domestic Values	2	2026	Biomass	SI	B01	100	18.4802300	
+Monthly Domestic Values	3	2026	Biomass	SI	B01	100	20.4742600	
+Monthly Domestic Values	4	2026	Biomass	SI	B01	100	17.2411600	
+Monthly Domestic Values	5	2026	Biomass	SI	B01	100	16.2579086	
+Monthly Domestic Values	6	2026	Biomass	SI	B01	100	9.9346157	
+Monthly Domestic Values	1	2026	Export	SI	67	100	478.0504190	
+Monthly Domestic Values	2	2026	Export	SI	67	100	546.1101250	
+Monthly Domestic Values	3	2026	Export	SI	67	100	697.4044550	
+Monthly Domestic Values	4	2026	Export	SI	67	100	690.8608530	
+Monthly Domestic Values	5	2026	Export	SI	67	100	741.6317520	
+Monthly Domestic Values	6	2026	Export	SI	67	100	755.0006140	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	SI	B02	100	276.0993000	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	SI	B02	100	209.0108500	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	SI	B02	100	237.1211700	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	SI	B02	100	65.9262900	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	SI	B02	100	0.0084151	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	SI	B02	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Gas	SI	B04	100	154.7911200	
+Monthly Domestic Values	2	2026	Fossil Gas	SI	B04	100	117.2412300	
+Monthly Domestic Values	3	2026	Fossil Gas	SI	B04	100	112.9313400	
+Monthly Domestic Values	4	2026	Fossil Gas	SI	B04	100	93.2889900	
+Monthly Domestic Values	5	2026	Fossil Gas	SI	B04	100	64.3914129	
+Monthly Domestic Values	6	2026	Fossil Gas	SI	B04	100	41.8192315	
+Monthly Domestic Values	1	2026	Fossil Oil	SI	B06	100	0.0662000	
+Monthly Domestic Values	2	2026	Fossil Oil	SI	B06	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Oil	SI	B06	100	0.0014500	
+Monthly Domestic Values	4	2026	Fossil Oil	SI	B06	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Oil	SI	B06	100	0.0010700	
+Monthly Domestic Values	6	2026	Fossil Oil	SI	B06	100	0.3111970	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	SI	B10	100	27.1732200	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	SI	B10	100	22.8163300	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	SI	B10	100	22.7257800	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	SI	B10	100	28.7311300	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	SI	B10	100	31.5693670	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	SI	B10	100	31.0957920	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	SI	B11	100	210.3012300	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	SI	B11	100	287.6424700	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	SI	B11	100	219.8684200	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	SI	B11	100	184.5692900	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	SI	B11	100	279.3059794	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	SI	B11	100	337.8112812	
+Monthly Domestic Values	1	2026	Import	SI	99	100	654.3647090	
+Monthly Domestic Values	2	2026	Import	SI	99	100	531.3198650	
+Monthly Domestic Values	3	2026	Import	SI	99	100	628.4962780	
+Monthly Domestic Values	4	2026	Import	SI	99	100	695.2045890	
+Monthly Domestic Values	5	2026	Import	SI	99	100	701.7497450	
+Monthly Domestic Values	6	2026	Import	SI	99	100	724.6347400	
+Monthly Domestic Values	1	2026	Nuclear	SI	B14	100	522.3174600	
+Monthly Domestic Values	2	2026	Nuclear	SI	B14	100	472.3286400	
+Monthly Domestic Values	3	2026	Nuclear	SI	B14	100	522.0915200	
+Monthly Domestic Values	4	2026	Nuclear	SI	B14	100	501.4899900	
+Monthly Domestic Values	5	2026	Nuclear	SI	B14	100	517.0874920	
+Monthly Domestic Values	6	2026	Nuclear	SI	B14	100	495.0590700	
+Monthly Domestic Values	5	2026	Other	SI	B20	100	0.0002503	
+Monthly Domestic Values	6	2026	Other	SI	B20	100	0.0000000	
+Monthly Domestic Values	5	2026	Other renewable	SI	B15	100	2.9361078	
+Monthly Domestic Values	6	2026	Other renewable	SI	B15	100	7.6421348	
+Monthly Domestic Values	1	2026	Solar	SI	B16	100	26.8251200	
+Monthly Domestic Values	2	2026	Solar	SI	B16	100	63.9602100	
+Monthly Domestic Values	3	2026	Solar	SI	B16	100	144.7508700	
+Monthly Domestic Values	4	2026	Solar	SI	B16	100	183.3889000	
+Monthly Domestic Values	5	2026	Solar	SI	B16	100	220.4050792	
+Monthly Domestic Values	6	2026	Solar	SI	B16	100	222.9805002	
+Monthly Domestic Values	1	2026	Waste	SI	B17	100	0.0918600	
+Monthly Domestic Values	2	2026	Waste	SI	B17	100	0.1308900	
+Monthly Domestic Values	3	2026	Waste	SI	B17	100	0.1229900	
+Monthly Domestic Values	4	2026	Waste	SI	B17	100	0.0700300	
+Monthly Domestic Values	5	2026	Waste	SI	B17	100	0.0878680	
+Monthly Domestic Values	6	2026	Waste	SI	B17	100	0.1827778	
+Monthly Domestic Values	1	2026	Wind Onshore	SI	B19	100	0.7427700	
+Monthly Domestic Values	2	2026	Wind Onshore	SI	B19	100	0.3539300	
+Monthly Domestic Values	3	2026	Wind Onshore	SI	B19	100	0.6661500	
+Monthly Domestic Values	4	2026	Wind Onshore	SI	B19	100	1.0281900	
+Monthly Domestic Values	5	2026	Wind Onshore	SI	B19	100	0.2738690	
+Monthly Domestic Values	6	2026	Wind Onshore	SI	B19	100	0.2752081	
+Monthly Domestic Values	1	2026	Biomass	SK	B01	100	73.5739000	
+Monthly Domestic Values	2	2026	Biomass	SK	B01	100	73.4335000	
+Monthly Domestic Values	3	2026	Biomass	SK	B01	100	81.0928000	
+Monthly Domestic Values	4	2026	Biomass	SK	B01	100	76.1578250	
+Monthly Domestic Values	5	2026	Biomass	SK	B01	100	79.4754750	
+Monthly Domestic Values	6	2026	Biomass	SK	B01	100	75.7369250	
+Monthly Domestic Values	1	2026	Consumption of Hydro Pumped Storage	SK	(B10)	100	53.3962000	
+Monthly Domestic Values	2	2026	Consumption of Hydro Pumped Storage	SK	(B10)	100	37.0825000	
+Monthly Domestic Values	3	2026	Consumption of Hydro Pumped Storage	SK	(B10)	100	55.4590000	
+Monthly Domestic Values	4	2026	Consumption of Hydro Pumped Storage	SK	(B10)	100	75.6729500	
+Monthly Domestic Values	5	2026	Consumption of Hydro Pumped Storage	SK	(B10)	100	93.7195000	
+Monthly Domestic Values	6	2026	Consumption of Hydro Pumped Storage	SK	(B10)	100	93.6028500	
+Monthly Domestic Values	1	2026	Export	SK	67	100	1947.1322000	
+Monthly Domestic Values	2	2026	Export	SK	67	100	1280.5098030	
+Monthly Domestic Values	3	2026	Export	SK	67	100	1244.8083080	
+Monthly Domestic Values	4	2026	Export	SK	67	100	1227.4017590	
+Monthly Domestic Values	5	2026	Export	SK	67	100	1090.7750480	
+Monthly Domestic Values	6	2026	Export	SK	67	100	1170.8663130	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	SK	B02	100	13.6759000	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	SK	B02	100	9.4057000	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	SK	B02	100	6.7715000	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	SK	B02	100	4.9368500	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	SK	B02	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	SK	B02	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Gas	SK	B04	100	407.3534000	
+Monthly Domestic Values	2	2026	Fossil Gas	SK	B04	100	329.3252000	
+Monthly Domestic Values	3	2026	Fossil Gas	SK	B04	100	227.0799000	
+Monthly Domestic Values	4	2026	Fossil Gas	SK	B04	100	180.1285750	
+Monthly Domestic Values	5	2026	Fossil Gas	SK	B04	100	165.6684250	
+Monthly Domestic Values	6	2026	Fossil Gas	SK	B04	100	152.1438250	
+Monthly Domestic Values	1	2026	Fossil Hard coal	SK	B05	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	SK	B05	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Hard coal	SK	B05	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Hard coal	SK	B05	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Hard coal	SK	B05	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Hard coal	SK	B05	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Oil	SK	B06	100	53.9205000	
+Monthly Domestic Values	2	2026	Fossil Oil	SK	B06	100	44.3760000	
+Monthly Domestic Values	3	2026	Fossil Oil	SK	B06	100	33.1311000	
+Monthly Domestic Values	4	2026	Fossil Oil	SK	B06	100	28.0216250	
+Monthly Domestic Values	5	2026	Fossil Oil	SK	B06	100	35.5867500	
+Monthly Domestic Values	6	2026	Fossil Oil	SK	B06	100	31.5806500	
+Monthly Domestic Values	1	2026	Hydro Pumped Storage	SK	B10	100	47.9075000	
+Monthly Domestic Values	2	2026	Hydro Pumped Storage	SK	B10	100	38.1881000	
+Monthly Domestic Values	3	2026	Hydro Pumped Storage	SK	B10	100	50.7311000	
+Monthly Domestic Values	4	2026	Hydro Pumped Storage	SK	B10	100	65.4145500	
+Monthly Domestic Values	5	2026	Hydro Pumped Storage	SK	B10	100	77.7575500	
+Monthly Domestic Values	6	2026	Hydro Pumped Storage	SK	B10	100	79.6184250	
+Monthly Domestic Values	1	2026	Hydro Run-of-river and poundage	SK	B11	100	223.5207000	
+Monthly Domestic Values	2	2026	Hydro Run-of-river and poundage	SK	B11	100	317.1347000	
+Monthly Domestic Values	3	2026	Hydro Run-of-river and poundage	SK	B11	100	266.5652000	
+Monthly Domestic Values	4	2026	Hydro Run-of-river and poundage	SK	B11	100	203.4969750	
+Monthly Domestic Values	5	2026	Hydro Run-of-river and poundage	SK	B11	100	170.7438750	
+Monthly Domestic Values	6	2026	Hydro Run-of-river and poundage	SK	B11	100	198.1287000	
+Monthly Domestic Values	1	2026	Hydro Water Reservoir	SK	B12	100	28.5318000	
+Monthly Domestic Values	2	2026	Hydro Water Reservoir	SK	B12	100	25.9643000	
+Monthly Domestic Values	3	2026	Hydro Water Reservoir	SK	B12	100	32.7972000	
+Monthly Domestic Values	4	2026	Hydro Water Reservoir	SK	B12	100	32.0426000	
+Monthly Domestic Values	5	2026	Hydro Water Reservoir	SK	B12	100	28.6909000	
+Monthly Domestic Values	6	2026	Hydro Water Reservoir	SK	B12	100	33.1696500	
+Monthly Domestic Values	1	2026	Import	SK	99	100	1824.8158750	
+Monthly Domestic Values	2	2026	Import	SK	99	100	977.7525770	
+Monthly Domestic Values	3	2026	Import	SK	99	100	931.2918360	
+Monthly Domestic Values	4	2026	Import	SK	99	100	1100.3710340	
+Monthly Domestic Values	5	2026	Import	SK	99	100	979.5435490	
+Monthly Domestic Values	6	2026	Import	SK	99	100	1025.3266630	
+Monthly Domestic Values	1	2026	Nuclear	SK	B14	100	1832.9811000	
+Monthly Domestic Values	2	2026	Nuclear	SK	B14	100	1653.6078000	
+Monthly Domestic Values	3	2026	Nuclear	SK	B14	100	1778.8522000	
+Monthly Domestic Values	4	2026	Nuclear	SK	B14	100	1487.6796000	
+Monthly Domestic Values	5	2026	Nuclear	SK	B14	100	1499.5794500	
+Monthly Domestic Values	6	2026	Nuclear	SK	B14	100	1547.0646000	
+Monthly Domestic Values	1	2026	Other	SK	B20	100	97.6912000	
+Monthly Domestic Values	2	2026	Other	SK	B20	100	90.8311000	
+Monthly Domestic Values	3	2026	Other	SK	B20	100	71.4462000	
+Monthly Domestic Values	4	2026	Other	SK	B20	100	53.0153500	
+Monthly Domestic Values	5	2026	Other	SK	B20	100	45.7731000	
+Monthly Domestic Values	6	2026	Other	SK	B20	100	42.3808750	
+Monthly Domestic Values	1	2026	Other renewable	SK	B15	100	39.7399000	
+Monthly Domestic Values	2	2026	Other renewable	SK	B15	100	34.3125000	
+Monthly Domestic Values	3	2026	Other renewable	SK	B15	100	38.1164000	
+Monthly Domestic Values	4	2026	Other renewable	SK	B15	100	38.4740500	
+Monthly Domestic Values	5	2026	Other renewable	SK	B15	100	39.6298500	
+Monthly Domestic Values	6	2026	Other renewable	SK	B15	100	36.8347250	
+Monthly Domestic Values	1	2026	Solar	SK	B16	100	11.5820000	
+Monthly Domestic Values	2	2026	Solar	SK	B16	100	19.2147000	
+Monthly Domestic Values	3	2026	Solar	SK	B16	100	51.2603000	
+Monthly Domestic Values	4	2026	Solar	SK	B16	100	75.3691250	
+Monthly Domestic Values	5	2026	Solar	SK	B16	100	79.5826500	
+Monthly Domestic Values	6	2026	Solar	SK	B16	100	77.2732250	
+Monthly Domestic Values	1	2026	Wind Onshore	SK	B19	100	0.5412000	
+Monthly Domestic Values	2	2026	Wind Onshore	SK	B19	100	0.4083000	
+Monthly Domestic Values	3	2026	Wind Onshore	SK	B19	100	0.4196000	
+Monthly Domestic Values	4	2026	Wind Onshore	SK	B19	100	0.4070000	
+Monthly Domestic Values	5	2026	Wind Onshore	SK	B19	100	0.3438500	
+Monthly Domestic Values	6	2026	Wind Onshore	SK	B19	100	0.1819000	
+Monthly Domestic Values	1	2026	Export	TR	67	100	328.9819460	
+Monthly Domestic Values	2	2026	Export	TR	67	100	198.8206660	
+Monthly Domestic Values	3	2026	Export	TR	67	100	228.0792560	
+Monthly Domestic Values	4	2026	Export	TR	67	100	132.6170160	
+Monthly Domestic Values	5	2026	Export	TR	67	100	210.1016390	
+Monthly Domestic Values	6	2026	Export	TR	67	100	192.5080010	
+Monthly Domestic Values	1	2026	Import	TR	99	100	60.4710000	
+Monthly Domestic Values	2	2026	Import	TR	99	100	110.0324000	
+Monthly Domestic Values	3	2026	Import	TR	99	100	104.3478000	
+Monthly Domestic Values	4	2026	Import	TR	99	100	53.1628400	
+Monthly Domestic Values	5	2026	Import	TR	99	100	126.0391650	
+Monthly Domestic Values	6	2026	Import	TR	99	100	100.6700030	
+Monthly Domestic Values	1	2026	Export	UA	67	100	201.5096530	
+Monthly Domestic Values	2	2026	Export	UA	67	100	42.3666590	
+Monthly Domestic Values	3	2026	Export	UA	67	100	151.5214840	
+Monthly Domestic Values	4	2026	Export	UA	67	100	180.1017620	
+Monthly Domestic Values	5	2026	Export	UA	67	100	224.7357320	
+Monthly Domestic Values	6	2026	Export	UA	67	100	362.8767850	
+Monthly Domestic Values	1	2026	Import	UA	99	100	1134.7589690	
+Monthly Domestic Values	2	2026	Import	UA	99	100	1214.5413800	
+Monthly Domestic Values	3	2026	Import	UA	99	100	1033.6762460	
+Monthly Domestic Values	4	2026	Import	UA	99	100	719.7609180	
+Monthly Domestic Values	5	2026	Import	UA	99	100	513.3132360	
+Monthly Domestic Values	6	2026	Import	UA	99	100	486.8969810	
+Monthly Domestic Values	1	2026	Consumption of Wind Onshore	UK	(B19)	100	271.8039740	
+Monthly Domestic Values	2	2026	Consumption of Wind Onshore	UK	(B19)	100	264.8422245	
+Monthly Domestic Values	3	2026	Consumption of Wind Onshore	UK	(B19)	100	264.9535285	
+Monthly Domestic Values	4	2026	Consumption of Wind Onshore	UK	(B19)	100	214.7385700	
+Monthly Domestic Values	5	2026	Consumption of Wind Onshore	UK	(B19)	100	181.0540185	
+Monthly Domestic Values	6	2026	Consumption of Wind Onshore	UK	(B19)	100	162.4740260	
+Monthly Domestic Values	1	2026	Export	UK	67	100	1094.6790820	
+Monthly Domestic Values	2	2026	Export	UK	67	100	1220.1545750	
+Monthly Domestic Values	3	2026	Export	UK	67	100	962.7756490	
+Monthly Domestic Values	4	2026	Export	UK	67	100	1207.6996630	
+Monthly Domestic Values	5	2026	Export	UK	67	100	740.7184520	
+Monthly Domestic Values	6	2026	Export	UK	67	100	1090.1604310	
+Monthly Domestic Values	1	2026	Fossil Gas	UK	B04	100	185.7606640	
+Monthly Domestic Values	2	2026	Fossil Gas	UK	B04	100	141.2533275	
+Monthly Domestic Values	3	2026	Fossil Gas	UK	B04	100	138.5031140	
+Monthly Domestic Values	4	2026	Fossil Gas	UK	B04	100	82.7886120	
+Monthly Domestic Values	5	2026	Fossil Gas	UK	B04	100	163.0858515	
+Monthly Domestic Values	6	2026	Fossil Gas	UK	B04	100	147.6684250	
+Monthly Domestic Values	1	2026	Fossil Hard coal	UK	B05	100	0.0000000	
+Monthly Domestic Values	2	2026	Fossil Hard coal	UK	B05	100	0.0000000	
+Monthly Domestic Values	3	2026	Fossil Hard coal	UK	B05	100	0.0000000	
+Monthly Domestic Values	4	2026	Fossil Hard coal	UK	B05	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Hard coal	UK	B05	100	0.0000000	
+Monthly Domestic Values	6	2026	Fossil Hard coal	UK	B05	100	0.0000000	
+Monthly Domestic Values	1	2026	Fossil Oil	UK	B06	100	0.3657295	
+Monthly Domestic Values	2	2026	Fossil Oil	UK	B06	100	0.0005720	
+Monthly Domestic Values	3	2026	Fossil Oil	UK	B06	100	0.0069145	
+Monthly Domestic Values	4	2026	Fossil Oil	UK	B06	100	0.0000000	
+Monthly Domestic Values	5	2026	Fossil Oil	UK	B06	100	0.0066700	
+Monthly Domestic Values	6	2026	Fossil Oil	UK	B06	100	0.4551780	
+Monthly Domestic Values	1	2026	Import	UK	99	100	3165.1300920	
+Monthly Domestic Values	2	2026	Import	UK	99	100	3090.9883770	
+Monthly Domestic Values	3	2026	Import	UK	99	100	4301.3909370	
+Monthly Domestic Values	4	2026	Import	UK	99	100	3573.2907040	
+Monthly Domestic Values	5	2026	Import	UK	99	100	4277.3590990	
+Monthly Domestic Values	6	2026	Import	UK	99	100	3614.8666460	
+Monthly Domestic Values	1	2026	Other	UK	B20	100	0.0010520	
+Monthly Domestic Values	2	2026	Other	UK	B20	100	0.0000000	
+Monthly Domestic Values	3	2026	Other	UK	B20	100	0.0002105	
+Monthly Domestic Values	4	2026	Other	UK	B20	100	0.0000255	
+Monthly Domestic Values	5	2026	Other	UK	B20	100	0.0010975	
+Monthly Domestic Values	6	2026	Other	UK	B20	100	0.0010460	
+Monthly Domestic Values	1	2026	Wind Onshore	UK	B19	100	273.6327840	
+Monthly Domestic Values	2	2026	Wind Onshore	UK	B19	100	266.3213805	
+Monthly Domestic Values	3	2026	Wind Onshore	UK	B19	100	266.8202370	
+Monthly Domestic Values	4	2026	Wind Onshore	UK	B19	100	216.7658715	
+Monthly Domestic Values	5	2026	Wind Onshore	UK	B19	100	183.2400010	
+Monthly Domestic Values	6	2026	Wind Onshore	UK	B19	100	164.0833770	
+Monthly Domestic Values	1	2026	Export	XK	67	100	292.0047040	
+Monthly Domestic Values	2	2026	Export	XK	67	100	294.2580990	
+Monthly Domestic Values	3	2026	Export	XK	67	100	206.9573020	
+Monthly Domestic Values	4	2026	Export	XK	67	100	174.2083290	
+Monthly Domestic Values	5	2026	Export	XK	67	100	184.9865030	
+Monthly Domestic Values	6	2026	Export	XK	67	100	206.9813370	
+Monthly Domestic Values	1	2026	Fossil Brown coal/Lignite	XK	B02	100	563.9398240	
+Monthly Domestic Values	2	2026	Fossil Brown coal/Lignite	XK	B02	100	497.8629600	
+Monthly Domestic Values	3	2026	Fossil Brown coal/Lignite	XK	B02	100	490.7160960	
+Monthly Domestic Values	4	2026	Fossil Brown coal/Lignite	XK	B02	100	332.1241120	
+Monthly Domestic Values	5	2026	Fossil Brown coal/Lignite	XK	B02	100	162.7725600	
+Monthly Domestic Values	6	2026	Fossil Brown coal/Lignite	XK	B02	100	338.2130720	
+Monthly Domestic Values	1	2026	Import	XK	99	100	496.8465380	
+Monthly Domestic Values	2	2026	Import	XK	99	100	398.4498560	
+Monthly Domestic Values	3	2026	Import	XK	99	100	335.7194270	
+Monthly Domestic Values	4	2026	Import	XK	99	100	304.9888770	
+Monthly Domestic Values	5	2026	Import	XK	99	100	401.6718160	
+Monthly Domestic Values	6	2026	Import	XK	99	100	232.4760590	
